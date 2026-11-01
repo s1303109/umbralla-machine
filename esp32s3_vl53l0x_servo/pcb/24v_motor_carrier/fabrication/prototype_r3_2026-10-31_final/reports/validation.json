@@ -1,0 +1,60 @@
+{
+  "status": "BARE_PCB_NATIVE_CHECKS_PASSED_EXTERNAL_HARDWARE_UNVERIFIED",
+  "kicad_version": "10.0.8",
+  "functional_nets": 35,
+  "firmware_used_gpio": 24,
+  "footprints": 26,
+  "board_bbox_mm": [
+    91.44,
+    76.2
+  ],
+  "routed_segments": 410,
+  "vias": 57,
+  "ground_zones": 1,
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "rules_excluded": 0,
+  "netlist_exact_match": true,
+  "pcb_pad_net_match": true,
+  "firmware_unchanged_sha256": {
+    "main/main.c": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+    "main/dht11_decode.c": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+    "main/dht11_decode.h": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+    "main/CMakeLists.txt": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+    "main/lcd_display.h": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f"
+  },
+  "hardware_verified": false,
+  "manufacturing_files_generated": true,
+  "pending_hardware_checks": [
+    "Actual socket-tail dimensions and board fit: print current 1:1 drawing and trial insert; 2.54mm pitch confirmed",
+    "User retained unknown-brand power sockets and mating cables: current/thermal ratings pending",
+    "ToF VIN=3.3V user-confirmed, JP2/JP3 1-2. Verify actual I2C pull-up / XSHUT levels",
+    "S9014 C331 manufacturer and physical E/B/C mapping / formed leads require verification",
+    "K1 3.3V input and reset-OFF behavior; HW307 K2 IN sink current / threshold require verification",
+    "USB-only mode: JP1 open, external5V/24V off, J7 K2 disconnected; R3 stays+5V_IN per user topology",
+    "D50B light-load cross regulation,24V1A motor startup and actual current measurement",
+    "K2 DC motor load rating, 1N5408 flyback transient/thermal, current path/contact/cable/fault protection",
+    "Bare-PCB first physical energization and final assembly/mechanical/RF clearance not performed",
+    "J12 future ToF3 is untested; HC J5 OR ToF3 J12 only, shared GPIO5. User must request future HC replacement and compile.",
+    "Added third-ToF 3V3 regulator capacity, actual I2C pull-up/XSHUT voltage, sensor addressing, optical interaction and physical module still need test.",
+    "R3 diagnostic firmware compiles, but full application and the new physical carrier still need bring-up. Legacy R2 GPIO1 PWM firmware is incompatible with water S attached."
+  ],
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_schematic_sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+  "firmware_source_sha256": {
+    "main/main.c": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+    "main/dht11_decode.c": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+    "main/dht11_decode.h": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+    "main/CMakeLists.txt": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+    "main/lcd_display.h": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f"
+  },
+  "firmware_hash_scope": "Current firmware matches the reviewed contract; not a claim that firmware was never revised."
+}

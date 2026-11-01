@@ -1,0 +1,224 @@
+{
+  "checked_utc": "2026-11-01T09:41:39.010080+00:00",
+  "baseline_started_utc": "2026-11-01T09:03:44.590966+00:00",
+  "checked_count": 36,
+  "all_unchanged": true,
+  "files": [
+    {
+      "path": "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb",
+      "baseline_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+      "current_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch",
+      "baseline_sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+      "current_sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pro",
+      "baseline_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+      "current_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/design_contract.json",
+      "baseline_sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
+      "current_sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/bom.csv",
+      "baseline_sha256": "ea4b876856e1be562e01137f28038b88473aa877a554e00083f0fcfed89e9c48",
+      "current_sha256": "ea4b876856e1be562e01137f28038b88473aa877a554e00083f0fcfed89e9c48",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/connector_pinout.csv",
+      "baseline_sha256": "6a3b8b0c20246e9b1f2297d79e9ecb98eb19aab6d3847be3adb498185b8a899a",
+      "current_sha256": "6a3b8b0c20246e9b1f2297d79e9ecb98eb19aab6d3847be3adb498185b8a899a",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/wiring_matrix.csv",
+      "baseline_sha256": "9646def6fdc0c8cfe94ce4995da824eea6f9c92228a1de59539b85a2d3769b9f",
+      "current_sha256": "9646def6fdc0c8cfe94ce4995da824eea6f9c92228a1de59539b85a2d3769b9f",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/file_manifest.json",
+      "baseline_sha256": "af2d64c963f87023a0d36ddaeec38789b0af83ff83257009c992065f7bdc18f3",
+      "current_sha256": "af2d64c963f87023a0d36ddaeec38789b0af83ff83257009c992065f7bdc18f3",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+      "baseline_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+      "current_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod",
+      "baseline_sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
+      "current_sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod",
+      "baseline_sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+      "current_sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod",
+      "baseline_sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+      "current_sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod",
+      "baseline_sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+      "current_sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod",
+      "baseline_sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+      "current_sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod",
+      "baseline_sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+      "current_sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod",
+      "baseline_sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+      "current_sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod",
+      "baseline_sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+      "current_sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod",
+      "baseline_sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd",
+      "current_sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod",
+      "baseline_sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445",
+      "current_sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod",
+      "baseline_sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d",
+      "current_sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod",
+      "baseline_sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+      "current_sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod",
+      "baseline_sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+      "current_sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod",
+      "baseline_sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+      "current_sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod",
+      "baseline_sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+      "current_sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod",
+      "baseline_sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0",
+      "current_sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/CarrierDraft.kicad_sym",
+      "baseline_sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7",
+      "current_sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/fp-lib-table",
+      "baseline_sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+      "current_sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+      "unchanged": true
+    },
+    {
+      "path": "pcb/24v_motor_carrier/sym-lib-table",
+      "baseline_sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+      "current_sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+      "unchanged": true
+    },
+    {
+      "path": "main/dht11_decode.c",
+      "baseline_sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "current_sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "unchanged": true
+    },
+    {
+      "path": "main/dht11_decode.h",
+      "baseline_sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "current_sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "unchanged": true
+    },
+    {
+      "path": "main/expansion_sensors.c",
+      "baseline_sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "current_sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "unchanged": true
+    },
+    {
+      "path": "main/expansion_sensors.h",
+      "baseline_sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "current_sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "unchanged": true
+    },
+    {
+      "path": "main/lcd_display.c",
+      "baseline_sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "current_sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "unchanged": true
+    },
+    {
+      "path": "main/lcd_display.h",
+      "baseline_sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "current_sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "unchanged": true
+    },
+    {
+      "path": "main/lcd_probe.c",
+      "baseline_sha256": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb",
+      "current_sha256": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb",
+      "unchanged": true
+    },
+    {
+      "path": "main/main.c",
+      "baseline_sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "current_sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "unchanged": true
+    }
+  ]
+}

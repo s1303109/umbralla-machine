@@ -1,0 +1,101 @@
+{
+  "scope": "Only final R3 independent electrical audit outputs",
+  "files": {
+    "audit_pins.py": {
+      "bytes": 23726,
+      "sha256": "fbd0c5f92f154f994cb2e22f553e257b76514fd4cbcab9ed840b912f1db0d875"
+    },
+    "dc_crosscheck.json": {
+      "bytes": 1425,
+      "sha256": "87706ce244513ab30c2ebdb46adc1b112ebb40f2818e4f91d6daf814480c0870"
+    },
+    "electrical_audit.json": {
+      "bytes": 28074,
+      "sha256": "0f375b2be87ec24c69fbacad49168fe8ca0fca3ecb91a686d0b9def7a076efc9"
+    },
+    "electrical_audit.md": {
+      "bytes": 14009,
+      "sha256": "0763070a0bbbc7ff76e83ff4e2b339edb12c023f1396caa73f92523ed4b6ba0b"
+    },
+    "first_powerup_checklist.md": {
+      "bytes": 6669,
+      "sha256": "dcb557a8c8e0ba8c6592e3462ee59861ee8d5926e768166c24524d8f9f70765e"
+    },
+    "pin_by_pin_125.csv": {
+      "bytes": 44761,
+      "sha256": "36360f2d02ab70bcd51004388ec7bfc8261c2256c98264904611e1164642c958"
+    },
+    "pin_by_pin_125.json": {
+      "bytes": 132581,
+      "sha256": "2a1bd9946e460c900100834ffc7bbf3ddcc6c46462edc03890dd1b23dd828e79"
+    },
+    "release_conditions.json": {
+      "bytes": 6366,
+      "sha256": "5dde102f7e087b6c6b6f51b94c0584b0fe1a2311ebf3c1ad9faba8b0ab5b3988"
+    },
+    "sources/esp32_s3_datasheet.pdf": {
+      "bytes": 1098115,
+      "sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    },
+    "sources/esp32_s3_datasheet.txt": {
+      "bytes": 276366,
+      "sha256": "b846a6640197f44bfdddd56feb8a84ccc9c000693ed3b86ee7cff619e39f1e0c"
+    },
+    "sources/esp32_s3_wroom1.pdf": {
+      "bytes": 1280501,
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    "sources/esp32_s3_wroom1.txt": {
+      "bytes": 250177,
+      "sha256": "0b40dc77fe19addf3b483a71d59da3ce96002cb68317800c06d7b70c9d8fa0ab"
+    },
+    "sources/esp_arduino_adc_range.html": {
+      "bytes": 47668,
+      "sha256": "168739953912e03ff0b1e37caa9027caccbfd3d62579875777a2378791cc2162"
+    },
+    "sources/esp_arduino_adc_range.json": {
+      "bytes": 241,
+      "sha256": "fe65dfadc70873062d8676b0e8af90554ee9379879fa736d5ee11913d47b0d92"
+    },
+    "sources/esp_idf_adc_oneshot.html": {
+      "bytes": 125831,
+      "sha256": "3c21bc111e04f74d6b3650acba60d49fa1ec01a3c00bc74aa858b9133a182c1e"
+    },
+    "sources/meanwell_d50.pdf": {
+      "bytes": 401839,
+      "sha256": "9ef1212d6f4a76de38dbf111c4456ebcb58723fa8af75973e6070889f862c9b7"
+    },
+    "sources/meanwell_d50.txt": {
+      "bytes": 15067,
+      "sha256": "c0b6613191b8e57d3cc2db6c70047284f38a4f2a5f83c5df12ab52a63cd73246"
+    },
+    "sources/retrieval.json": {
+      "bytes": 1780,
+      "sha256": "8bb2352ef3ec9be72e444e0325208a879139ca7f1413f27270c86079ab53426e"
+    },
+    "sources/s9014_jscj_reference.pdf": {
+      "bytes": 882190,
+      "sha256": "cdb09b55ace74095d93c6d07773396af070268a2ff890dac34a7f9ef3ef32b52"
+    },
+    "sources/s9014_jscj_reference.txt": {
+      "bytes": 21407,
+      "sha256": "b7a25fe0b0ef3190e9df7f0eb344fbc833421882e3885af12cb1e2bf88ef7aab"
+    },
+    "sources/yd_esp32_s3_oem_v1p4.pdf": {
+      "bytes": 429073,
+      "sha256": "ec1844f0e7d736b7ccca556e6cec6f1876f5ee7d661b249d0f780e4124790609"
+    },
+    "sources/yd_esp32_s3_oem_v1p4.txt": {
+      "bytes": 100494,
+      "sha256": "2795904084c75ced4bf3cb98cc9be39016409c06aee9065a52f380e76bc0f85e"
+    },
+    "sources/yd_oem_retrieval.json": {
+      "bytes": 359,
+      "sha256": "a235f31f328c6304d52735b3cca4690ecc3b3fd22b264aae526f8320b6aae06e"
+    },
+    "sources/yd_schematic.png": {
+      "bytes": 381998,
+      "sha256": "bf8d9353abbe173f6fad2ec637b1eef25a77147bda7db24e9d3df7486d99efab"
+    }
+  }
+}

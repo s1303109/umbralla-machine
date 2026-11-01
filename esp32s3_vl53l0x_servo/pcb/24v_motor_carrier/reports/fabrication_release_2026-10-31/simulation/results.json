@@ -1,0 +1,208 @@
+{
+  "status": "CONDITIONAL_SOFTWARE_DEMO_COMPLETE",
+  "actual_hardware_power_test": false,
+  "netlist": "fabrication/prototype_r2_2026-10-31_final/reports/netlist.xml",
+  "netlist_sha256": "5453a148d790ed72d96afa004c86fdeafced993b98ddc32d882927fe99260ad0",
+  "actual_netlist_resistance_ohms": {
+    "R1": 1500.0,
+    "R2": 47000.0,
+    "R3": 4700.0,
+    "R4": 10000.0,
+    "R5": 15000.0
+  },
+  "source_artifacts_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+    "esp32s3_24v_carrier.kicad_sch": "50e548739b0020443dbd3307931f3e265823997092cdeda372abc30ac1ff7099",
+    "design_contract.json": "c26197a5ff71c05d7ef8792e5bdcda96e60d6b1923bad074924f2e4163e780c5"
+  },
+  "netlist_endpoint_checks": 21,
+  "ngspice_version": "******\n** ngspice-42 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n** Creation Date: Sun Mar 31 20:15:14 UTC 2024\n******\n",
+  "physical_usb_or_serial_device_accessed": false,
+  "scope": "ngspice conditional models only; not complete MCU/module firmware or hardware certification",
+  "tof_assembly_context": {
+    "user_confirmation": "Both external ToF module VIN supplies are 3.3V, confirmed 2026-10-31",
+    "ToF1_VIN_v": 3.3,
+    "ToF2_VIN_v": 3.3,
+    "JP2_assembly": "Fit shunt between pins 1 and 2",
+    "JP3_assembly": "Fit shunt between pins 1 and 2",
+    "contract_assembly_defaults": {
+      "JP2": "SHUNT 1-2: 3V3; both ToF VIN=3.3V confirmed by user 2026-10-31; verify I2C levels",
+      "JP3": "SHUNT 1-2: 3V3; both ToF VIN=3.3V confirmed by user 2026-10-31; verify I2C levels"
+    },
+    "evidence_scope": "User-confirmed assembly context plus named netlist terminal checks only. No internal ToF circuit, I2C pull-up, XSHUT voltage, GPIO waveform or actual hardware validation is claimed."
+  },
+  "echo": {
+    "old_R4_10k_R5_20k_range_v": [
+      3.05932203,
+      3.6147541
+    ],
+    "candidate_R4_10k_R5_15k_range_v": [
+      2.73484848,
+      3.27475248
+    ],
+    "assumed_echo_high_range_v": [
+      4.75,
+      5.25
+    ],
+    "resistor_tolerance_fraction": 0.05,
+    "assumed_3v3_domain_range_v": [
+      3.2,
+      3.4
+    ],
+    "worst_VIH_min_for_that_domain_v": 2.55,
+    "smallest_VDD_plus_0p3_for_that_domain_v": 3.5,
+    "candidate_DC_logic_high_margin_v": 0.18484848000000031,
+    "candidate_DC_input_ceiling_margin_v": 0.22524751999999992,
+    "minimum_required_echo_high_for_VIH_at_3p4V_v": 4.428947368421052,
+    "old_value_exceeds_3p6_at_5p25_corner": true,
+    "candidate_passes_stated_DC_domain_assumptions": true,
+    "limits": "Steady-state only. Does not validate HC-SR04 clone VOH at load, regulator tolerance, power-off injection, cable EMI or overshoot.",
+    "pulse_assumed_total_node_capacitance_pf": 30
+  },
+  "q2": {
+    "generic_model_BF_sweep": [
+      60,
+      200,
+      600
+    ],
+    "module_equivalent_resistance_ohm": [
+      500,
+      1000,
+      5000,
+      1000000000000.0
+    ],
+    "maximum_modelled_ON_collector_v_at_2p64V": 0.048285923,
+    "maximum_modelled_ON_collector_mA_at_2p64V": 10.9672086,
+    "minimum_modelled_base_mA_at_2p64V": 1.2563657523971632,
+    "contract_intended_total_collector_current_mA": 10,
+    "500ohm_input_is_a_stress_case_above_contract_target": true,
+    "limits": "Generic transistor parameters and resistive input envelopes. Not a guaranteed S9014 C331 device, nor a measured HW-307 input current/threshold. Rmodule is a module INPUT equivalent, not its relay coil."
+  },
+  "power_sequence": {
+    "cases": [
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 5.0
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 4.99999999
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 4.99999998
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 4.51923077
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 4.12280701
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 2.4226804
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 0.48076923
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 0.877192981
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 2.57731958
+      }
+    ],
+    "unpowered_rail_assumption": "Inactive rail is modeled as an ideal 0V sink. A physically disconnected rail may float or be loaded by other modules; these are bounding examples, not a verified off-rail voltage.",
+    "assessment": "R3 is referenced to +5V_IN while K2 input source is +5V_ESP. With JP1 open and one supply absent, IN need not be HIGH; inactive or unpowered module behavior is unresolved. Do not claim boot/power-sequence OFF from normal dual-5V results."
+  },
+  "motor_flyback": {
+    "ideal_supply_v": 24,
+    "source_current_limit_in_this_model": null,
+    "assumed_motor_winding_ohm": 8,
+    "assumed_motor_inductance_mH": 5,
+    "back_emf_in_this_stall_example_v": 0,
+    "winding_current_before_open_A": 2.99625468,
+    "initial_inductive_energy_mJ": 22.443855268554756,
+    "minimum_motor_switch_node_v": -0.97529667,
+    "maximum_freewheel_diode_current_after_open_A": 2.99898869,
+    "ideal_turn_on_displacement_current_peak_A_not_a_device_rating": 12.8217237,
+    "model_diode_energy_mJ": 1.4611654079211518,
+    "remaining_current_at_24ms_A": -3.28720868e-07,
+    "limits": "Generic diode is not a Goodwork-qualified SPICE model. Illustrative L and back-EMF, ideal 24V source and ideal contact without bounce/arcing/cable parasitics. Instantaneous ideal contact turn-on plus capacitance generates numerical displacement-current spikes; reported freewheel peak is restricted to the turn-off window. No diode temperature, recovery guarantee, EMI or mechanical-start validation."
+  },
+  "supply_demo": {
+    "ideal_voltage_v": 24,
+    "ideal_current_limit_A": 1,
+    "loads": [
+      {
+        "load_ohm": 8,
+        "load_v": 7.99996094,
+        "load_A": 0.9999951175,
+        "independent_KCL_residual_A": 2.528974807347595e-10
+      },
+      {
+        "load_ohm": 12,
+        "load_v": 11.9998958,
+        "load_A": 0.9999913166666666,
+        "independent_KCL_residual_A": -3.041550677984617e-09
+      },
+      {
+        "load_ohm": 24,
+        "load_v": 23.6912838,
+        "load_A": 0.987136825,
+        "independent_KCL_residual_A": -2.1435427877136704e-09
+      },
+      {
+        "load_ohm": 36.9230769,
+        "load_v": 23.9573644,
+        "load_A": 0.6488452862388616,
+        "independent_KCL_residual_A": -3.6820014404082e-07
+      },
+      {
+        "load_ohm": 48,
+        "load_v": 23.9711787,
+        "load_A": 0.49939955625,
+        "independent_KCL_residual_A": 2.471432120065842e-07
+      },
+      {
+        "load_ohm": 171.4285714,
+        "load_v": 23.9929325,
+        "load_A": 0.13995877293999312,
+        "independent_KCL_residual_A": 3.341107610022043e-08
+      }
+    ],
+    "assessment": "A hypothetical 1A-limited source supplies only ~8V to an 8-ohm stalled winding. Real D-50B may limit, hiccup, shut down, or transiently supply a different current. Its actual startup/overload waveform is NOT modeled."
+  },
+  "checks": {
+    "actual_netlist_named_connections": true,
+    "ngspice_echo_DC_matches_independent_resistor_formula": true,
+    "echo_legacy_unsafe_corner_exposed": true,
+    "echo_15k_candidate_passes_stated_DC_bounds": true,
+    "generic_Q2_ON_OFF_and_BF_envelope": true,
+    "generic_flyback_current_and_decay": true,
+    "ideal_1A_supply_insufficient_for_8ohm_stall_example": true
+  }
+}

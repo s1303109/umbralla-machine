@@ -1,0 +1,81 @@
+{
+  "status": "PRODUCTION_FIRMWARE_INTEGRATION_DEFERRED_BY_USER",
+  "checked_at": "2026-10-31T18:45:42+08:00",
+  "user_instruction": "現在程式內部先幫我保留我的超聲波感測器 之後做更動再通知你在幫我編譯",
+  "interpretation": "Keep formal main/ unchanged, preserve HC-SR04 functions and defer formal changes/build until user notification.",
+  "actions": {
+    "formal_source_changed": false,
+    "formal_project_compiled": false,
+    "formal_firmware_flashed": false,
+    "serial_access_by_this_agent": false,
+    "third_tof_software_added": false
+  },
+  "preserved_formal_features": {
+    "tof1": {
+      "sda": 8,
+      "scl": 9,
+      "xshut": 10
+    },
+    "tof2": {
+      "sda": 11,
+      "scl": 12
+    },
+    "hc_sr04": {
+      "trig": 5,
+      "echo": 6,
+      "measurement_retained": true,
+      "threshold_mm": 65,
+      "participates_in_all_three_start_condition": true
+    },
+    "k1_control_gpio": 7,
+    "q2_k2_control_gpio": 2,
+    "lcd_source_unchanged": true
+  },
+  "legacy_gpio1": {
+    "role": "Obsolete servo identification PWM",
+    "pin": 1,
+    "configured_on_boot": true,
+    "pwm_hz": 50,
+    "pulse_us": [
+      1500,
+      1600
+    ],
+    "conflict": "R3 water sensor S is also GPIO1. The legacy app actively configures this pin as output; never run it with water S connected, even if its relays appear OFF.",
+    "required_assembly_rule": "Disconnect water S before restoring or running the legacy firmware."
+  },
+  "current_hardware_test_firmware": {
+    "project": "examples/expansion_breadboard",
+    "app_sha256": "99ae2505c58b2c49a3efa0690a9ba10071796531f68566ea9f581c09f2e9d018",
+    "dht_dat_gpio": 42,
+    "water_signal_gpio": 1,
+    "adc_unit": 1,
+    "adc_channel": 0,
+    "gpio1_pwm_enabled": false,
+    "scope": "Two-module serial diagnostic demo only; does not run HC-SR04/ToF/LCD or full-system relay control.",
+    "actual_flash_and_measurement_evidence": "../../../../../examples/expansion_breadboard/reports/hardware_2026-10-31/"
+  },
+  "future_firmware_work_not_applied": [
+    "Remove GPIO1 servo/PWM initialization, scheduling, service and error path before using R3 water S in formal firmware.",
+    "Add DHT11 GPIO42 RMT receive and GPIO1 ADC1_CH0 acquisition in a separate approximately2second diagnostic task, preserve existing HC-SR04 measurement and control.",
+    "DHT/water readings do not alter relay logic unless user specifies their control purpose.",
+    "The future third-ToF connector is reserved hardware only. Only after user requests replacing HC, remove HC acquisition, share I2C0 GPIO8/9, sequence XSHUT10/5, assign unique sensor addresses and update third sensor status/LCD.",
+    "Build and test formal firmware when user asks; do not infer success from the standalone demo."
+  ],
+  "release_scope": {
+    "bare_pcb_manufacturing_data": "May be reviewed/released separately after CAD checks. Firmware compatibility must be disclosed.",
+    "production_with_all_r3_modules": "NOT_READY_UNTIL_FORMAL_FIRMWARE_INTEGRATION_AND_TEST",
+    "third_tof_hardware": "NOT_TESTED_RESERVED_ONLY",
+    "whole_system_load_operation": "NOT_VALIDATED_BY_TWO_MODULE_DEMO"
+  },
+  "source_sha256": {
+    "main/main.c": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472"
+  },
+  "reference_files": [
+    "main/main.c",
+    "main/lcd_display.c",
+    "examples/expansion_breadboard/main/main.c",
+    "examples/expansion_breadboard/main/dht11_decode.c",
+    "docs/wiring/expansion_breadboard/README.md"
+  ]
+}

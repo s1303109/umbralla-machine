@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32-S3 R3 孔位核對與歷史 3D 圖集</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color:#173544; background:#edf1f3; }
+  body { max-width:1400px; margin:auto; padding:24px; }
+  h1 { margin-bottom:8px; font-size:clamp(24px,4vw,38px); }
+  p { line-height:1.7; }
+  nav { display:flex; gap:12px; flex-wrap:wrap; margin:22px 0; }
+  a { color:#075d74; }
+  nav a { background:white; padding:12px 16px; border:1px solid #cbd8df; border-radius:8px; text-decoration:none; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr)); gap:22px; }
+  figure { margin:0; background:white; border-radius:12px; overflow:hidden; }
+  figure:first-child { grid-column:1 / -1; }
+  figure img { width:100%; display:block; cursor:zoom-in; }
+  figcaption { padding:16px 20px; line-height:1.6; }
+  figcaption strong { display:block; }
+  aside { background:#fff9eb; border-left:4px solid #b88423; padding:12px 20px; margin:24px 0; line-height:1.7; }
+  dialog { border:0; padding:8px; max-width:95vw; max-height:95vh; background:#fff; border-radius:8px; }
+  dialog::backdrop { background:#11242ee6; }
+  dialog img { max-width:92vw; max-height:86vh; display:block; object-fit:contain; }
+  button { display:block; margin:6px 0 10px auto; padding:8px 16px; cursor:pointer; }
+  footer { margin:24px 0; font-size:14px; color:#4d626d; }
+</style>
+<h1>ESP32-S3 R3 孔位與歷史 3D 配置</h1>
+<p>先看目前 R3 的實際孔位與新增母座；下方保留早期九個外接設備的 3D 外觀供參考。點圖片可以放大。</p>
+<aside><strong>目前 R3 新增 J10 DHT11、J11 水位板及 J12 未來 ToF3 母座。</strong> 上方最新孔位圖來自目前原生 PCB；下方五張 3D 圖及 Blender／GLB／ZIP 仍是 R2 改版前快照，未加入新母座或這兩片新模組，不能作 R3 製造依據。J12 與超聲波共用 GPIO5，兩者不得同時接入；第三顆 ToF 仍為未實測預留。請查看 <a href="../reports/expansion_r3_2026-10-31/mechanical/dimension_check_r3_1to1.pdf">R3 1：1 尺寸 PDF</a>、<a href="../reports/expansion_r3_2026-10-31/mechanical/pcb_front_r3.svg">R3 原生前視圖</a> 與 <a href="../README.md">目前 PCB 說明</a>。</aside>
+<nav>
+  <a href="esp32s3_complete_assembly.blend" download>下載改版前 Blender 模型</a>
+  <a href="esp32s3_complete_assembly.glb" download>下載改版前 GLB 模型</a>
+  <a href="README.md">模型說明</a>
+</nav>
+<figure id="r3-current"><img src="../reports/expansion_r3_2026-10-31/mechanical/dimension_check_r3_1to1_preview.png" alt="目前 R3 原生 PCB 的一比一孔位圖，綠色標示新增 J10、J11、J12"><figcaption><strong>目前 R3：新增外接母座的實際孔位</strong>J10＝DHT11、J11＝水位板、J12＝未來 ToF3。這張是原生 CAD 尺寸圖；列印請使用上方 PDF 並選 100%。以下五張 3D 圖為歷史版本。</figcaption></figure>
+<div class="grid">
+  <figure><img src="renders/01_overall_3d.png" alt="全部設備與外接線束的立體總覽"><figcaption><strong>01　整體實物配置</strong>LCD、D-50B 電源、兩顆繼電器、兩顆 ToF、HC-SR04、24V 馬達與 110V 鼓風機。</figcaption></figure>
+  <figure><img src="renders/02_top_layout.png" alt="設備俯視布局"><figcaption><strong>02　俯視布局</strong>查看設備相對位置、插座與線束走向。</figcaption></figure>
+  <figure><img src="renders/03_carrier_closeup.png" alt="載板與板上元件近照"><figcaption><strong>03　載板近照</strong>ESP32-S3、排母、電阻、S9014、1N5408 與各個外接接口。</figcaption></figure>
+  <figure><img src="renders/04_esp32_exploded.png" alt="ESP32 插入排母的拆解圖"><figcaption><strong>04　ESP32 插接拆解</strong>開發板向上抬起，露出兩排排母與 44 支插腳。</figcaption></figure>
+  <figure><img src="renders/05_external_sensors.png" alt="兩顆 ToF 和超聲波感測器近照"><figcaption><strong>05　外接感測器</strong>六腳長板 ToF1、四腳小板 ToF2 與 HC-SR04。</figcaption></figure>
+</div>
+<aside><strong>ToF 插座旁的三腳公排針：</strong>JP2、JP3 分別選擇 ToF1、ToF2 的供電。短接 1–2 腳為 3.3V，2–3 腳為 5V；使用者已確認兩顆都用 3.3V，因此 R2 裝配時兩組都裝 1–2 跳線帽；舊圖保持開路的外觀尚未同步。I²C 上拉電位仍需量測。感測器外接線接在黑色排母 J3、J4。</aside>
+<footer>外接裝置依照片建立近似外觀，白色底座與間距為展示配置。J1／J8／J9 顯示 2.54mm 排母意圖，實際 PCB 已在後續 R2 改為相同腳距；舊模型的其他細節尚未同步 R2，排母電流規格仍待確認。灰色鼓風機線束表示負載關係，並非完整交流配線圖。</footer>
+<dialog id="zoom"><button type="button">關閉／Esc</button><img alt="放大的 3D 配置圖"></dialog>
+<script>
+  const zoom = document.querySelector('#zoom');
+  document.querySelectorAll('figure img').forEach(img => img.addEventListener('click', () => {
+    zoom.querySelector('img').src = img.src;
+    zoom.querySelector('img').alt = img.alt;
+    zoom.showModal();
+  }));
+  zoom.querySelector('button').addEventListener('click', () => zoom.close());
+  zoom.addEventListener('click', e => { if (e.target === zoom) zoom.close(); });
+</script>
+</html>

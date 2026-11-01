@@ -1,0 +1,17 @@
+i2c_r2200_c400
+VDD supply 0 3.3
+Rpu supply bus 2200
+Cbus bus 0 4e-10
+VC ctrl 0 PWL(0 1 1u 1 1.01u 0 100u 0)
+Sbus bus 0 ctrl 0 OD
+.model OD SW(Ron=10 Roff=1e12 Vt=0.5 Vh=0)
+.options reltol=1e-6
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 10n 100u
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/raw/i2c_r2200_c400.dat v(bus)
+quit
+.endc
+.end

@@ -1,0 +1,2475 @@
+{
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_archive_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+  "native_vrml_sha256": "cc4eed54af604e91a9f069921b8f2379290f5772dd24f6cc31e74f1affd78d80",
+  "geometry_snapshot_sha256": "38f887773e580c695fef656b0a64863bc642bc7cfa45b6d0fe7732ca9140569b",
+  "board_mm": [
+    91.44,
+    76.2,
+    1.6
+  ],
+  "origin_mm": [
+    132.394,
+    94.135
+  ],
+  "holes": [
+    {
+      "reference": "J12",
+      "pin": "1",
+      "center_mm": [
+        -38.10000000000001,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J12",
+      "pin": "2",
+      "center_mm": [
+        -35.56,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J12",
+      "pin": "3",
+      "center_mm": [
+        -33.02000000000001,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J12",
+      "pin": "4",
+      "center_mm": [
+        -30.480000000000004,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J12",
+      "pin": "5",
+      "center_mm": [
+        -27.940000000000012,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J12",
+      "pin": "6",
+      "center_mm": [
+        -25.400000000000006,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J11",
+      "pin": "1",
+      "center_mm": [
+        13.207999999999998,
+        -25.39999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J11",
+      "pin": "2",
+      "center_mm": [
+        15.74799999999999,
+        -25.39999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J11",
+      "pin": "3",
+      "center_mm": [
+        18.287999999999982,
+        -25.39999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP1",
+      "pin": "1",
+      "center_mm": [
+        -30.480000000000004,
+        -17.78
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP1",
+      "pin": "2",
+      "center_mm": [
+        -27.940000000000012,
+        -17.78
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "H2",
+      "pin": "",
+      "center_mm": [
+        -43.18000000000001,
+        -35.55999999999999
+      ],
+      "diameter_mm": 2.7,
+      "kind": "np_thru_hole",
+      "plated": false
+    },
+    {
+      "reference": "J3",
+      "pin": "1",
+      "center_mm": [
+        -17.78,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pin": "2",
+      "center_mm": [
+        -15.240000000000009,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pin": "3",
+      "center_mm": [
+        -12.700000000000003,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pin": "4",
+      "center_mm": [
+        -10.16000000000001,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pin": "5",
+      "center_mm": [
+        -7.6200000000000045,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pin": "6",
+      "center_mm": [
+        -5.0800000000000125,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "H1",
+      "pin": "",
+      "center_mm": [
+        -43.18000000000001,
+        35.56
+      ],
+      "diameter_mm": 2.7,
+      "kind": "np_thru_hole",
+      "plated": false
+    },
+    {
+      "reference": "D1",
+      "pin": "A",
+      "center_mm": [
+        -15.240000000000009,
+        33.02
+      ],
+      "diameter_mm": 1.6,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "D1",
+      "pin": "K",
+      "center_mm": [
+        -30.480000000000004,
+        33.02
+      ],
+      "diameter_mm": 1.6,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J4",
+      "pin": "1",
+      "center_mm": [
+        0.0,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J4",
+      "pin": "2",
+      "center_mm": [
+        2.539999999999992,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J4",
+      "pin": "3",
+      "center_mm": [
+        5.079999999999984,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J4",
+      "pin": "4",
+      "center_mm": [
+        7.6200000000000045,
+        -29.209999999999994
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J6",
+      "pin": "1",
+      "center_mm": [
+        -38.10000000000001,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J6",
+      "pin": "2",
+      "center_mm": [
+        -38.10000000000001,
+        22.86
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J6",
+      "pin": "3",
+      "center_mm": [
+        -38.10000000000001,
+        20.320000000000007
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J7",
+      "pin": "1",
+      "center_mm": [
+        33.01999999999998,
+        -30.47999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J7",
+      "pin": "2",
+      "center_mm": [
+        35.56,
+        -30.47999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J7",
+      "pin": "3",
+      "center_mm": [
+        38.099999999999994,
+        -30.47999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "H3",
+      "pin": "",
+      "center_mm": [
+        43.18000000000001,
+        -35.55999999999999
+      ],
+      "diameter_mm": 2.7,
+      "kind": "np_thru_hole",
+      "plated": false
+    },
+    {
+      "reference": "J5",
+      "pin": "1",
+      "center_mm": [
+        22.859999999999985,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J5",
+      "pin": "2",
+      "center_mm": [
+        25.400000000000006,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J5",
+      "pin": "3",
+      "center_mm": [
+        27.939999999999998,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J5",
+      "pin": "4",
+      "center_mm": [
+        30.47999999999999,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "1",
+      "center_mm": [
+        -25.400000000000006,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "2",
+      "center_mm": [
+        -22.86,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "3",
+      "center_mm": [
+        -20.320000000000007,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "4",
+      "center_mm": [
+        -17.78,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "5",
+      "center_mm": [
+        -15.240000000000009,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "6",
+      "center_mm": [
+        -12.700000000000003,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "7",
+      "center_mm": [
+        -10.16000000000001,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "8",
+      "center_mm": [
+        -7.6200000000000045,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "9",
+      "center_mm": [
+        -5.0800000000000125,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "10",
+      "center_mm": [
+        -2.539999999999992,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "11",
+      "center_mm": [
+        0.0,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "12",
+      "center_mm": [
+        2.539999999999992,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "13",
+      "center_mm": [
+        5.079999999999984,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "14",
+      "center_mm": [
+        7.6200000000000045,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "15",
+      "center_mm": [
+        10.159999999999997,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pin": "16",
+      "center_mm": [
+        12.699999999999989,
+        25.400000000000006
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R4",
+      "pin": "1",
+      "center_mm": [
+        38.099999999999994,
+        19.05000000000001
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R4",
+      "pin": "2",
+      "center_mm": [
+        30.47999999999999,
+        19.05000000000001
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.1",
+      "center_mm": [
+        40.639999999999986,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.2",
+      "center_mm": [
+        38.099999999999994,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.3",
+      "center_mm": [
+        35.56,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.4",
+      "center_mm": [
+        33.01999999999998,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.5",
+      "center_mm": [
+        30.47999999999999,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.6",
+      "center_mm": [
+        27.939999999999998,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.7",
+      "center_mm": [
+        25.400000000000006,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.8",
+      "center_mm": [
+        22.859999999999985,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.9",
+      "center_mm": [
+        20.319999999999993,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.10",
+      "center_mm": [
+        17.78,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.11",
+      "center_mm": [
+        15.23999999999998,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.12",
+      "center_mm": [
+        12.699999999999989,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.13",
+      "center_mm": [
+        10.159999999999997,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.14",
+      "center_mm": [
+        7.6200000000000045,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.15",
+      "center_mm": [
+        5.079999999999984,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.16",
+      "center_mm": [
+        2.539999999999992,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.17",
+      "center_mm": [
+        0.0,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.18",
+      "center_mm": [
+        -2.539999999999992,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.19",
+      "center_mm": [
+        -5.0800000000000125,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.20",
+      "center_mm": [
+        -7.6200000000000045,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.21",
+      "center_mm": [
+        -10.16000000000001,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J1.22",
+      "center_mm": [
+        -12.700000000000003,
+        13.969999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.1",
+      "center_mm": [
+        40.639999999999986,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.2",
+      "center_mm": [
+        38.099999999999994,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.3",
+      "center_mm": [
+        35.56,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.4",
+      "center_mm": [
+        33.01999999999998,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.5",
+      "center_mm": [
+        30.47999999999999,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.6",
+      "center_mm": [
+        27.939999999999998,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.7",
+      "center_mm": [
+        25.400000000000006,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.8",
+      "center_mm": [
+        22.859999999999985,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.9",
+      "center_mm": [
+        20.319999999999993,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.10",
+      "center_mm": [
+        17.78,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.11",
+      "center_mm": [
+        15.23999999999998,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.12",
+      "center_mm": [
+        12.699999999999989,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.13",
+      "center_mm": [
+        10.159999999999997,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.14",
+      "center_mm": [
+        7.6200000000000045,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.15",
+      "center_mm": [
+        5.079999999999984,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.16",
+      "center_mm": [
+        2.539999999999992,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.17",
+      "center_mm": [
+        0.0,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.18",
+      "center_mm": [
+        -2.539999999999992,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.19",
+      "center_mm": [
+        -5.0800000000000125,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.20",
+      "center_mm": [
+        -7.6200000000000045,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.21",
+      "center_mm": [
+        -10.16000000000001,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "A1",
+      "pin": "J2.22",
+      "center_mm": [
+        -12.700000000000003,
+        -11.429999999999993
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "Q2",
+      "pin": "B",
+      "center_mm": [
+        33.01999999999998,
+        -20.319999999999993
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "Q2",
+      "pin": "C",
+      "center_mm": [
+        35.56,
+        -20.319999999999993
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "Q2",
+      "pin": "E",
+      "center_mm": [
+        30.47999999999999,
+        -20.319999999999993
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J8",
+      "pin": "1",
+      "center_mm": [
+        11.430000000000007,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J8",
+      "pin": "2",
+      "center_mm": [
+        13.969999999999999,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R5",
+      "pin": "1",
+      "center_mm": [
+        27.939999999999998,
+        19.05000000000001
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R5",
+      "pin": "2",
+      "center_mm": [
+        20.319999999999993,
+        19.05000000000001
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R2",
+      "pin": "1",
+      "center_mm": [
+        22.859999999999985,
+        -25.39999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R2",
+      "pin": "2",
+      "center_mm": [
+        30.47999999999999,
+        -25.39999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R1",
+      "pin": "1",
+      "center_mm": [
+        22.859999999999985,
+        -16.50999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R1",
+      "pin": "2",
+      "center_mm": [
+        30.47999999999999,
+        -16.50999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP2",
+      "pin": "1",
+      "center_mm": [
+        -17.78,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP2",
+      "pin": "2",
+      "center_mm": [
+        -15.240000000000009,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP2",
+      "pin": "3",
+      "center_mm": [
+        -12.700000000000003,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J10",
+      "pin": "1",
+      "center_mm": [
+        13.207999999999998,
+        -16.50999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J10",
+      "pin": "2",
+      "center_mm": [
+        15.74799999999999,
+        -16.50999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J10",
+      "pin": "3",
+      "center_mm": [
+        18.287999999999982,
+        -16.50999999999999
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pin": "1",
+      "center_mm": [
+        33.01999999999998,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pin": "2",
+      "center_mm": [
+        35.56,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pin": "3",
+      "center_mm": [
+        38.099999999999994,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J9",
+      "pin": "1",
+      "center_mm": [
+        -3.8100000000000023,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "J9",
+      "pin": "2",
+      "center_mm": [
+        -1.2700000000000102,
+        33.02
+      ],
+      "diameter_mm": 1.1,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R3",
+      "pin": "1",
+      "center_mm": [
+        33.01999999999998,
+        -25.39999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "R3",
+      "pin": "2",
+      "center_mm": [
+        40.639999999999986,
+        -25.39999999999999
+      ],
+      "diameter_mm": 0.8,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP3",
+      "pin": "1",
+      "center_mm": [
+        0.0,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP3",
+      "pin": "2",
+      "center_mm": [
+        2.539999999999992,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "reference": "JP3",
+      "pin": "3",
+      "center_mm": [
+        5.079999999999984,
+        -21.58999999999999
+      ],
+      "diameter_mm": 1.0,
+      "kind": "thru_hole",
+      "plated": true
+    },
+    {
+      "center_mm": [
+        0.7620000000000005,
+        -16.50999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        1.2699999999999818,
+        12.700001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -0.7620000000000005,
+        -19.049999999999997
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -38.10000000000001,
+        -22.35199999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        20.319999999999993,
+        28.956000000000003
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -24.638000000000005,
+        22.86
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        40.639999999999986,
+        -18.795999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -24.638000000000005,
+        14.732
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -8.128,
+        11.176000000000002
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        4.572000000000003,
+        11.176000000000002
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -13.462000000000003,
+        -31.495999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -10.16000000000001,
+        -24.129999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        11.430000000000007,
+        -24.129999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        24.129999999999995,
+        8.89
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        26.162000000000006,
+        15.240000000000009
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -25.400000000000006,
+        8.89
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        28.448000000000008,
+        -23.87599999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        23.876000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        -16.256
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        -20.06599999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        32.00399999999999,
+        23.876000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -12.700000000000003,
+        -12.953999999999994
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -22.86,
+        15.748000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -10.922000000000011,
+        -9.905999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -12.700000000000003,
+        -17.78
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        9.144000000000005,
+        -30.47999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        22.859999999999985,
+        15.748000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -3.8100000000000023,
+        10.414000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        2.0319999999999823,
+        10.414000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        -12.699999999999989
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -2.0320000000000107,
+        -9.905999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        8.889999999999986,
+        9.652000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        0.5079999999999814,
+        9.652000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        10.159999999999997,
+        -29.209999999999994
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        28.701999999999998,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -20.320001000000005,
+        21.84400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        32.76599999999999,
+        21.84400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -17.78,
+        -9.143999999999991
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -15.240000000000009,
+        -7.61999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        20.066000000000003,
+        -7.61999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -11.430001000000004,
+        14.732
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        22.605999999999995,
+        11.938001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -8.89,
+        -8.38199999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -7.6200000000000045,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -5.0800000000000125,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -2.539999999999992,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        21.843999999999994,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        19.049999999999983,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        0.0,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        17.525999999999982,
+        17.52600000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        2.539999999999992,
+        17.52600000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        7.6200000000000045,
+        18.28800000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -1.2700000000000102,
+        18.28800000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        21.082000000000008
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        10.159999999999997,
+        21.082000000000008
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        -10.159999999999997
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        29.210000000000008,
+        -24.63799999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    }
+  ],
+  "vias": [
+    {
+      "center_mm": [
+        0.7620000000000005,
+        -16.50999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        1.2699999999999818,
+        12.700001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -0.7620000000000005,
+        -19.049999999999997
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -38.10000000000001,
+        -22.35199999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        20.319999999999993,
+        28.956000000000003
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -24.638000000000005,
+        22.86
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        40.639999999999986,
+        -18.795999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -24.638000000000005,
+        14.732
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -8.128,
+        11.176000000000002
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        4.572000000000003,
+        11.176000000000002
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -13.462000000000003,
+        -31.495999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -10.16000000000001,
+        -24.129999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        11.430000000000007,
+        -24.129999999999995
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        24.129999999999995,
+        8.89
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        26.162000000000006,
+        15.240000000000009
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -25.400000000000006,
+        8.89
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        28.448000000000008,
+        -23.87599999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        23.876000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        -16.256
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -14.224000000000004,
+        -20.06599999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        32.00399999999999,
+        23.876000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -12.700000000000003,
+        -12.953999999999994
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -22.86,
+        15.748000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -10.922000000000011,
+        -9.905999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -12.700000000000003,
+        -17.78
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        9.144000000000005,
+        -30.47999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        22.859999999999985,
+        15.748000000000005
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -3.8100000000000023,
+        10.414000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        2.0319999999999823,
+        10.414000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        -12.699999999999989
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -2.0320000000000107,
+        -9.905999999999992
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        8.889999999999986,
+        9.652000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        0.5079999999999814,
+        9.652000000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        10.159999999999997,
+        -29.209999999999994
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        28.701999999999998,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -20.320001000000005,
+        21.84400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        32.76599999999999,
+        21.84400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -17.78,
+        -9.143999999999991
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -15.240000000000009,
+        -7.61999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        20.066000000000003,
+        -7.61999999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -11.430001000000004,
+        14.732
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        22.605999999999995,
+        11.938001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -8.89,
+        -8.38199999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -7.6200000000000045,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -5.0800000000000125,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -2.539999999999992,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        21.843999999999994,
+        16.76400000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        19.049999999999983,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        0.0,
+        20.320000000000007
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        17.525999999999982,
+        17.52600000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        2.539999999999992,
+        17.52600000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        7.6200000000000045,
+        18.28800000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        -1.2700000000000102,
+        18.28800000000001
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        21.082000000000008
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        10.159999999999997,
+        21.082000000000008
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        3.8100000000000023,
+        -10.159999999999997
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    },
+    {
+      "center_mm": [
+        29.210000000000008,
+        -24.63799999999999
+      ],
+      "diameter_mm": 0.3,
+      "plated": true,
+      "kind": "via"
+    }
+  ],
+  "hole_counts": {
+    "component_PTH": 122,
+    "via_PTH": 57,
+    "NPTH": 3,
+    "total": 182
+  },
+  "texture_resolution": [
+    6400,
+    5333
+  ],
+  "meshes": {
+    "SHAPE_1": {
+      "vertices": 6068,
+      "faces": 6792
+    },
+    "SHAPE_2": {
+      "vertices": 18204,
+      "faces": 6068
+    },
+    "SHAPE_3": {
+      "vertices": 8591,
+      "faces": 8702
+    },
+    "SHAPE_4": {
+      "vertices": 4719,
+      "faces": 5033
+    },
+    "SHAPE_5": {
+      "vertices": 15008,
+      "faces": 13853
+    },
+    "SHAPE_6": {
+      "vertices": 4719,
+      "faces": 5033
+    },
+    "SHAPE_7": {
+      "vertices": 14459,
+      "faces": 14161
+    }
+  },
+  "appearance": {
+    "soldermask": "green",
+    "silkscreen": "white",
+    "finish": "silver lead-free HASL, visual approximation",
+    "via_treatment": "tented both sides; visual membrane, not filled holes"
+  },
+  "assumptions": [
+    "Material color, solder finish microtexture and lighting are visual approximations.",
+    "No factory-added traceability marks are invented.",
+    "Bare board only: no mounted components, sockets, headers, solder joints or external equipment."
+  ],
+  "texture_sha256": {
+    "textures/back_copper_relief.png": "c6e87c656f1d43fa361f57bf7c031f39c83ea127a345c611e4138f136fafd1f6",
+    "textures/front_copper_relief.png": "a9e3059a04b9103ddc6b3e90db57a5c3bfcd725e99585734e68f0e8cbf867a14"
+  }
+}

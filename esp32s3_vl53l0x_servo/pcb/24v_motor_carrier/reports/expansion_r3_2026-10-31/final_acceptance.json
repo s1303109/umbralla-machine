@@ -1,0 +1,170 @@
+{
+  "status": "R3_BARE_PCB_PROTOTYPE_READY_BREADBOARD_INPUTS_AND_LCD_CONFIRMED",
+  "generated_utc": "2026-10-31T11:45:49.229018+00:00",
+  "ready_for_bare_pcb_prototype": true,
+  "physical_new_pcb_fabricated_or_powered": false,
+  "full_system_loaded_validation": "NOT_VERIFIED",
+  "actual_breadboard_inputs_tested": true,
+  "integrated_firmware_flashed": true,
+  "lcd_and_live_values_confirmed_by_user": true,
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_schematic_sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+  "design_contract_sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
+  "native_checks": {
+    "ERC_violations": 0,
+    "DRC_violations": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "functional_nets": 35,
+    "configured_individual_exclusions": 0,
+    "inherited_ignored_rules": [
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "missing_courtyard",
+      "npth_inside_courtyard",
+      "pth_inside_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ]
+  },
+  "manufacturing": {
+    "archive": "fabrication/prototype_r3_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+    "sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+    "bytes": 92931,
+    "gerber_layers": 7,
+    "drill_counts": {
+      "plated": 179,
+      "nonplated": 3,
+      "total": 182
+    },
+    "board": {
+      "size_mm": [
+        91.44,
+        76.2
+      ],
+      "layers": 2,
+      "thickness_mm": 1.6
+    },
+    "CRC": "passed"
+  },
+  "interfaces": {
+    "J10": {
+      "pins_1_to_n": [
+        "3V3",
+        "DHT11_DAT",
+        "GND"
+      ],
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1
+    },
+    "J11": {
+      "pins_1_to_n": [
+        "WATER_ADC",
+        "3V3",
+        "GND"
+      ],
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1
+    },
+    "J12": {
+      "pins_1_to_n": [
+        "3V3",
+        "GND",
+        "TOF1_SCL",
+        "TOF1_SDA",
+        null,
+        "HC_TRIG"
+      ],
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1
+    }
+  },
+  "current_firmware": {
+    "app_sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+    "HC_SR04_retained": true,
+    "DHT11_GPIO": 42,
+    "water_ADC_GPIO": 1,
+    "GPIO1_PWM_removed": true,
+    "DHT_water_used_for_relay_control": false,
+    "future_ToF3_enabled": false,
+    "valid_three_distance_cycles": 251,
+    "valid_DHT_and_water_samples_each": 16,
+    "observed_relay_states": [
+      "OFF"
+    ],
+    "physical_load_actuation_tested": false
+  },
+  "hardware": {
+    "four_phases": [
+      "dry",
+      "half_immersed",
+      "deeper_immersed",
+      "wiped_dry_return"
+    ],
+    "valid_DHT_samples": 68,
+    "errors": 0,
+    "scope": "User-confirmed breadboard input states, not the manufactured carrier or loads"
+  },
+  "source_delta": {
+    "footprints": 23,
+    "all_existing_positions_and_rotations": true,
+    "all_existing_footprints_values_and_pad_geometry": true,
+    "original_tracks_and_vias_unchanged": 387,
+    "original_power_copper_unchanged": true,
+    "outline_layers_board_thickness_and_setup_unchanged": true,
+    "intentional_nc_pad_changes": [
+      {
+        "reference": "A1",
+        "pad": "J2.4",
+        "old_net": "unconnected-(A1-GPIO1-PadJ2.4)",
+        "new_net": "WATER_ADC"
+      },
+      {
+        "reference": "A1",
+        "pad": "J2.6",
+        "old_net": "unconnected-(A1-GPIO42-PadJ2.6)",
+        "new_net": "DHT11_DAT"
+      }
+    ]
+  },
+  "contract_metadata_followup": {
+    "earlier_native_audit_contract_sha256": "7161efd8432a4d04a4753b93fac26fd2f3ce15d113b8b8d7b52689782b299dfb",
+    "final_contract_sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
+    "explanation": "Runtime acceptance/status metadata was finalized after the native CAD audit. CAD hashes and all named net endpoints remain identical; current contract was independently matched to the final native netlist above."
+  },
+  "simulation": {
+    "named_endpoint_checks": 34,
+    "assertions_passed": 10,
+    "evidence_files_verified": 214,
+    "conditional_models_only": true,
+    "netlist_sha256": "4e14dc25246fc50d7a36da1b9eff2ab378ab68c9c1957f10243a0ec1a4916929"
+  },
+  "mechanical": {
+    "pad_centers_verified": 125,
+    "new_socket_nominal_envelopes_clear": true,
+    "actual_unbranded_socket_housing_fit": "PENDING_PHYSICAL_DRY_FIT",
+    "print_pdf": "mechanical/dimension_check_r3_1to1.pdf"
+  },
+  "documents_local_links_checked": 107,
+  "remaining_before_loaded_operation": [
+    "Manufactured PCB unpowered continuity, current-limited first power and actual rail measurements",
+    "Retained unknown-brand power sockets, mating contacts, cables current/temperature capability",
+    "Physical S9014 EBC mapping and actual K1/K2 module input/current/boot behavior",
+    "D50B light-load regulation and 24V1A supply vs motor startup/stall demand",
+    "Relay DC load rating, flyback transient/thermal and protection under actual load",
+    "Third ToF is only a reservation; leave J12 empty with current HC firmware. HC and ToF3 share GPIO5 and are mutually exclusive.",
+    "Water readings are ADC counts, not calibrated liquid height; long-term electrode behavior is unqualified"
+  ],
+  "evidence_reports_sha256": {
+    "fabrication/prototype_r3_2026-10-31_final/reports/release_audit.json": "4dc5b4c7b385bc1f5d8c9146b758b0a78f1601f3a45947c659c5d36a47f343e6",
+    "fabrication/prototype_r3_2026-10-31_final/reports/validation.json": "29f23b4a843484371bb6d642c5e4725b180a541a71f0fd99d291d39ec571f932",
+    "reports/expansion_r3_2026-10-31/native_cad_validation.json": "8a923b54d2ebedd61cdfa482317248ee5c9640948aa8d8c2c661788db5cf8f82",
+    "reports/expansion_r3_2026-10-31/hardware_test_result.json": "b17bf3268c8b3634b79fa6a531b3f182b4f1fc87e355210719df276a9685fadc",
+    "reports/expansion_r3_2026-10-31/integrated_runtime_result.json": "2ffed8fffc9632d577857628c9531c90986c4d6f0a83cb76801d3a9794947bd9",
+    "reports/expansion_r3_2026-10-31/firmware/source_comparison.json": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+    "reports/expansion_r3_2026-10-31/mechanical/dimension_review_evidence.json": "0be62b4350b73318210b13302cf5dbd622b9618a5228bd7af6d1c1936c98bf48",
+    "reports/expansion_r3_2026-10-31/simulation/results.json": "b6f8fd7af0c4218cdbbd460375822f74e230fae31ff02ed0b12a024f8338fe0f",
+    "reports/expansion_r3_2026-10-31/simulation/evidence_manifest.json": "22aa8d031fa01fb9c4a861885006b6825141170a40c980b7a95f4b2d1028ff7c"
+  }
+}

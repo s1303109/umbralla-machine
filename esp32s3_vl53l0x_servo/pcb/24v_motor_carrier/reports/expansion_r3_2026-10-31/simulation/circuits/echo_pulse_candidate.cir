@@ -1,0 +1,18 @@
+echo_pulse_candidate
+VECHO echo 0 PULSE(0 5 1m 20n 20n 2m 5m)
+R4 echo gpio 10k
+R5 gpio 0 15k
+Cnode gpio 0 30p
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 1u 6m
+set hcopydevtype=svg
+set color0=white
+set color1=black
+hardcopy /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/simulation/charts/ngspice_echo_pulse_candidate.svg v(echo) v(gpio)
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/simulation/raw/echo_pulse_candidate.dat v(echo) v(gpio)
+quit
+.endc
+.end

@@ -1,0 +1,18 @@
+water_r100
+VSENSOR sig 0 0
+Rsource sig adc 100
+Rleak adc 0 1G
+Bidealcode idealcode 0 V=4095*max(0,min(1,v(adc)/3.1))
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+dc VSENSOR 0 3.6 0.01
+set hcopydevtype=svg
+set color0=white
+set color1=black
+hardcopy /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/charts/ngspice_water_r100.svg v(adc)
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/raw/water_r100.dat v(adc) v(idealcode)
+quit
+.endc
+.end

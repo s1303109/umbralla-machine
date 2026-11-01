@@ -91,9 +91,11 @@ for n in [2,3,4,6,16]:
 for n in [2,3]:
     pads=[(str(i+1),i*5.08,0,2.8,1.3,'rect' if i==0 else 'circle','thru_hole') for i in range(n)]
     footprint(f'Terminal_1x{n}_P5.08_GENERIC',pads,(-2.79,-4.25,(n-1)*5.08+2.79,4.25),(-2.54,-4,(n-1)*5.08+2.54,4))
-footprint('R_Axial_P7.62', [('1',0,0,1.8,.8,'circle','thru_hole'),('2',7.62,0,1.8,.8,'circle','thru_hole')],(-1.2,-1.5,8.82,1.5),(1.66,-1.15,5.96,1.15))
+    pads=[(str(i+1),i*2.54,0,2,1.1,'rect' if i==0 else 'circle','thru_hole') for i in range(n)]
+    footprint(f'Socket_1x{n}_P2.54_Power_VERIFY',pads,(-1.7,-1.7,(n-1)*2.54+1.7,1.7),(-1.27,-1.27,(n-1)*2.54+1.27,1.27))
+footprint('R_Axial_P7.62', [('1',0,0,1.8,.8,'circle','thru_hole'),('2',7.62,0,1.8,.8,'circle','thru_hole')],(-1.2,-1.55,8.82,1.55),(.41,-1.3,7.21,1.3))
 footprint('NPN_EBC_Wire_Form_VERIFY',[('E',-2.54,0,1.8,1,'circle','thru_hole'),('B',0,0,1.8,1,'circle','thru_hole'),('C',2.54,0,1.8,1,'circle','thru_hole')],(-3.8,-1.52,3.8,1.52),(-3.55,-1.27,3.55,1.27),[('E B C / VERIFY',0,2.5)])
-footprint('D_DO201_P15.24',[('K',0,0,3,1.3,'rect','thru_hole'),('A',15.24,0,3,1.3,'circle','thru_hole')],(-1.75,-2.85,16.99,2.85),(2.87,-2.6,12.37,2.6),[('K BAND',0,-4)])
+footprint('D_DO201_P15.24',[('K',0,0,3.2,1.6,'rect','thru_hole'),('A',15.24,0,3.2,1.6,'circle','thru_hole')],(-1.85,-3.05,17.09,3.05),(2.87,-2.8,12.37,2.8),[('K BAND',0,-4)])
 footprint('MountingHole_2.7_GENERIC',[('',0,0,2.7,2.7,'circle','np_thru_hole')],(-1.6,-1.6,1.6,1.6),(-1.35,-1.35,1.35,1.35))
 
 COMP=copy.deepcopy(CON['components'])
@@ -101,13 +103,13 @@ for ref,pos in {'H1':(33.02,33.02),'H2':(33.02,104.14),'H3':(119.38,104.14)}.ite
 for ref,c in COMP.items():
     if ref=='A1':c.update(symbol=espname,fp='YD-ESP32-S3_2x22_P2.54mm_Row25.40mm',value='YD-ESP32-S3 N16R8 SOCKET')
     elif ref.startswith('R'):c.update(symbol='R',fp='R_Axial_P7.62')
-    elif ref=='Q2':c.update(symbol='NPN_EBC',fp='NPN_EBC_Wire_Form_VERIFY',value='NPN E/B/C VERIFY PART')
+    elif ref=='Q2':c.update(symbol='NPN_EBC',fp='NPN_EBC_Wire_Form_VERIFY',value='S9014 C331 / EBC VERIFY')
     elif ref=='D1':c.update(symbol='D_KA',fp='D_DO201_P15.24')
     elif ref.startswith('H'):c.update(symbol='MountingHole',fp='MountingHole_2.7_GENERIC')
     else:
         c['symbol']='Connector_'+ref
         c['value']=c.get('kind',ref)
-        c['fp']=f'Terminal_1x{len(c["pins"])}_P5.08_GENERIC' if ref in ['J1','J8','J9'] else f'Header_1x{len(c["pins"])}_P2.54'
+        c['fp']=f'Socket_1x{len(c["pins"])}_P2.54_Power_VERIFY' if ref in ['J1','J8','J9'] else f'Header_1x{len(c["pins"])}_P2.54'
         labelmap=c.get('pin_labels',{})
         SYMS[c['symbol']]=symbol_graph(c['symbol'],{n:labelmap.get(n,net or 'NC') for n,net in c['pins'].items()})
 for name,kind in [('R','resistor'),('NPN_EBC','npn'),('D_KA','diode'),('MountingHole','mount')]:SYMS[name]=symbol_graph(name,{},kind)
@@ -157,6 +159,7 @@ for i,(s,x,y,size) in enumerate([
 
 # Physical low-voltage carrier placement; 91.44 x 76.20 mm bounding box.
 PLAC={'A1':(116.84,67.31,270),'J1':(106.68,35.56,0),'J8':(86.36,35.56,0),'J9':(71.12,35.56,0),'D1':(45.72,35.56,0),'J2':(50.8,43.18,0),'J5':(99.06,43.18,0),'R4':(114.3,49.53,180),'R5':(104.14,49.53,180),'J6':(38.1,43.18,270),'JP1':(45.72,86.36,0),'JP2':(58.42,90.17,0),'JP3':(76.2,90.17,0),'J3':(58.42,97.79,0),'J4':(76.2,97.79,0),'R1':(99.06,85.09,0),'Q2':(109.22,88.9,0),'R2':(99.06,93.98,0),'R3':(109.22,93.98,0),'J7':(109.22,99.06,0),'H1':(33.02,33.02,0),'H2':(33.02,104.14,0),'H3':(119.38,104.14,0)}
+PLAC.update(J1=(109.22,35.56,0),J8=(87.63,35.56,0),J9=(72.39,35.56,0))
 b=P.BOARD();b.SetCopperLayerCount(2)
 settings=b.GetDesignSettings();settings.m_MinClearance=mm(.2);settings.m_TrackMinWidth=mm(.254);settings.m_CopperEdgeClearance=mm(.25);settings.m_HoleClearance=mm(.25);settings.m_HoleToHoleMin=mm(.25)
 nets={}
@@ -199,11 +202,11 @@ for value,x,y,size,layer in [('DRAFT - NO MAINS - VERIFY PARTS',74,103.5,1.0,P.F
 fixed=[]
 def add_path(net,layer,pts,width):
     for a,z in zip(pts,pts[1:]):fixed.append(dict(net=net,layer=layer,x1=a[0],y1=a[1],x2=z[0],y2=z[1],width=width))
-add_path('+24V',0,[(116.84,35.56),(116.84,32.258),(86.36,32.258),(86.36,35.56)],2.032)
-add_path('MOTOR_SW24',1,[(91.44,35.56),(91.44,39.116),(45.72,39.116),(45.72,35.56)],2.032)
-add_path('MOTOR_SW24',1,[(71.12,35.56),(71.12,39.116)],2.032)
+add_path('+24V',0,[(114.3,35.56),(114.3,32.258),(87.63,32.258),(87.63,35.56)],2.032)
+add_path('MOTOR_SW24',1,[(90.17,35.56),(90.17,39.116),(45.72,39.116),(45.72,35.56)],2.032)
+add_path('MOTOR_SW24',1,[(72.39,35.56),(72.39,39.116)],2.032)
 add_path('GND',0,[(60.96,35.56),(60.96,39.624),(111.76,39.624),(111.76,35.56)],2.032)
-add_path('GND',0,[(76.2,35.56),(76.2,39.624)],2.032)
+add_path('GND',0,[(74.93,35.56),(74.93,39.624)],2.032)
 for tr in fixed:
     t=P.PCB_TRACK(b);t.SetStart(point(tr['x1'],tr['y1']));t.SetEnd(point(tr['x2'],tr['y2']));t.SetWidth(mm(tr['width']));t.SetLayer(P.F_Cu if tr['layer']==0 else P.B_Cu);t.SetNet(nets[tr['net']]);b.Add(t)
 pads=[]

@@ -1,0 +1,31 @@
+{
+  "source_pcb_sha256": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+  "source_unchanged": true,
+  "geometry_pad_centers_match_native_pcbnew": true,
+  "page_mm": [
+    297,
+    210
+  ],
+  "drawing_board_mm": [
+    91.44,
+    76.20000000000002
+  ],
+  "calibration_ruler_mm": 100,
+  "native_pcb_pad_count": 113,
+  "conditional_Q2_clearance": true,
+  "minimum_conditional_Q2_body_gap_mm": 0.6,
+  "artifacts": {
+    "geometry_snapshot.json": "439bc4581ed9e79d00439eda891474a8406e103751fafd04746d640f8b66f40e",
+    "component_dimensions_r2.csv": "975d459faee597ad56eefad99920b1c055bfefae4000fca55f67cc687e05745f",
+    "q2_resistor_conditional_clearance.json": "16398d50ae5cb1b27c996163f7592dfca96e058a0c797cf5a25829d883b1ffc4",
+    "dimension_check_r2_1to1.svg": "b6454dbf667505a6c74672e6cebc364a2e7426f968922c53002d74a394e98e0b",
+    "dimension_check_r2_1to1.pdf": "6c51d63661e55b3bf63585f39652fcff0359f36b7a8c1c8858de1fdbd0961e2b"
+  },
+  "pdf_verified_page_mm": [
+    297.0000023735894,
+    209.9999940660265
+  ],
+  "pdf_verified_100mm_ruler_lengths_mm": [
+    100.00015417734782
+  ]
+}

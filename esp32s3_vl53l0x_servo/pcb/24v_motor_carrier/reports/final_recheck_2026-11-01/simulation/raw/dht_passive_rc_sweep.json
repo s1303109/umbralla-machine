@@ -1,0 +1,254 @@
+[
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 0.6455999364231768,
+    "RC_formula_rise_us": 0.6505594120495611,
+    "time_above_0p75VDD_us": 27.359689229906554,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 0.6459014215630626,
+    "RC_formula_rise_us": 0.6505594120495611,
+    "time_above_0p75VDD_us": 69.35938774476668,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 3.2477518213726184,
+    "RC_formula_rise_us": 3.2527970602478056,
+    "time_above_0p75VDD_us": 24.758688941906016,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 3.247704723057448,
+    "RC_formula_rise_us": 3.2527970602478056,
+    "time_above_0p75VDD_us": 66.75873607340712,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 6.500564605467396,
+    "RC_formula_rise_us": 6.505594120495611,
+    "time_above_0p75VDD_us": 21.507296238931858,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 6.500594914431054,
+    "RC_formula_rise_us": 6.505594120495611,
+    "time_above_0p75VDD_us": 63.5072915415984,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 1.3803226552843844,
+    "RC_formula_rise_us": 1.3852948607868067,
+    "time_above_0p75VDD_us": 26.62496365520508,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 1.3801057225537485,
+    "RC_formula_rise_us": 1.3852948607868067,
+    "time_above_0p75VDD_us": 68.62518058793569,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 6.921466506107639,
+    "RC_formula_rise_us": 6.926474303934034,
+    "time_above_0p75VDD_us": 21.084955495959008,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 6.9214758151897495,
+    "RC_formula_rise_us": 6.926474303934034,
+    "time_above_0p75VDD_us": 63.08496469688751,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 13.847945680125942,
+    "RC_formula_rise_us": 13.852948607868068,
+    "time_above_0p75VDD_us": 14.159312923992637,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": false
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 13.847931046901541,
+    "RC_formula_rise_us": 13.852948607868068,
+    "time_above_0p75VDD_us": 56.15994565947707,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": 6.232323874751186,
+    "RC_formula_rise_us": 6.237324736134159,
+    "time_above_0p75VDD_us": 21.77296035334079,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 100,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 6.232285254539963,
+    "RC_formula_rise_us": 6.237324736134159,
+    "time_above_0p75VDD_us": 63.7730009350489,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": true
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": null,
+    "RC_formula_rise_us": 31.1866236806708,
+    "time_above_0p75VDD_us": null,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": false
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 500,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 31.18162296972439,
+    "RC_formula_rise_us": 31.1866236806708,
+    "time_above_0p75VDD_us": 38.824586366684315,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": false
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 0,
+    "ideal_release_duration_us": 28,
+    "modeled_rise_to_0p75VDD_us": null,
+    "RC_formula_rise_us": 62.3732473613416,
+    "time_above_0p75VDD_us": null,
+    "existing_decoder_high_window_us": [
+      15,
+      40
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": false
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 1000,
+    "sent_bit": 1,
+    "ideal_release_duration_us": 70,
+    "modeled_rise_to_0p75VDD_us": 62.36825314986089,
+    "RC_formula_rise_us": 62.3732473613416,
+    "time_above_0p75VDD_us": 7.637257936855314,
+    "existing_decoder_high_window_us": [
+      55,
+      95
+    ],
+    "fits_that_decoder_window_at_assumed_threshold": false
+  }
+]

@@ -1,0 +1,30 @@
+Note: can't find the initialization file spinit.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: q2_pulse
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+v5                                           5
+gpio                                         0
+base                               7.27289e-09
+collector                                    5
+c                                            5
+vcs#branch                          1.0014e-11
+vgpio#branch                       4.84859e-12
+v5#branch                          -1.0014e-11
+
+
+No. of Data Rows : 8038
+
+The file "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/fabrication_release_2026-10-31/simulation/charts/ngspice_q2_pulse.svg" has the Scalable Vector Graphics format.
+ngspice-42 done

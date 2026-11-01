@@ -1,0 +1,85 @@
+{
+  "status": "FAIL",
+  "method": "Direct released ZIP positive Gerber planar union, drill subtraction, plated-barrel union and fresh-netlist comparison",
+  "shapely_version": "2.2.0",
+  "contact_tolerance_mm": 0.0005,
+  "circle_segments_per_quadrant": 96,
+  "net_name_normalization": "KiCad {slash} token decoded to /; affects eight intentional NC net labels only",
+  "source_zip_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+  "fresh_netlist_sha256": "376f46020af345724224db7cf963a0a3d4c6eea1b3219deb4d66b2d3debe6dd7",
+  "zip_member_sha256": {
+    "esp32s3_24v_carrier-B_Cu.gbl": "321c4b3af1d10208c1c430171becb052f0b02b3ed40ba5e2aae577548fe05bf6",
+    "esp32s3_24v_carrier-B_Mask.gbs": "4ee332bb93364993e1b65c2caf45c5899a0e7008d005cfd7eac806fbfc070f99",
+    "esp32s3_24v_carrier-B_Silkscreen.gbo": "2b4beeefbcddc1e3683843a71f6ca1a264944d91d17e99a191a7aa909f35dac5",
+    "esp32s3_24v_carrier-Edge_Cuts.gm1": "57374a63b712e03bc4d8eda3b109f0d0f74780316a50e991c135a405a9897a01",
+    "esp32s3_24v_carrier-F_Cu.gtl": "0bf9bc9a9d7fad31171ed9da7632b19ab9a73e2d555bdee37ae10f9cdb967732",
+    "esp32s3_24v_carrier-F_Mask.gts": "b9f5f3f765000f1d1faa2b37b94fd0bca0b5edcf5c9c6261ac8e4814999c8a97",
+    "esp32s3_24v_carrier-F_Silkscreen.gto": "86c8570128754096d119f95ff9579b28b181ff6b708ae831ee86ac6762e18642",
+    "esp32s3_24v_carrier-NPTH-drl_map.pdf": "4479d48d17bcd8f843cb05f73e69bf91dd18f767c7e18eafcac26540d4fe5b8c",
+    "esp32s3_24v_carrier-NPTH.drl": "1934c44fb1af2505999f0631715912673ceb3c26c1d7f656abbd4eb4cd052c24",
+    "esp32s3_24v_carrier-PTH-drl_map.pdf": "28293ea906985f7e972f0bdbe64035d221c860078b227f7bd66cb074cb8f6ffd",
+    "esp32s3_24v_carrier-PTH.drl": "673831791a3fef5b4ce18b3059138507df3757dcb11157f5eac314ba30f465c8",
+    "esp32s3_24v_carrier-job.gbrjob": "433ce6d6c9ebe3d7e55690f2d28a70e7abbf7719ebbe60144af265878bf58065",
+    "MANUFACTURING_NOTE.txt": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e"
+  },
+  "checks": {
+    "all_122_plated_pad_tags_match_fresh_netlist": true,
+    "all_179_plated_barrels_join_front_and_back": true,
+    "no_open_expected_nets_in_factory_copper": true,
+    "no_different_nets_connected_in_factory_copper": false,
+    "all_component_pads_have_two_sided_soldermask_openings": true,
+    "all_57_vias_tented_both_sides": true,
+    "no_copper_outside_board_profile": true,
+    "minimum_020mm_different_net_gap": false,
+    "minimum_020mm_JLC_routed_edge_clearance": true
+  },
+  "plated_pads": 122,
+  "plated_barrels": 179,
+  "vias": 57,
+  "NPTH": 3,
+  "functional_nets": 35,
+  "intentional_NC_nets": 16,
+  "opens": {},
+  "shorts": {
+    "21": [
+      "+24V",
+      "+5V_IN",
+      "GND"
+    ]
+  },
+  "layers": {
+    "front": {
+      "physical_polygons": 118,
+      "minimum_different_net_gap_mm": 0.0,
+      "nearest_net_pair": [
+        "+5V_IN",
+        "+24V"
+      ],
+      "minimum_copper_to_routed_edge_mm": 0.5232590180780415,
+      "copper_outside_profile_area_mm2": 0.0,
+      "keyhole_regions_interpreted": 0
+    },
+    "back": {
+      "physical_polygons": 97,
+      "minimum_different_net_gap_mm": 0.2310617663820255,
+      "nearest_net_pair": [
+        "GND",
+        "LCD_WR"
+      ],
+      "minimum_copper_to_routed_edge_mm": 0.2504999999999882,
+      "copper_outside_profile_area_mm2": 0.0,
+      "keyhole_regions_interpreted": 1
+    }
+  },
+  "minimum_annular_ring_mm": 0.19999999999999998,
+  "minimum_component_PTH_annular_ring_mm": 0.35,
+  "minimum_drill_edge_to_drill_edge_mm": 0.7776307345282991,
+  "limitations": [
+    "Geometric test uses intended plating, drill positions and no fabrication defects.",
+    "Does not measure a fabricated board, sockets, external modules, currents or temperatures.",
+    "Does not certify external module cable order or transistor physical pin sequence."
+  ],
+  "synthetic_fault_only": true,
+  "synthetic_fault_description": "Added a 0.30 mm copper bridge from J1 pin1 to pin3 in memory.",
+  "released_artwork_was_not_modified": true
+}

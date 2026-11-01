@@ -1,0 +1,455 @@
+{
+  "frozen_zip": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+  "frozen_zip_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+  "metadata_exclusions": "Only explicit Gerber/Excellon creation-date records and Gerber job Header.CreationDate. No aperture, polarity, net, coordinate, tool, profile, unit, mask, or layer records excluded. PDF comparison renders full pages at 200dpi; binary PDF metadata is not used as geometry evidence.",
+  "working_pro_exports_vs_frozen_zip": {
+    "label": "current working PRO exports",
+    "files": [
+      {
+        "file": "esp32s3_24v_carrier-B_Cu.gbl",
+        "frozen_sha256": "321c4b3af1d10208c1c430171becb052f0b02b3ed40ba5e2aae577548fe05bf6",
+        "fresh_sha256": "2f0c245c8a6ef1107c81715fb1640e844d64deedd7e82a50c28b1c28abd78350",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "1b9e7b1c2eeaf27c84ec49e3680d6b306834d3af391251ad27374dddba2bc815",
+        "normalized_sha256_fresh": "1b9e7b1c2eeaf27c84ec49e3680d6b306834d3af391251ad27374dddba2bc815",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-B_Mask.gbs",
+        "frozen_sha256": "4ee332bb93364993e1b65c2caf45c5899a0e7008d005cfd7eac806fbfc070f99",
+        "fresh_sha256": "6db80a15e77b9332e0eac6bd1388e459f09ed955d7da224669418726f4a7fe7a",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "3e077973952e39680c2e20806fe4fe2b3d1c06ac379f139a203b82bef166385a",
+        "normalized_sha256_fresh": "3e077973952e39680c2e20806fe4fe2b3d1c06ac379f139a203b82bef166385a",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-B_Silkscreen.gbo",
+        "frozen_sha256": "2b4beeefbcddc1e3683843a71f6ca1a264944d91d17e99a191a7aa909f35dac5",
+        "fresh_sha256": "ed1495907f82722180b033c9f208e5214db140a91f957836de9c1c65cc99e891",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "8be76f9a73eadd57a62ab47ca653b3dcfaafda00ee1baacc1a54ae0846e1e4c4",
+        "normalized_sha256_fresh": "8be76f9a73eadd57a62ab47ca653b3dcfaafda00ee1baacc1a54ae0846e1e4c4",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-Edge_Cuts.gm1",
+        "frozen_sha256": "57374a63b712e03bc4d8eda3b109f0d0f74780316a50e991c135a405a9897a01",
+        "fresh_sha256": "93c54fd6af0e7481861e7702be3477c4dd3a23ab8b108f51fb5273e67b522cae",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "ace33e2613aa30199cfdc832c820320af2350cbf03e350e48754e318ec00e8f6",
+        "normalized_sha256_fresh": "ace33e2613aa30199cfdc832c820320af2350cbf03e350e48754e318ec00e8f6",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Cu.gtl",
+        "frozen_sha256": "0bf9bc9a9d7fad31171ed9da7632b19ab9a73e2d555bdee37ae10f9cdb967732",
+        "fresh_sha256": "f6a37ffc041fa774c43a73801f467867ef3c94c15ec6fb14a971008f17173f0c",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "f4b66316a90349762ca1011711ef1713bf0cc5b5172a360865dd6f04a871a50e",
+        "normalized_sha256_fresh": "f4b66316a90349762ca1011711ef1713bf0cc5b5172a360865dd6f04a871a50e",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Mask.gts",
+        "frozen_sha256": "b9f5f3f765000f1d1faa2b37b94fd0bca0b5edcf5c9c6261ac8e4814999c8a97",
+        "fresh_sha256": "484122e8cdae0aef5460dd1d9f0d9e737ec93d1a8622f584efb17ce0b2e76028",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "6b2a528f84327771edea8102b521423150e85cd94750a09eb6a3916ace25ff2f",
+        "normalized_sha256_fresh": "6b2a528f84327771edea8102b521423150e85cd94750a09eb6a3916ace25ff2f",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Silkscreen.gto",
+        "frozen_sha256": "86c8570128754096d119f95ff9579b28b181ff6b708ae831ee86ac6762e18642",
+        "fresh_sha256": "56ce835159e49e0d1210ed6126016eb024fdbbcc696dec246b17bbb2c86ba98c",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "e6c7180d9b5b8c477454ce0d4e6fdd6f017b8f425758bf685a34c0d84b75ccb5",
+        "normalized_sha256_fresh": "e6c7180d9b5b8c477454ce0d4e6fdd6f017b8f425758bf685a34c0d84b75ccb5",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:10:55+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:10:55*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-NPTH-drl_map.pdf",
+        "frozen_sha256": "4479d48d17bcd8f843cb05f73e69bf91dd18f767c7e18eafcac26540d4fe5b8c",
+        "fresh_sha256": "6aec2b6cc8fff9f65bdabfbc09e4ac9cae91b20dfeb8f9daac5e8ae99d81e52c",
+        "binary_identical": false,
+        "pages_equal_at_200dpi": true,
+        "page_text_equal": true,
+        "page_bounds_equal": true,
+        "frozen_page_raster_hashes": [
+          "929128322b246762891e37de6091b6fceb7c59629b059b68556050cad7f7e0d1"
+        ],
+        "fresh_page_raster_hashes": [
+          "929128322b246762891e37de6091b6fceb7c59629b059b68556050cad7f7e0d1"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-NPTH.drl",
+        "frozen_sha256": "1934c44fb1af2505999f0631715912673ceb3c26c1d7f656abbd4eb4cd052c24",
+        "fresh_sha256": "76d78ff12be31a90fc85099ae1f72fa34cf4e3edf16aa39f954a42edaef3737b",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "5eb29358b776e323c37df36f50693e14edb3a336f46371e5d0783fd9d9347a94",
+        "normalized_sha256_fresh": "5eb29358b776e323c37df36f50693e14edb3a336f46371e5d0783fd9d9347a94",
+        "excluded_frozen_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-10-31T11:15:07",
+          "; #@! TF.CreationDate,2026-10-31T11:15:07+00:00"
+        ],
+        "excluded_fresh_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-11-01T09:10:55",
+          "; #@! TF.CreationDate,2026-11-01T09:10:55+00:00"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-PTH-drl_map.pdf",
+        "frozen_sha256": "28293ea906985f7e972f0bdbe64035d221c860078b227f7bd66cb074cb8f6ffd",
+        "fresh_sha256": "c5cb06aafbfd69ee0afa493db0f1bf8adfa6e3dee264936ed86e353864285803",
+        "binary_identical": false,
+        "pages_equal_at_200dpi": true,
+        "page_text_equal": true,
+        "page_bounds_equal": true,
+        "frozen_page_raster_hashes": [
+          "15d517bd9ccaa1d887a7bffbfb4d22b8f120f4fc6130ee90be19039ae39f9c4f"
+        ],
+        "fresh_page_raster_hashes": [
+          "15d517bd9ccaa1d887a7bffbfb4d22b8f120f4fc6130ee90be19039ae39f9c4f"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-PTH.drl",
+        "frozen_sha256": "673831791a3fef5b4ce18b3059138507df3757dcb11157f5eac314ba30f465c8",
+        "fresh_sha256": "2f239a18a31f3800f76b0c0e6ddc608344d629277bd8b02315a95b49cbc8ac74",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "f8e5b4d3b8e664f32c61a2808b5aff39c4a9335db93afe6f0867c922c11878c2",
+        "normalized_sha256_fresh": "f8e5b4d3b8e664f32c61a2808b5aff39c4a9335db93afe6f0867c922c11878c2",
+        "excluded_frozen_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-10-31T11:15:07",
+          "; #@! TF.CreationDate,2026-10-31T11:15:07+00:00"
+        ],
+        "excluded_fresh_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-11-01T09:10:55",
+          "; #@! TF.CreationDate,2026-11-01T09:10:55+00:00"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-job.gbrjob",
+        "frozen_sha256": "433ce6d6c9ebe3d7e55690f2d28a70e7abbf7719ebbe60144af265878bf58065",
+        "fresh_sha256": "93d35865f3f9d399576c5f801a85a9cff1fb8688306a928bb5b89bfc42b500d9",
+        "binary_identical": false,
+        "excluded_frozen_creation_date": "2026-10-31T11:15:07+00:00",
+        "excluded_fresh_creation_date": "2026-11-01T09:10:55+00:00",
+        "job_equal_except_creation_date": true
+      },
+      {
+        "file": "MANUFACTURING_NOTE.txt",
+        "frozen_sha256": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e",
+        "fresh_sha256": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e",
+        "binary_identical": true,
+        "text_equal": true
+      }
+    ],
+    "all_gerber_drill_geometry_equal": true,
+    "all_pdf_renderings_equal": true,
+    "unexpected_members": [],
+    "zip_members": [
+      "esp32s3_24v_carrier-B_Cu.gbl",
+      "esp32s3_24v_carrier-B_Mask.gbs",
+      "esp32s3_24v_carrier-B_Silkscreen.gbo",
+      "esp32s3_24v_carrier-Edge_Cuts.gm1",
+      "esp32s3_24v_carrier-F_Cu.gtl",
+      "esp32s3_24v_carrier-F_Mask.gts",
+      "esp32s3_24v_carrier-F_Silkscreen.gto",
+      "esp32s3_24v_carrier-NPTH-drl_map.pdf",
+      "esp32s3_24v_carrier-NPTH.drl",
+      "esp32s3_24v_carrier-PTH-drl_map.pdf",
+      "esp32s3_24v_carrier-PTH.drl",
+      "esp32s3_24v_carrier-job.gbrjob",
+      "MANUFACTURING_NOTE.txt"
+    ],
+    "zip_crc_passed": true,
+    "missing_frozen_manufacturing_files_in_fresh": [],
+    "extra_manufacturing_files_not_in_frozen": []
+  },
+  "frozen_pro_exports_vs_frozen_zip": {
+    "label": "old frozen PRO with current R3 PCB",
+    "files": [
+      {
+        "file": "esp32s3_24v_carrier-B_Cu.gbl",
+        "frozen_sha256": "321c4b3af1d10208c1c430171becb052f0b02b3ed40ba5e2aae577548fe05bf6",
+        "fresh_sha256": "51911f402c20bd11f8e992a58f3be522ce414b3b2887fe6ce2594a7a2127fd3d",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "1b9e7b1c2eeaf27c84ec49e3680d6b306834d3af391251ad27374dddba2bc815",
+        "normalized_sha256_fresh": "1b9e7b1c2eeaf27c84ec49e3680d6b306834d3af391251ad27374dddba2bc815",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-B_Mask.gbs",
+        "frozen_sha256": "4ee332bb93364993e1b65c2caf45c5899a0e7008d005cfd7eac806fbfc070f99",
+        "fresh_sha256": "dfaf4eaac48908d0115ba2c88f7ceec4144f0a440861867e84f174b3aa68077b",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "3e077973952e39680c2e20806fe4fe2b3d1c06ac379f139a203b82bef166385a",
+        "normalized_sha256_fresh": "3e077973952e39680c2e20806fe4fe2b3d1c06ac379f139a203b82bef166385a",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-B_Silkscreen.gbo",
+        "frozen_sha256": "2b4beeefbcddc1e3683843a71f6ca1a264944d91d17e99a191a7aa909f35dac5",
+        "fresh_sha256": "09b67c03afdcd874116714a8b989e27e6cd9e9c39326a7d4e372c2ce3e58e157",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "8be76f9a73eadd57a62ab47ca653b3dcfaafda00ee1baacc1a54ae0846e1e4c4",
+        "normalized_sha256_fresh": "8be76f9a73eadd57a62ab47ca653b3dcfaafda00ee1baacc1a54ae0846e1e4c4",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-Edge_Cuts.gm1",
+        "frozen_sha256": "57374a63b712e03bc4d8eda3b109f0d0f74780316a50e991c135a405a9897a01",
+        "fresh_sha256": "c85ffb1b45bd96941a01145701b493854fbb84369cfc8438f4b1bdf381c66326",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "ace33e2613aa30199cfdc832c820320af2350cbf03e350e48754e318ec00e8f6",
+        "normalized_sha256_fresh": "ace33e2613aa30199cfdc832c820320af2350cbf03e350e48754e318ec00e8f6",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Cu.gtl",
+        "frozen_sha256": "0bf9bc9a9d7fad31171ed9da7632b19ab9a73e2d555bdee37ae10f9cdb967732",
+        "fresh_sha256": "2c4028522e4f4ee62401842f5bab9c94145f5ce437327f34387d4dc7b93f7b96",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "f4b66316a90349762ca1011711ef1713bf0cc5b5172a360865dd6f04a871a50e",
+        "normalized_sha256_fresh": "f4b66316a90349762ca1011711ef1713bf0cc5b5172a360865dd6f04a871a50e",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Mask.gts",
+        "frozen_sha256": "b9f5f3f765000f1d1faa2b37b94fd0bca0b5edcf5c9c6261ac8e4814999c8a97",
+        "fresh_sha256": "a725cd5ff1db3e9b9bdd4175b52fa0775247884ab8818823f9f8da0ca6287ac7",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "6b2a528f84327771edea8102b521423150e85cd94750a09eb6a3916ace25ff2f",
+        "normalized_sha256_fresh": "6b2a528f84327771edea8102b521423150e85cd94750a09eb6a3916ace25ff2f",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-F_Silkscreen.gto",
+        "frozen_sha256": "86c8570128754096d119f95ff9579b28b181ff6b708ae831ee86ac6762e18642",
+        "fresh_sha256": "d057ef2ae762142f124b2ad0090d1f20c69308e2230113ce93908acfc849882e",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "e6c7180d9b5b8c477454ce0d4e6fdd6f017b8f425758bf685a34c0d84b75ccb5",
+        "normalized_sha256_fresh": "e6c7180d9b5b8c477454ce0d4e6fdd6f017b8f425758bf685a34c0d84b75ccb5",
+        "excluded_frozen_lines": [
+          "%TF.CreationDate,2026-10-31T11:15:07+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-10-31 11:15:07*"
+        ],
+        "excluded_fresh_lines": [
+          "%TF.CreationDate,2026-11-01T09:18:02+00:00*%",
+          "G04 Created by KiCad (PCBNEW 10.0.8-10.0.8~ubuntu24.04.1) date 2026-11-01 09:18:02*"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-NPTH-drl_map.pdf",
+        "frozen_sha256": "4479d48d17bcd8f843cb05f73e69bf91dd18f767c7e18eafcac26540d4fe5b8c",
+        "fresh_sha256": "f7aa7482f6f772f18f4ac40f2065ff6d22d609616927e973179fd51c9ceca266",
+        "binary_identical": false,
+        "pages_equal_at_200dpi": true,
+        "page_text_equal": true,
+        "page_bounds_equal": true,
+        "frozen_page_raster_hashes": [
+          "929128322b246762891e37de6091b6fceb7c59629b059b68556050cad7f7e0d1"
+        ],
+        "fresh_page_raster_hashes": [
+          "929128322b246762891e37de6091b6fceb7c59629b059b68556050cad7f7e0d1"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-NPTH.drl",
+        "frozen_sha256": "1934c44fb1af2505999f0631715912673ceb3c26c1d7f656abbd4eb4cd052c24",
+        "fresh_sha256": "3601f6a735c263b56237151c99d51f517343ddfb6a1a3c9be91b8b367414d55e",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "5eb29358b776e323c37df36f50693e14edb3a336f46371e5d0783fd9d9347a94",
+        "normalized_sha256_fresh": "5eb29358b776e323c37df36f50693e14edb3a336f46371e5d0783fd9d9347a94",
+        "excluded_frozen_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-10-31T11:15:07",
+          "; #@! TF.CreationDate,2026-10-31T11:15:07+00:00"
+        ],
+        "excluded_fresh_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-11-01T09:18:02",
+          "; #@! TF.CreationDate,2026-11-01T09:18:02+00:00"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-PTH-drl_map.pdf",
+        "frozen_sha256": "28293ea906985f7e972f0bdbe64035d221c860078b227f7bd66cb074cb8f6ffd",
+        "fresh_sha256": "e5accc8568ab1ae4c9f5820f74e712e48aecb8beb862ab13db82c58863825da8",
+        "binary_identical": false,
+        "pages_equal_at_200dpi": true,
+        "page_text_equal": true,
+        "page_bounds_equal": true,
+        "frozen_page_raster_hashes": [
+          "15d517bd9ccaa1d887a7bffbfb4d22b8f120f4fc6130ee90be19039ae39f9c4f"
+        ],
+        "fresh_page_raster_hashes": [
+          "15d517bd9ccaa1d887a7bffbfb4d22b8f120f4fc6130ee90be19039ae39f9c4f"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-PTH.drl",
+        "frozen_sha256": "673831791a3fef5b4ce18b3059138507df3757dcb11157f5eac314ba30f465c8",
+        "fresh_sha256": "0faee86b5b3dd9bcc31605b79af89cf3672b8b3f968a1b9baa42b9537fdf4580",
+        "binary_identical": false,
+        "geometry_text_equal_after_explicit_date_metadata_exclusion": true,
+        "normalized_sha256_frozen": "f8e5b4d3b8e664f32c61a2808b5aff39c4a9335db93afe6f0867c922c11878c2",
+        "normalized_sha256_fresh": "f8e5b4d3b8e664f32c61a2808b5aff39c4a9335db93afe6f0867c922c11878c2",
+        "excluded_frozen_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-10-31T11:15:07",
+          "; #@! TF.CreationDate,2026-10-31T11:15:07+00:00"
+        ],
+        "excluded_fresh_lines": [
+          "; DRILL file KiCad 10.0.8-10.0.8~ubuntu24.04.1 date 2026-11-01T09:18:02",
+          "; #@! TF.CreationDate,2026-11-01T09:18:02+00:00"
+        ]
+      },
+      {
+        "file": "esp32s3_24v_carrier-job.gbrjob",
+        "frozen_sha256": "433ce6d6c9ebe3d7e55690f2d28a70e7abbf7719ebbe60144af265878bf58065",
+        "fresh_sha256": "73c03c360c144a5334edd4536a313302c81913f193c39452f87bbcc1eeb98b7c",
+        "binary_identical": false,
+        "excluded_frozen_creation_date": "2026-10-31T11:15:07+00:00",
+        "excluded_fresh_creation_date": "2026-11-01T09:18:02+00:00",
+        "job_equal_except_creation_date": true
+      },
+      {
+        "file": "MANUFACTURING_NOTE.txt",
+        "frozen_sha256": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e",
+        "fresh_sha256": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e",
+        "binary_identical": true,
+        "text_equal": true
+      }
+    ],
+    "all_gerber_drill_geometry_equal": true,
+    "all_pdf_renderings_equal": true,
+    "unexpected_members": [],
+    "zip_members": [
+      "esp32s3_24v_carrier-B_Cu.gbl",
+      "esp32s3_24v_carrier-B_Mask.gbs",
+      "esp32s3_24v_carrier-B_Silkscreen.gbo",
+      "esp32s3_24v_carrier-Edge_Cuts.gm1",
+      "esp32s3_24v_carrier-F_Cu.gtl",
+      "esp32s3_24v_carrier-F_Mask.gts",
+      "esp32s3_24v_carrier-F_Silkscreen.gto",
+      "esp32s3_24v_carrier-NPTH-drl_map.pdf",
+      "esp32s3_24v_carrier-NPTH.drl",
+      "esp32s3_24v_carrier-PTH-drl_map.pdf",
+      "esp32s3_24v_carrier-PTH.drl",
+      "esp32s3_24v_carrier-job.gbrjob",
+      "MANUFACTURING_NOTE.txt"
+    ],
+    "zip_crc_passed": true,
+    "missing_frozen_manufacturing_files_in_fresh": [],
+    "extra_manufacturing_files_not_in_frozen": []
+  }
+}

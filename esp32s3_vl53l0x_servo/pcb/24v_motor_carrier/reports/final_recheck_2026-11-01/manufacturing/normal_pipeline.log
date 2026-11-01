@@ -1,0 +1,28 @@
+09:10:54: Debug: Adding duplicate image handler for 'PNG file'
+09:10:54: Debug: Adding duplicate image handler for 'JPEG file'
+09:10:54: Debug: Adding duplicate image handler for 'TIFF file'
+09:10:54: Debug: Adding duplicate image handler for 'GIF file'
+09:10:54: Debug: Adding duplicate image handler for 'PNM file'
+09:10:54: Debug: Adding duplicate image handler for 'PCX file'
+09:10:54: Debug: Adding duplicate image handler for 'IFF file'
+09:10:54: Debug: Adding duplicate image handler for 'Windows icon file'
+09:10:54: Debug: Adding duplicate image handler for 'Windows cursor file'
+09:10:54: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+09:10:54: Debug: Adding duplicate image handler for 'TGA file'
+09:10:54: Debug: Adding duplicate image handler for 'XPM file'
+{
+  "status": "passed_for_bare_pcb_prototype_only",
+  "archive": {
+    "file": "ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+    "bytes": 92938,
+    "sha256": "381431cba7da73dd189af9e14257f9ae62045ffc1a45a95c405c07f0fbc3a0d6",
+    "crc_check": "passed"
+  },
+  "erc_counts": {},
+  "drc_counts": {},
+  "drill_counts": {
+    "plated": 179,
+    "nonplated": 3,
+    "total": 182
+  }
+}

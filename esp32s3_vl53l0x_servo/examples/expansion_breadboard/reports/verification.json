@@ -1,0 +1,89 @@
+{
+  "status": "BUILD_AND_SYNTHETIC_DECODER_TESTS_PASSED_HARDWARE_UNTESTED",
+  "checked_utc": "2026-10-31T10:03:07.765952+00:00",
+  "idf_version": "5.5",
+  "target": "esp32s3",
+  "pins": {
+    "dht11_dat": 42,
+    "water_signal": 1,
+    "adc_unit": 1,
+    "adc_channel": 0,
+    "relay_outputs_held_low": [
+      2,
+      7
+    ],
+    "hc_trigger_held_low": 5,
+    "hc_echo_input": 6
+  },
+  "app_binary_bytes": 227024,
+  "hardware_access": {
+    "serial_port_opened": false,
+    "flashed": false,
+    "hardware_powered": false
+  },
+  "scope": "Independent two-sensor serial demo; no PWM, LCD, ToF, ultrasonic ranging or load control; original firmware and PCB not edited.",
+  "tests": {
+    "idf_build": "PASS",
+    "decoder_host_synthetic": "PASS",
+    "physical_sensor_reading": "NOT_RUN",
+    "negative_temperature_format": "NOT_SUPPORTED"
+  },
+  "files": {
+    "CMakeLists.txt": {
+      "sha256": "8a904e51c32a6d30c67f9edf89e572b2002a39f61a34c23880e31031fd028b78",
+      "bytes": 138
+    },
+    "sdkconfig.defaults": {
+      "sha256": "809b0f4d651033c27417e4ee0b5316f2e58d84c7f44f0316e807eeb65d762533",
+      "bytes": 143
+    },
+    "README.md": {
+      "sha256": "7e6d29372252862f9cbd77f2597fc06c83be922e2d3599694d8e74002bf87ad9",
+      "bytes": 3098
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "d383df9d51f7bcf9bcdaf9990167dbe9f4a682ffb45b6087eca565d75eff8025",
+      "bytes": 128
+    },
+    "main/main.c": {
+      "sha256": "8e8541176e3b254e30eeb252a3c7eb88161b9d5cb26524d2426dceab10f842f9",
+      "bytes": 7988
+    },
+    "main/breadboard_pins.h": {
+      "sha256": "f221cb6753a214b81874e7f306bbb539151c2221ca69540e97acf95b2d5049b7",
+      "bytes": 799
+    },
+    "main/dht11_decode.h": {
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "bytes": 807
+    },
+    "main/dht11_decode.c": {
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "bytes": 2681
+    },
+    "tests/test_dht11_decode.c": {
+      "sha256": "5df89b29b8278f1851bd3b679f489a30efe75382bf4ee0f78b2d36cdb79757d8",
+      "bytes": 3152
+    },
+    "reports/build.log": {
+      "sha256": "36288f88fc4d600404567ef04152e161a85b3d317578544ad94673305fa89904",
+      "bytes": 86039
+    },
+    "reports/decoder_test.log": {
+      "sha256": "a6734e3b8c2a72e0c541d7e02d5cba3cfd22f7491e6f8183d571314736e5d2bf",
+      "bytes": 239
+    },
+    "build/expansion_breadboard.bin": {
+      "sha256": "99ae2505c58b2c49a3efa0690a9ba10071796531f68566ea9f581c09f2e9d018",
+      "bytes": 227024
+    },
+    "build/bootloader/bootloader.bin": {
+      "sha256": "80dcf295d46ad68edcb81798c8ba9e0c940c45ab2b63bbd1d0c9134273cafbfd",
+      "bytes": 21056
+    },
+    "build/partition_table/partition-table.bin": {
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "bytes": 3072
+    }
+  }
+}

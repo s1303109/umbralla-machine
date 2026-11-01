@@ -1,0 +1,300 @@
+                                         JIANGSU CHANGJING ELECTRONICS TECHNOLOGY CO., LTD
+
+                                              TO-92 Plastic-Encapsulate Transistors
+
+                                                                                                     TO-92
+  S9014                 TRANSISTOR (NPN)
+                                                                                                      1. EMITTER
+
+  FEATURES
+ z  +LJK7RWDO3RZHU'LVVLSDWLRQ 3& :                                                          2. BASE
+
+ z  +LJKK)(DQG*RRG/LQHDULW\
+ z  &RPSOHPHQWDU\WR6                                                                            3. COLLECTOR
+
+
+
+
+   1
+                                                                                                          Equivalent Circuit
+       2345           6 'HYLFHFRGH
+      7 666           
+                         6ROLGGRW *UHHQPROGLQJFRPSRXQGGHYLFH
+                        LIQRQHWKHQRUPDOGHYLFH                                                                          
+                         = 5DQNRIK)(                        
+                         ;;; &RGH
+
+
+
+
+  &('          ,& & 
+             "  !                         "-.*                        "-.*                     "-./
+
+                
+                6                               TO-92                                  Bulk                        1000pcs/Bag
+
+             67$
+                                                   72                                Tape                         2000pcs/Box
+                                                                                                                               
+
+
+
+                            
+
+
+      !                 "                                                          #               
+    #$%&                Collector-Base Voltage                                                              50                  V
+    #$'&                Collector-Emitter Voltage                                                           45                  V
+    #'%&                Emitter-Base Voltage                                                                   5                V
+    $                  Collector Current -Continuous                                                       0.1                 A
+    "(                  Collector Power Dissipation                                                        450                 mW
+     ș +               Thermal Resistance I rom Junction    Wo Ambient
+                                                     
+                                                                                                              277.7              /W
+          
+    TJ, *             Operation Junction and Storage Temperature Range                                -55 a               
+
+
+
+
+www.jscj-elec.com                                                               1                                                       Rev. - 1.1
+'8'$ $8$9$ '                       $
+
+   Ta =25  unless otherwise specified
+
+            Parameter                            Symbol        Test    conditions         M   T< 6         
+
+  Collector-base breakdown voltage               V(BR)CBO    IC=100μA, IE=0               50                                  V
+
+  Collector-emitter breakdown voltage            V(BR)CEO    IC= 1mA, IB=0                45                                  V
+
+  Emitter-base breakdown voltage                 V(BR)EBO    IE=100μA, IC=0                5                                  V
+
+  Collector cut-off current                        ICBO      VCB=50V, IE=0                                    0.1             μA
+
+  Collector cut-off current                        ICEO      VCE=35V, IB=0                                  1          μA
+
+  Emitter cut-off current                          IEBO      VEB= 5V, IC=0                                    0.1             μA
+
+  DC current gain                                  hFE       VCE=5V, IC= 1mA              60                 1000
+
+  Collector-emitter saturation voltage           VCE(sat)    IC=100mA, IB= 5mA                                0.3             V
+
+  Base-emitter saturation voltage                VBE(sat)    IC=100mA, IB= 5mA                                  1             V
+
+                                                             VCE=5V, IC= 10mA
+  Transition frequency                              fT                                    150                                MHz
+                                                             f=30MHz
+
+
+CLASSIFICATION OF             hFE(1)
+ Rank                                  A                      B                       C                             D
+  Range                            60-150                   100-300                 200-600                400-1000
+
+
+
+
+www.jscj-elec.com                                              2                                                           Rev. - 1.1
+Typical Characteristics
+
+
+
+
+                                                                        Static Characteristic                                                                                                                                hFE            —— IC
+                                                     8                                                                                                                                    1000
+
+                                                                                                                                                                                                                                                 o
+                                                                       18uA                                                                                                                                                           Ta=100 C
+                                                     7
+                                                                                 16.2uA
+                      COLLECTOR CURRENT IC (mA)
+
+
+
+
+                                                     6                                14.4uA
+
+
+
+
+                                                                                                                                                               DC CURRENT GAIN hFE
+                                                                                              12.6uA                                                                                                                         Ta=25 C
+                                                                                                                                                                                                                                            o
+
+
+                                                     5
+                                                                                                      108uA
+
+                                                                                                                     9uA                                                                       100
+                                                     4
+                                                                                                                                7.2uA
+                                                     3
+
+                                                                                                                                   5.4uA
+                                                     2
+
+                                                                                                                                   3.6uA
+                                                     1
+                                                                                                                                  IB=1.8uA                                                                                                                                      VCE=5V
+                                                     0                                                                                                                                         10
+                                                         0   5   10     15         20    25      30             35         40       45      50                                                       0.4   1                                10                                 100         200
+
+                                                                 COLLECTOR-EMITTER VOLTAGE                       VCE       (V)                                                                                       COLLECTOR CURRENT                     IC    (mA)
+
+
+                                                                              VBEsat     ——           IC                                                                                                                 VCEsat        ——             IC
+                                                  1200                                                                                                                                    1000
+
+
+
+                                                  1000
+                                                                                                                                                      COLLECTOR-EMITTER SATURATION
+    BASE-EMITTER SATURATION
+      VOLTAGE VBEsat (mV)
+
+
+
+
+                                                                                                                                                           VOLTAGE VCEsat (mV)
+
+
+                                                   800                                   Ta=25ć
+
+
+
+                                                   600                                                                                                                                         100                                          Ta=100ć
+
+                                                                                                           Ta=100ć
+                                                   400
+                                                                                                                                                                                                                                                                   Ta=25ć
+
+
+                                                   200
+
+
+                                                                                                                                    ȕ=20                                                                                                                                           ȕ=20
+                                                     0                                                                                                                                         10
+                                                      0.1                    1                             10                              100                                                   0.1                    1                                   10                             100
+                                                                      COLLECTOR CURRENT               IC    (mA)                                                                                                    COLLECTOR CURRENT                      IC    (mA)
+
+
+                                                                              VBE       ——       IC                                                                                                                    Cob/ Cib         —— VCB/ VEB
+                                                  5000                                                                                                                                          50
+               BASE-EMMITER VOLTAGE VBE (mV)
+
+
+
+
+                                                                                                                                                                                                                                      Cib
+                                                                                                                                                                          CAPACITANCE C (pF)
+
+
+
+
+                                                                                                                                                                                               10
+
+
+
+                                                  1000                                         Ta=25ć
+                                                                                                                                                                                                                                      Cob
+
+
+                                                                                                                                                                                                1
+                                                                                                            Ta=100ć
+
+
+
+                                                                                                                                                                                                                                                                              f=1MHz
+                                                                                                                                                                                                                                                                              IE=0/ IC=0
+                                                                                                                                                                                                                                                                                     o
+                                                                                                                                  VCE=5V                                                                                                                                      Ta=25 C
+                                                   100                                                                                                                                         0.1
+                                                      0.1                    1                             10                              100                                                    0.1                             1                                           10           20
+                                                                      COLLCETOR CURRENT               IC    (mA)                                                                                                       REVERSE VOLTAGE                     V     (V)
+
+
+                                                                                 fT     —— IC                                                                                                                               Pc         ——            Ta
+                                                  1000                                                                                                                                         500
+                 TRANSITION FREQUENCY fT (MHz)
+
+
+
+
+                                                                                                                                                      COLLECTOR POWER DISSIPATION
+
+
+
+
+                                                                                                                                                                                               400
+
+
+                                                   100
+                                                                                                                                                                 Pc (mW)
+
+
+
+
+                                                                                                                                                                                               300
+
+
+
+
+                                                                                                                                                                                               200
+                                                    10
+
+
+                                                                                                                                                                                               100
+
+                                                                                                                                  VCE=5V
+                                                                                                                                       o
+                                                                                                                                  Ta=25 C
+                                                     1                                                                                                                                          0
+                                                                        1                                   10                               60                                                      0         25           50                       75                 100                125
+                                                                      COLLECTOR CURRENT               IC        (mA)                                                                                                AMBIENT TEMPERATURE                     Ta    (ć)
+
+
+
+
+ www.jscj-elec.com                                                                                                                                3                                                                                                                                  Rev. - 1.1
+  &>2"-.*&( 
+
+
+
+
+                                                                (                   ( -
+                                                     !
+                                                                                6                                         6
+                                                     A           3.300            3.700                   0.130                  0.146
+                                                     A1          1.100            1.400                   0.043                  0.055
+                                                      b          0.380            0.550                   0.015                  0.022
+                                                      c          0.360            0.510                   0.014                  0.020
+                                                     D           4.            4.700
+                                                     D1          3.430                                    0.135
+                                                     E           4.300            4.700                   0.169                  0.185
+                                                      e                 1.270 TYP                               0.050 TYP
+                                                     e1          2.440            2.640                   0.096                  0.104
+                                                      L          14.100           14.500                  0.555                  0.571
+                                                     Κ                            1.600                                          0.063
+                                                      h          0.000            0.380                   0.000                  0.015
+
+
+
+
+  &>2 **"8
+
+
+
+
+                                                       NOTICE
+         JSCJ reserves the right to make modifications,enhancements,improvements,corrections or other
+         changes without further notice to any product herein. JSCJ does not assume any liability arising
+         out of the application or use of any product described herein.
+
+www.jscj-elec.com                                         4                                                                      Rev. - 1.1
+ &>27DSHDQG5HHO
+
+
+
+
+www.jscj-elec.com     5   Rev. - 1.1
+

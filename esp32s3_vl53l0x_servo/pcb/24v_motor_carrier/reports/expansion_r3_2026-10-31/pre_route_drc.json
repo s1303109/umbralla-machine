@@ -1,0 +1,1128 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-31T10:52:55",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "esp32s3_24v_carrier.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of JP2",
+                    "pos": {
+                        "x": 114.614,
+                        "y": 115.725
+                    },
+                    "uuid": "e5613c6f-a4c2-47fb-b575-920f08b1df43"
+                },
+                {
+                    "description": "PTH pad 1 [3V3] of J12",
+                    "pos": {
+                        "x": 94.294,
+                        "y": 123.345
+                    },
+                    "uuid": "2182ab39-623e-452f-abae-7f777e71a8f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "PTH pad 2 [3V3] of J11",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 119.535
+                    },
+                    "uuid": "a5bfc8f9-1079-4136-b5eb-03c486e3a9d7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "Track [3V3] on B.Cu, length 0.2540 mm",
+                    "pos": {
+                        "x": 133.41,
+                        "y": 106.327
+                    },
+                    "uuid": "cdea3f7f-d7b8-4cb2-a3ee-ad92765789e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [TOF1_SCL] of J12",
+                    "pos": {
+                        "x": 99.374,
+                        "y": 123.345
+                    },
+                    "uuid": "5c51b62a-33ca-49c1-afd4-07b909f116b2"
+                },
+                {
+                    "description": "PTH pad 3 [TOF1_SCL] of J3",
+                    "pos": {
+                        "x": 119.694,
+                        "y": 123.345
+                    },
+                    "uuid": "70d3e21b-bea3-4a14-96de-30f4f046f809"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 4 [TOF1_SDA] of J12",
+                    "pos": {
+                        "x": 101.914,
+                        "y": 123.345
+                    },
+                    "uuid": "cc9f8154-0655-4f7e-9cea-e1ed2ed14f25"
+                },
+                {
+                    "description": "Track [TOF1_SDA] on B.Cu, length 5.0800 mm",
+                    "pos": {
+                        "x": 122.234,
+                        "y": 123.345
+                    },
+                    "uuid": "2a2b055d-ead3-4f36-a3c3-57ab5bb08dea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [HC_TRIG] on F.Cu, length 4.0640 mm",
+                    "pos": {
+                        "x": 158.556,
+                        "y": 78.895
+                    },
+                    "uuid": "023bd497-8595-4704-86c4-dedbd696e239"
+                },
+                {
+                    "description": "PTH pad 6 [HC_TRIG] of J12",
+                    "pos": {
+                        "x": 106.994,
+                        "y": 123.345
+                    },
+                    "uuid": "725d21f9-d1bd-4278-942b-0949a2a12027"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "PTH pad J2.4 [WATER_ADC] of A1",
+                    "pos": {
+                        "x": 165.414,
+                        "y": 105.565
+                    },
+                    "uuid": "62fd0c93-23c4-4e22-9e5a-98b56b4c347e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [DHT11_DAT] of J10",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 110.645
+                    },
+                    "uuid": "319ab229-4b7b-4ab0-9348-e540a5b7f05d"
+                },
+                {
+                    "description": "PTH pad J2.6 [DHT11_DAT] of A1",
+                    "pos": {
+                        "x": 160.334,
+                        "y": 105.565
+                    },
+                    "uuid": "38c8aca8-6968-4225-be3a-c03e5e7875ad"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J12",
+                    "pos": {
+                        "x": 94.294,
+                        "y": 123.345
+                    },
+                    "uuid": "2182ab39-623e-452f-abae-7f777e71a8f1"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 3 [TOF1_SCL] of J12",
+                    "pos": {
+                        "x": 99.374,
+                        "y": 123.345
+                    },
+                    "uuid": "5c51b62a-33ca-49c1-afd4-07b909f116b2"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [DHT11_DAT] of J10",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 110.645
+                    },
+                    "uuid": "319ab229-4b7b-4ab0-9348-e540a5b7f05d"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 4 [TOF1_SDA] of J12",
+                    "pos": {
+                        "x": 101.914,
+                        "y": 123.345
+                    },
+                    "uuid": "cc9f8154-0655-4f7e-9cea-e1ed2ed14f25"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 5 [unconnected-(J12-INT_NC-Pad5)] of J12",
+                    "pos": {
+                        "x": 104.454,
+                        "y": 123.345
+                    },
+                    "uuid": "047b66ef-443e-47ae-b374-ea9118308954"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 6 [HC_TRIG] of J12",
+                    "pos": {
+                        "x": 106.994,
+                        "y": 123.345
+                    },
+                    "uuid": "725d21f9-d1bd-4278-942b-0949a2a12027"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "PTH pad 2 [3V3] of J11",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 119.535
+                    },
+                    "uuid": "a5bfc8f9-1079-4136-b5eb-03c486e3a9d7"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of J11",
+                    "pos": {
+                        "x": 150.174,
+                        "y": 119.535
+                    },
+                    "uuid": "e0295abe-0033-403c-b7d0-805bbc4a2829"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                },
+                {
+                    "description": "PTH pad 3 [GND] of J10",
+                    "pos": {
+                        "x": 150.174,
+                        "y": 110.645
+                    },
+                    "uuid": "a719d24f-5f7e-4787-836e-705a592f6abb"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.0318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.2000 mm; actual 0.1430 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "Track [TOF1_SDA] on B.Cu, length 37.8460 mm",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "e1e65dcb-5b1c-4115-826a-5224660c76a7"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J12",
+                    "pos": {
+                        "x": 94.294,
+                        "y": 123.345
+                    },
+                    "uuid": "2182ab39-623e-452f-abae-7f777e71a8f1"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J12",
+                    "pos": {
+                        "x": 94.294,
+                        "y": 123.345
+                    },
+                    "uuid": "2182ab39-623e-452f-abae-7f777e71a8f1"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [TOF1_SCL] of J12",
+                    "pos": {
+                        "x": 99.374,
+                        "y": 123.345
+                    },
+                    "uuid": "5c51b62a-33ca-49c1-afd4-07b909f116b2"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 3 [TOF1_SCL] of J12",
+                    "pos": {
+                        "x": 99.374,
+                        "y": 123.345
+                    },
+                    "uuid": "5c51b62a-33ca-49c1-afd4-07b909f116b2"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [TOF1_SDA] of J12",
+                    "pos": {
+                        "x": 101.914,
+                        "y": 123.345
+                    },
+                    "uuid": "cc9f8154-0655-4f7e-9cea-e1ed2ed14f25"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 4 [TOF1_SDA] of J12",
+                    "pos": {
+                        "x": 101.914,
+                        "y": 123.345
+                    },
+                    "uuid": "cc9f8154-0655-4f7e-9cea-e1ed2ed14f25"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [unconnected-(J12-INT_NC-Pad5)] of J12",
+                    "pos": {
+                        "x": 104.454,
+                        "y": 123.345
+                    },
+                    "uuid": "047b66ef-443e-47ae-b374-ea9118308954"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [unconnected-(J12-INT_NC-Pad5)] of J12",
+                    "pos": {
+                        "x": 104.454,
+                        "y": 123.345
+                    },
+                    "uuid": "047b66ef-443e-47ae-b374-ea9118308954"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 6 [HC_TRIG] of J12",
+                    "pos": {
+                        "x": 106.994,
+                        "y": 123.345
+                    },
+                    "uuid": "725d21f9-d1bd-4278-942b-0949a2a12027"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 6 [HC_TRIG] of J12",
+                    "pos": {
+                        "x": 106.994,
+                        "y": 123.345
+                    },
+                    "uuid": "725d21f9-d1bd-4278-942b-0949a2a12027"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2318 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Via [TOF1_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 143.824,
+                        "y": 118.265
+                    },
+                    "uuid": "c31fe652-d5b4-4dac-8e74-bd2713d10930"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [WATER_ADC] of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 119.535
+                    },
+                    "uuid": "010aeeb3-d60c-4310-b8b1-5e3fe00d93cb"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [3V3] of J11",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 119.535
+                    },
+                    "uuid": "a5bfc8f9-1079-4136-b5eb-03c486e3a9d7"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [3V3] of J11",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 119.535
+                    },
+                    "uuid": "a5bfc8f9-1079-4136-b5eb-03c486e3a9d7"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [3V3] of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 110.645
+                    },
+                    "uuid": "c9a6ebd0-7eac-4172-9646-4439edfe8c48"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.2540 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [DHT11_DAT] of J10",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 110.645
+                    },
+                    "uuid": "319ab229-4b7b-4ab0-9348-e540a5b7f05d"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [DHT11_DAT] of J10",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 110.645
+                    },
+                    "uuid": "319ab229-4b7b-4ab0-9348-e540a5b7f05d"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 86.674,
+                        "y": 56.035
+                    },
+                    "uuid": "9678fb9e-2577-428b-a547-ccb2cf509a53"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1433 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J10",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 107.945
+                    },
+                    "uuid": "21f68907-8a69-4e5f-9a21-15777665e35e"
+                },
+                {
+                    "description": "PCB text 'DHT11 3V3' on F.Silkscreen",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 108.0
+                    },
+                    "uuid": "4f3cfd5a-259e-4f6e-858c-b469af589858"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0896 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'WATER 3V3' on F.Silkscreen",
+                    "pos": {
+                        "x": 147.634,
+                        "y": 116.89
+                    },
+                    "uuid": "57522fc7-35f0-4a6b-8767-c6537f343dfa"
+                },
+                {
+                    "description": "Reference field of J11",
+                    "pos": {
+                        "x": 145.094,
+                        "y": 116.835
+                    },
+                    "uuid": "97f24fa6-8304-4ce8-92d3-2c99f68fdd07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1394 mm)",
+            "items": [
+                {
+                    "description": "Reference field of R5",
+                    "pos": {
+                        "x": 160.334,
+                        "y": 72.385
+                    },
+                    "uuid": "3285423d-ab32-4a72-bb85-93d7de9b828e"
+                },
+                {
+                    "description": "PCB text 'HC OR TOF3' on F.Silkscreen",
+                    "pos": {
+                        "x": 158.5,
+                        "y": 71.335
+                    },
+                    "uuid": "80e7e665-6dce-4eab-a262-bf3d4fba5a7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

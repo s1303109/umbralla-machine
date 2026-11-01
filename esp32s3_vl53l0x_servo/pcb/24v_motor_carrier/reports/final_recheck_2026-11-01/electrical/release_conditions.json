@@ -1,0 +1,93 @@
+{
+  "static_bare_PCB_net_connectivity_blockers_found": [],
+  "bare_PCB_prototype_release": "CONDITIONAL_ON_SEPARATE_MANUFACTURING_AND_MECHANICAL_PASS",
+  "fully_qualified_fabrication_for_guaranteed_assembly": "NOT_VERIFIED",
+  "assembled_PCB_first_power": "NOT_EXECUTED_NEEDS_PHYSICAL_CHECKLIST",
+  "loaded_motor_or_mains_release": "BLOCKED_PENDING_QUALIFICATION",
+  "conditions": [
+    {
+      "id": "A1_V1p5_44PIN_PHYSICAL_IDENTITY",
+      "applies_before": "guaranteed physical assembly / first power",
+      "finding": "The OEM V1.4 pin map and all44 library names agree. The V1.5 model photo does not expose all44 labels; complete physical pin identity, orientation, and socket fit remain unmeasured.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "UNBRANDED_SOCKET_MECHANICAL_AND_CURRENT",
+      "applies_before": "guaranteed physical assembly; motor current release",
+      "finding": "User confirmed2.54mm pitch and chose to keep existing female sockets. Body/tail/hole fit and current rating are not traceable. No current rating is inferred from generic2.54mm products.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "R5_MUST_BE15K",
+      "applies_before": "HC ECHO connection / first powered assembly",
+      "finding": "Current PCB/XML/BOM/contract agree R4=10k,R5=15k. Install15k +/-5% or better; previous20k is incompatible with this voltage-margin analysis.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "S9014_UNIT_EBC_AND_K2_INPUT",
+      "applies_before": "K2 powered control connection",
+      "finding": "Manufacturer of S9014 C331 is unknown. Verify actual E/B/C and2.54mm formed leads. Measure real K2 IN current/threshold; collector current target<=10mA includes up to1.176mA fromR3 at5.25V. Generic BJT models and another maker's S9014 data are reference only.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "R3_5VIN_POWER_SEQUENCE",
+      "applies_before": "USB/external supply mode or any K2 control use",
+      "finding": "R3 remains4.7k to+5V_IN while K2 VCC is+5V_ESP. USB-only requiresJP1 open, external5V/24V disconnected andJ7 disconnected; motor/mains remain isolated. External-only requiresUSB removed beforeJP1 shunt. No automatic power ORing or all-sequence relay-OFF guarantee exists.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "YD_USB_TO_HEADER_5V_UNCONFIRMED",
+      "applies_before": "using USB to power external5V modules",
+      "finding": "OEM V1.4 shows D3 fromheaderJ1.21 toward internal5V with a parallel IN-OUT0ohm option. V1.5 population is unknown. Do not assume USB energizes carrier+5V_ESP or powersLCD/HC/K2; measure the header in an isolated test.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "K1_3V3_THRESHOLD_BACKDRIVE_RESET",
+      "applies_before": "K1 control connection or load operation",
+      "finding": "K1 receives5V but GPIO7 directly supplies3.3V logic; real module input threshold, input bias/backdrive and OFF behavior during reset/brownout remain unknown. Firmware OFF initialization is after boot, and carrier has no external GPIO7 pulldown.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "TOF_LOGIC_AND_3V3_BUDGET",
+      "applies_before": "ToF signal connection and all-module concurrent power",
+      "finding": "User confirmed both ToF VIN3.3V; JP2/JP3 assembly1-2. Actual SDA/SCL pullups, XSHUT domain, cable rise time and total V1.5 regulator load/temperature are not measured. A raw VL53L0X datasheet is not a breakout-board wiring guarantee.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "HC_TRIGGER_ECHO_VOH_PEAKS",
+      "applies_before": "HC GPIO signal connection",
+      "finding": "For R4/R5 +/-5% and measured3V3<=3.4V, ECHO high needs>=4.42895V. The4.75..5.25V ECHO envelope and3.2..3.4V MCU domain are acceptance/model conditions, not measured guarantees. Actual3.3V TRIG compatibility and overshoot require suitable pulse measurement.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "LCD_CABLE_AND_LOGIC",
+      "applies_before": "LCD connection",
+      "finding": "J2 is a custom16-pin cable order, not an Arduino shield footprint. Firmware is output-only withRD HIGH. Correct harness,3.3V logic threshold and absence of5V backdrive must be confirmed for the actual shield.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "DHT_WATER_R3_FIRMWARE_AND_VOLTAGE",
+      "applies_before": "J10/J11 powered connection",
+      "finding": "J10 DAT42 open-drain andJ11 GPIO1 ADC1_CH0 agree with current firmware; legacy GPIO1 PWM was removed. Existing breadboard evidence is separate from the new PCB. Confirm3V3-domain DHT pullup, water output range, regulator budget and wiring. ADC success is not connected-sensor detection; ADC saturation is not calibrated water height.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "J12_FUTURE_TOf3_NOT_IMPLEMENTED",
+      "applies_before": "third-ToF installation",
+      "finding": "KeepJ12 empty now. J12XSHUT usesGPIO5 shared withHC_TRIG; current firmware still emitsHC pulses and does not readdress/start a third ToF. Do not populate HC andToF3 together.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "D50B_MINIMUM_LOAD_AND_MOTOR_START",
+      "applies_before": "usingD-50B as qualified system supply or any motor load",
+      "finding": "Mean Well specifies5V1..6A and24V0.2..1A current ranges. Motor-off24V is below specified minimum;5V idle may also be below1A. Motor listing claims3A stall versus1A24V supply rating. Startup/inrush/cross-load rails are unverified; ideal SPICE supply is not qualification.",
+      "PCB_revision_definitely_required": false
+    },
+    {
+      "id": "MOTOR_RELAY_DIODE_HARNESS_THERMAL",
+      "applies_before": "motor or mains load",
+      "finding": "D1 K to switchedmotor+ andA toGND is correct topology. ActualGW6271N5408 pulse/thermal capability, K2DC motor contact rating,2.54mm socket ampacity, traces/vias/harness current-temperature and fault protection remain unqualified. Relay resistive-current markings are not DC inductive-load evidence. No mains contact paths are routed on this carrier.",
+      "PCB_revision_definitely_required": false
+    }
+  ]
+}

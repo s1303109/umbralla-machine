@@ -950,7 +950,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x3_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY"
       (at 0 0 0)
       (effects
         (font
@@ -2266,7 +2266,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
       (at 0 0 0)
       (effects
         (font
@@ -2349,7 +2349,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
       (at 0 0 0)
       (effects
         (font
@@ -2828,5 +2828,362 @@
       )
     )
     (symbol "MountingHole_1_1")
+  )
+  (symbol "Connector_J10"
+    (pin_names
+      (offset 1.016)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 7.62 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "DHT11 EXT 3V3"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Connector_J10_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 15.24 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Connector_J10_1_1"
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 5.08)
+        (name "VCC_3V3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 0.0 0)
+        (length 5.08)
+        (name "DAT_GPIO42"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Connector_J11"
+    (pin_names
+      (offset 1.016)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 7.62 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "WATER EXT 3V3"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Connector_J11_0_1"
+      (rectangle
+        (start 0 5.08)
+        (end 15.24 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Connector_J11_1_1"
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 5.08)
+        (name "S_GPIO1_ADC1_CH0"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 0.0 0)
+        (length 5.08)
+        (name "+_3V3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 5.08)
+        (name "-_GND"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Connector_J12"
+    (pin_names
+      (offset 1.016)
+    )
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 11.43 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "TOF3 FUTURE / NOT WITH HC"
+      (at 0 8.89 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (symbol "Connector_J12_0_1"
+      (rectangle
+        (start 0 8.89)
+        (end 15.24 -8.89)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Connector_J12_1_1"
+      (pin passive line
+        (at -5.08 6.35 0)
+        (length 5.08)
+        (name "VIN_3V3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 3.8099999999999996 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 1.2699999999999996 0)
+        (length 5.08)
+        (name "SCL_GPIO9"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 -1.2700000000000005 0)
+        (length 5.08)
+        (name "SDA_GPIO8"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 -3.8100000000000005 0)
+        (length 5.08)
+        (name "INT_NC"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -5.08 -6.35 0)
+        (length 5.08)
+        (name "XSHUT_GPIO5_HC_EXCLUSIVE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
   )
 )

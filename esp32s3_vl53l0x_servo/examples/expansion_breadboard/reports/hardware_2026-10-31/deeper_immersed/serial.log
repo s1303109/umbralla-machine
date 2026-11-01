@@ -1,0 +1,93 @@
+2026-10-31T18:34:59.520+08:00 ESP-ROM:esp32s3-20210327
+2026-10-31T18:34:59.534+08:00 Build:Mar 27 2021
+2026-10-31T18:34:59.534+08:00 rst:0x1 (POWERON),boot:0x2a (SPI_FAST_FLASH_BOOT)
+2026-10-31T18:34:59.535+08:00 SPIWP:0xee
+2026-10-31T18:34:59.535+08:00 mode:DIO, clock div:1
+2026-10-31T18:34:59.542+08:00 load:0x3fce2820,len:0x158c
+2026-10-31T18:34:59.542+08:00 load:0x403c8700,len:0xd24
+2026-10-31T18:34:59.542+08:00 load:0x403cb700,len:0x2f34
+2026-10-31T18:34:59.542+08:00 entry 0x403c8924
+2026-10-31T18:34:59.554+08:00 I (24) boot: ESP-IDF v5.5.1 2nd stage bootloader
+2026-10-31T18:34:59.554+08:00 I (25) boot: compile time Oct 31 2026 10:00:33
+2026-10-31T18:34:59.564+08:00 I (25) boot: Multicore bootloader
+2026-10-31T18:34:59.564+08:00 I (25) boot: chip revision: v0.2
+2026-10-31T18:34:59.564+08:00 I (28) boot: efuse block revision: v1.3
+2026-10-31T18:34:59.564+08:00 I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+2026-10-31T18:34:59.575+08:00 I (35) boot.esp32s3: SPI Mode       : DIO
+2026-10-31T18:34:59.575+08:00 I (39) boot.esp32s3: SPI Flash Size : 16MB
+2026-10-31T18:34:59.587+08:00 I (43) boot: Enabling RNG early entropy source...
+2026-10-31T18:34:59.587+08:00 I (47) boot: Partition Table:
+2026-10-31T18:34:59.587+08:00 I (50) boot: ## Label            Usage          Type ST Offset   Length
+2026-10-31T18:34:59.597+08:00 I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+2026-10-31T18:34:59.608+08:00 I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+2026-10-31T18:34:59.609+08:00 I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+2026-10-31T18:34:59.609+08:00 I (76) boot: End of partition table
+2026-10-31T18:34:59.620+08:00 I (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0ad60h ( 44384) map
+2026-10-31T18:34:59.631+08:00 I (94) esp_image: segment 1: paddr=0001ad88 vaddr=3fc93300 size=02bech ( 11244) load
+2026-10-31T18:34:59.631+08:00 I (97) esp_image: segment 2: paddr=0001d97c vaddr=40374000 size=0269ch (  9884) load
+2026-10-31T18:34:59.638+08:00 I (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1aaf4h (109300) map
+2026-10-31T18:34:59.654+08:00 I (128) esp_image: segment 4: paddr=0003ab1c vaddr=4037669c size=0cb5ch ( 52060) load
+2026-10-31T18:34:59.668+08:00 I (140) esp_image: segment 5: paddr=00047680 vaddr=50000000 size=00020h (    32) load
+2026-10-31T18:34:59.675+08:00 I (146) boot: Loaded app from partition at offset 0x10000
+2026-10-31T18:34:59.675+08:00 I (146) boot: Disabling RNG early entropy source...
+2026-10-31T18:34:59.679+08:00 I (157) cpu_start: Multicore app
+2026-10-31T18:34:59.695+08:00 I (167) cpu_start: Pro cpu start user code
+2026-10-31T18:34:59.695+08:00 I (167) cpu_start: cpu freq: 160000000 Hz
+2026-10-31T18:34:59.706+08:00 I (167) app_init: Application information:
+2026-10-31T18:34:59.706+08:00 I (167) app_init: Project name:     expansion_breadboard
+2026-10-31T18:34:59.707+08:00 I (172) app_init: App version:      6e9bb70-dirty
+2026-10-31T18:34:59.717+08:00 I (176) app_init: Compile time:     Oct 31 2026 10:00:20
+2026-10-31T18:34:59.718+08:00 I (181) app_init: ELF file SHA256:  63774bffa...
+2026-10-31T18:34:59.728+08:00 I (185) app_init: ESP-IDF:          v5.5.1
+2026-10-31T18:34:59.728+08:00 I (189) efuse_init: Min chip rev:     v0.0
+2026-10-31T18:34:59.728+08:00 I (193) efuse_init: Max chip rev:     v0.99
+2026-10-31T18:34:59.740+08:00 I (197) efuse_init: Chip rev:         v0.2
+2026-10-31T18:34:59.740+08:00 I (201) heap_init: Initializing. RAM available for dynamic allocation:
+2026-10-31T18:34:59.751+08:00 I (207) heap_init: At 3FC968D0 len 00052E40 (331 KiB): RAM
+2026-10-31T18:34:59.751+08:00 I (212) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+2026-10-31T18:34:59.762+08:00 I (218) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+2026-10-31T18:34:59.762+08:00 I (223) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+2026-10-31T18:34:59.762+08:00 I (229) spi_flash: detected chip: generic
+2026-10-31T18:34:59.773+08:00 I (232) spi_flash: flash io: dio
+2026-10-31T18:34:59.773+08:00 I (235) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+2026-10-31T18:34:59.784+08:00 I (241) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+2026-10-31T18:34:59.784+08:00 I (248) main_task: Started on CPU0
+2026-10-31T18:34:59.784+08:00 I (258) main_task: Calling app_main()
+2026-10-31T18:34:59.795+08:00 I (258) BREADBOARD_DEMO: Independent 2-module demo: DHT11 DAT=GPIO42; WATER S=GPIO1/ADC1_CH0
+2026-10-31T18:34:59.806+08:00 I (258) BREADBOARD_DEMO: Both modules powered from 3.3V, common GND; never connect a 5V signal
+2026-10-31T18:34:59.817+08:00 W (268) BREADBOARD_DEMO: GPIO1 has NO servo PWM in THIS demo; disconnect WATER before restoring old firmware
+2026-10-31T18:34:59.818+08:00 I (278) BREADBOARD_DEMO: GPIO2/7 held LOW; LCD/ToF/ultrasonic/loads not tested; no relay actuation
+2026-10-31T18:35:01.811+08:00 I (2288) BREADBOARD_DEMO: WATER: raw_mean=2038/4095 range=2025..2053 calibrated=1709 mV
+2026-10-31T18:35:01.832+08:00 I (2308) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=77.0 %RH
+2026-10-31T18:35:03.831+08:00 I (4308) BREADBOARD_DEMO: WATER: raw_mean=2039/4095 range=2027..2056 calibrated=1709 mV
+2026-10-31T18:35:03.852+08:00 I (4328) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=76.0 %RH
+2026-10-31T18:35:05.851+08:00 I (6328) BREADBOARD_DEMO: WATER: raw_mean=2034/4095 range=2005..2054 calibrated=1704 mV
+2026-10-31T18:35:05.872+08:00 I (6348) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=76.0 %RH
+2026-10-31T18:35:07.871+08:00 I (8348) BREADBOARD_DEMO: WATER: raw_mean=2026/4095 range=2003..2043 calibrated=1698 mV
+2026-10-31T18:35:07.892+08:00 I (8368) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=76.0 %RH
+2026-10-31T18:35:09.891+08:00 I (10368) BREADBOARD_DEMO: WATER: raw_mean=2021/4095 range=2008..2037 calibrated=1695 mV
+2026-10-31T18:35:09.913+08:00 I (10388) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=77.0 %RH
+2026-10-31T18:35:11.911+08:00 I (12388) BREADBOARD_DEMO: WATER: raw_mean=2019/4095 range=2008..2042 calibrated=1693 mV
+2026-10-31T18:35:11.933+08:00 I (12408) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=77.0 %RH
+2026-10-31T18:35:13.931+08:00 I (14408) BREADBOARD_DEMO: WATER: raw_mean=2017/4095 range=1997..2038 calibrated=1691 mV
+2026-10-31T18:35:13.953+08:00 I (14428) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=77.0 %RH
+2026-10-31T18:35:15.951+08:00 I (16428) BREADBOARD_DEMO: WATER: raw_mean=2023/4095 range=2011..2039 calibrated=1697 mV
+2026-10-31T18:35:15.973+08:00 I (16448) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:17.971+08:00 I (18448) BREADBOARD_DEMO: WATER: raw_mean=2026/4095 range=2011..2037 calibrated=1698 mV
+2026-10-31T18:35:17.991+08:00 I (18468) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:19.989+08:00 I (20468) BREADBOARD_DEMO: WATER: raw_mean=2025/4095 range=2008..2040 calibrated=1698 mV
+2026-10-31T18:35:20.011+08:00 I (20488) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:22.010+08:00 I (22488) BREADBOARD_DEMO: WATER: raw_mean=2024/4095 range=2011..2035 calibrated=1698 mV
+2026-10-31T18:35:22.031+08:00 I (22508) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:24.031+08:00 I (24508) BREADBOARD_DEMO: WATER: raw_mean=2037/4095 range=2025..2054 calibrated=1709 mV
+2026-10-31T18:35:24.051+08:00 I (24528) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:26.050+08:00 I (26528) BREADBOARD_DEMO: WATER: raw_mean=2026/4095 range=2013..2039 calibrated=1698 mV
+2026-10-31T18:35:26.072+08:00 I (26548) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:28.070+08:00 I (28548) BREADBOARD_DEMO: WATER: raw_mean=2025/4095 range=2011..2036 calibrated=1698 mV
+2026-10-31T18:35:28.091+08:00 I (28568) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:30.090+08:00 I (30568) BREADBOARD_DEMO: WATER: raw_mean=1991/4095 range=1979..2001 calibrated=1669 mV
+2026-10-31T18:35:30.112+08:00 I (30588) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:32.111+08:00 I (32588) BREADBOARD_DEMO: WATER: raw_mean=2051/4095 range=2037..2067 calibrated=1719 mV
+2026-10-31T18:35:32.131+08:00 I (32608) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH
+2026-10-31T18:35:34.130+08:00 I (34608) BREADBOARD_DEMO: WATER: raw_mean=2033/4095 range=2023..2041 calibrated=1704 mV
+2026-10-31T18:35:34.154+08:00 I (34628) BREADBOARD_DEMO: DHT11 VALID: temperature=28.5 C humidity=78.0 %RH

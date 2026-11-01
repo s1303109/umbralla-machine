@@ -1,0 +1,82 @@
+{
+  "unchanged_functions": [
+    "relay_init",
+    "publish_display_status",
+    "stop_blower_immediately",
+    "hc_sr04_init",
+    "hc_sr04_read_distance_mm",
+    "sensor_hard_reset",
+    "sensor_init",
+    "update_reading",
+    "measure_tof"
+  ],
+  "evaluate_all_sensors_only_servo_service_removed": true,
+  "thresholds_and_hc_relay_pins_unchanged": true,
+  "lcd_source_unchanged": true,
+  "dht_decoder_exact_copy_of_demo": true,
+  "gpio1_pwm_removed": true,
+  "compiler_warning_error_lines": [],
+  "files": {
+    "main/main.c": {
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "bytes": 14143
+    },
+    "main/expansion_sensors.c": {
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "bytes": 12309
+    },
+    "main/expansion_sensors.h": {
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "bytes": 1113
+    },
+    "main/dht11_decode.c": {
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "bytes": 2681
+    },
+    "main/dht11_decode.h": {
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "bytes": 807
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+      "bytes": 410
+    },
+    "main/lcd_display.c": {
+      "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "bytes": 21446
+    },
+    "main/lcd_display.h": {
+      "sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "bytes": 487
+    },
+    "CMakeLists.txt": {
+      "sha256": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+      "bytes": 791
+    },
+    "sdkconfig": {
+      "sha256": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
+      "bytes": 60484
+    },
+    "sdkconfig.defaults": {
+      "sha256": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf",
+      "bytes": 160
+    },
+    "build/esp32s3_vl53l0x_servo.bin": {
+      "sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+      "bytes": 1605840
+    },
+    "build/esp32s3_vl53l0x_servo.elf": {
+      "sha256": "2723c7bf90a46921882ba7ef4fa0f57135e3fd6f7d5df5aacffff89c98ece3ce",
+      "bytes": 6978500
+    },
+    "build/partition_table/partition-table.bin": {
+      "sha256": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280",
+      "bytes": 3072
+    },
+    "build/bootloader/bootloader.bin": {
+      "sha256": "2781368a1bbe51e43aeb606ba0e7b45020ed303aa94cd15751cd88903227832c",
+      "bytes": 21056
+    }
+  },
+  "dht_low_pulse_tick_guard": "pdMS_TO_TICKS(20) + 1; at100Hz minimum20ms after loss of one partial tick"
+}

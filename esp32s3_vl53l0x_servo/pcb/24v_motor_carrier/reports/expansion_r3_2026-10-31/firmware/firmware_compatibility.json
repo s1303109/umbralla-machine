@@ -1,0 +1,175 @@
+{
+  "status": "INTEGRATED_DHT_WATER_DIAGNOSTICS_BUILD_PASSED_HC_RETAINED_NOT_FLASHED_BY_THIS_AGENT",
+  "checked_at": "2026-10-31T19:07:46+08:00",
+  "user_clarification": "只暫緩 ToF 更換，現在整合 DHT／水位",
+  "supersedes": "history_before_user_clarification/firmware_compatibility.json",
+  "actions": {
+    "formal_source_changed": true,
+    "formal_project_compiled": true,
+    "formal_firmware_flashed_by_this_agent": false,
+    "serial_access_by_this_agent": false,
+    "third_tof_software_added": false
+  },
+  "implemented": {
+    "dht11": {
+      "dat_gpio": 42,
+      "supply_v": 3.3,
+      "receive": "1MHz RMT RX; open-drain start; timing/40bit/checksum checks",
+      "low_start_minimum_ms": 20,
+      "tick_guard": "pdMS_TO_TICKS(20)+1",
+      "format": "unsigned DHT11 decimal-byte format only"
+    },
+    "water": {
+      "gpio": 1,
+      "adc_unit": 1,
+      "adc_channel": 0,
+      "attenuation": "ADC_ATTEN_DB_12",
+      "samples_per_read": 32,
+      "reports": "raw mean/min/max; calibrated mV if available; near-full-scale flag",
+      "water_height_or_percent": "NOT_IMPLEMENTED"
+    },
+    "task": {
+      "name": "expansion_diag",
+      "stack_bytes": 4096,
+      "priority": 1,
+      "sample_interval_ms": 2000,
+      "timing_note": "DHTstart wait and receive occur in separate task; no20ms delay inserted into main measurement loop. Sampling, IRQ and logging add scheduling load; exact foreground latency not benchmarked."
+    },
+    "state": "Coherent snapshot under critical section; per-sensor valid flags, errors and sample timestamps. Failed cycle does not reuse previous data.",
+    "actuation": "DHT/water are diagnostics only and never participate in relay conditions.",
+    "servo_pwm": "Removed GPIO1 LEDC initialization, pulse scheduling, service and error path. GPIO1 is input/ADC only including initialization failure."
+  },
+  "preserved": {
+    "hc_sr04": {
+      "trig": 5,
+      "echo": 6,
+      "measurement_function_unchanged": true,
+      "threshold_mm": 65,
+      "participates_in_original_control": true
+    },
+    "tof1": {
+      "sda": 8,
+      "scl": 9,
+      "xshut": 10
+    },
+    "tof2": {
+      "sda": 11,
+      "scl": 12
+    },
+    "tof_threshold_mm": 101,
+    "required_start_cycles": 3,
+    "k1_gpio": 7,
+    "q2_k2_gpio": 2,
+    "lcd_source_byte_unchanged": true
+  },
+  "future_tof3": {
+    "status": "HARDWARE_SOCKET_RESERVATION_ONLY_SOFTWARE_DEFERRED",
+    "gpio5_reuse": "Only after user requests HC replacement and HC is removed.",
+    "replacement_firmware_built": false,
+    "hardware_tested": false
+  },
+  "checks": {
+    "full_idf_build": "PASS",
+    "idf_version": "v5.5.1",
+    "target": "esp32s3",
+    "compiler_warning_lines": 0,
+    "compiler_error_lines": 0,
+    "synthetic_dht_decoder_tests": "PASS",
+    "hc_tof_function_and_control_source_comparison": "PASS",
+    "lcd_source_unchanged": "PASS",
+    "integrated_firmware_hardware_runtime": "NOT_TESTED_BY_THIS_AGENT",
+    "relay_motor_load_test": "NOT_RUN"
+  },
+  "flash_note": {
+    "app_bytes": 1605840,
+    "app_partition_bytes": 8388608,
+    "requires_matching_partition_table": true,
+    "reason": "Integrated app exceeds standalone demo1MiB factory partition. Use matching bootloader, partition table and app from same build, not app-only onto demo partition.",
+    "offsets": {
+      "bootloader": "0x0",
+      "partition_table": "0x8000",
+      "app": "0x10000"
+    },
+    "root_owns_any_actual_flash_and_runtime_evidence": true
+  },
+  "legacy_firmware_warning": "The old pre-integration firmware backup still drives GPIO1 as output/PWM. Disconnect water S before restoring that historical image. This new integrated source removes that conflict.",
+  "release_scope": "Compilation and static comparisons passed. Two-module standalone breadboard hardware evidence is separate. Integrated runtime, new physical PCB, third ToF and whole-system loads require their own evidence.",
+  "files": {
+    "main/main.c": {
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "bytes": 14143
+    },
+    "main/expansion_sensors.c": {
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "bytes": 12309
+    },
+    "main/expansion_sensors.h": {
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "bytes": 1113
+    },
+    "main/dht11_decode.c": {
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "bytes": 2681
+    },
+    "main/dht11_decode.h": {
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "bytes": 807
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+      "bytes": 410
+    },
+    "main/lcd_display.c": {
+      "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "bytes": 21446
+    },
+    "main/lcd_display.h": {
+      "sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "bytes": 487
+    },
+    "CMakeLists.txt": {
+      "sha256": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+      "bytes": 791
+    },
+    "sdkconfig": {
+      "sha256": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
+      "bytes": 60484
+    },
+    "sdkconfig.defaults": {
+      "sha256": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf",
+      "bytes": 160
+    },
+    "build/esp32s3_vl53l0x_servo.bin": {
+      "sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+      "bytes": 1605840
+    },
+    "build/esp32s3_vl53l0x_servo.elf": {
+      "sha256": "2723c7bf90a46921882ba7ef4fa0f57135e3fd6f7d5df5aacffff89c98ece3ce",
+      "bytes": 6978500
+    },
+    "build/partition_table/partition-table.bin": {
+      "sha256": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280",
+      "bytes": 3072
+    },
+    "build/bootloader/bootloader.bin": {
+      "sha256": "2781368a1bbe51e43aeb606ba0e7b45020ed303aa94cd15751cd88903227832c",
+      "bytes": 21056
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/build.log": {
+      "sha256": "89cb9cbe1459a80d57bf0e17549c222c5fcfbc0e584e0f22e80c9b698a7aa368",
+      "bytes": 101034
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/build_timing_guard.log": {
+      "sha256": "0538c87231c77172abbfb8f171486650793cc47448ff9d66f22757e4fcb2f992",
+      "bytes": 2072
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/decoder_test.log": {
+      "sha256": "a6734e3b8c2a72e0c541d7e02d5cba3cfd22f7491e6f8183d571314736e5d2bf",
+      "bytes": 239
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/source_comparison.json": {
+      "sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+      "bytes": 2772
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "frozen_pro_sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+  "working_pro_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+  "changes": [
+    {
+      "path": [
+        "board",
+        "design_settings",
+        "teardrop_parameters",
+        0,
+        "td_enabled"
+      ],
+      "frozen": false,
+      "working": "<absent>"
+    },
+    {
+      "path": [
+        "board",
+        "design_settings",
+        "teardrop_parameters",
+        1,
+        "td_enabled"
+      ],
+      "frozen": false,
+      "working": "<absent>"
+    },
+    {
+      "path": [
+        "board",
+        "design_settings",
+        "teardrop_parameters",
+        2,
+        "td_enabled"
+      ],
+      "frozen": false,
+      "working": "<absent>"
+    },
+    {
+      "path": [
+        "net_settings",
+        "net_colors"
+      ],
+      "frozen": {},
+      "working": null
+    },
+    {
+      "path": [
+        "net_settings",
+        "netclass_assignments"
+      ],
+      "frozen": {},
+      "working": null
+    }
+  ],
+  "drc_rules_identical": true,
+  "drc_severities_identical": true,
+  "erc_settings_identical": true
+}

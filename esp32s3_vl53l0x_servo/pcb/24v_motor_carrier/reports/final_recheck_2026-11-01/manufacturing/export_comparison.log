@@ -1,0 +1,14 @@
+{
+  "working_pro_exports_vs_frozen_zip": {
+    "geometry_equal": true,
+    "pdfs_equal": true,
+    "missing": [],
+    "extra": []
+  },
+  "frozen_pro_exports_vs_frozen_zip": {
+    "geometry_equal": true,
+    "pdfs_equal": true,
+    "missing": [],
+    "extra": []
+  }
+}

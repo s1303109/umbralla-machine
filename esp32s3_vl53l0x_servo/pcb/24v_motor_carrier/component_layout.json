@@ -5,45 +5,45 @@
   ],
   "outline_mm": [
     [
-      30.48,
-      30.48
+      86.674,
+      56.035
     ],
     [
-      121.92,
-      30.48
+      178.114,
+      56.035
     ],
     [
-      121.92,
-      55.88
+      178.114,
+      81.435
     ],
     [
-      118.11,
-      55.88
+      174.304,
+      81.435
     ],
     [
-      118.11,
-      78.74
+      174.304,
+      104.295
     ],
     [
-      121.92,
-      78.74
+      178.114,
+      104.295
     ],
     [
-      121.92,
-      106.68
+      178.114,
+      132.235
     ],
     [
-      30.48,
-      106.68
+      86.674,
+      132.235
     ]
   ],
   "components": {
     "A1": {
       "position_mm": [
-        116.84,
-        67.31
+        173.034,
+        92.865
       ],
-      "rotation": 270,
+      "rotation": -90.0,
       "footprint": "CarrierDraft:YD-ESP32-S3_2x22_P2.54mm_Row25.40mm",
       "pins": {
         "J1.1": "3V3",
@@ -71,9 +71,9 @@
         "J2.1": "GND",
         "J2.2": null,
         "J2.3": null,
-        "J2.4": null,
+        "J2.4": "WATER_ADC",
         "J2.5": "GPIO2_K2_DRIVE",
-        "J2.6": null,
+        "J2.6": "DHT11_DAT",
         "J2.7": "LCD_RD",
         "J2.8": "LCD_WR",
         "J2.9": "LCD_RS",
@@ -96,11 +96,11 @@
     },
     "J1": {
       "position_mm": [
-        106.68,
-        35.56
+        165.414,
+        61.115
       ],
-      "rotation": 0,
-      "footprint": "CarrierDraft:Terminal_1x3_P5.08_GENERIC",
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY",
       "pins": {
         "1": "+5V_IN",
         "2": "GND",
@@ -111,10 +111,10 @@
     },
     "JP1": {
       "position_mm": [
-        45.72,
-        86.36
+        101.914,
+        111.915
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x2_P2.54",
       "pins": {
         "1": "+5V_IN",
@@ -125,10 +125,10 @@
     },
     "J2": {
       "position_mm": [
-        50.8,
-        43.18
+        106.994,
+        68.735
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x16_P2.54",
       "pins": {
         "1": "GND",
@@ -153,10 +153,10 @@
     },
     "J3": {
       "position_mm": [
-        58.42,
-        97.79
+        114.614,
+        123.345
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x6_P2.54",
       "pins": {
         "1": "TOF1_VIN",
@@ -171,10 +171,10 @@
     },
     "J4": {
       "position_mm": [
-        76.2,
-        97.79
+        132.394,
+        123.345
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x4_P2.54",
       "pins": {
         "1": "TOF2_VIN",
@@ -187,10 +187,10 @@
     },
     "JP2": {
       "position_mm": [
-        58.42,
-        90.17
+        114.614,
+        115.725
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x3_P2.54",
       "pins": {
         "1": "3V3",
@@ -202,10 +202,10 @@
     },
     "JP3": {
       "position_mm": [
-        76.2,
-        90.17
+        132.394,
+        115.725
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x3_P2.54",
       "pins": {
         "1": "3V3",
@@ -217,10 +217,10 @@
     },
     "J5": {
       "position_mm": [
-        99.06,
-        43.18
+        155.254,
+        68.735
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x4_P2.54",
       "pins": {
         "1": "+5V_ESP",
@@ -233,10 +233,10 @@
     },
     "J6": {
       "position_mm": [
-        38.1,
-        43.18
+        94.294,
+        68.735
       ],
-      "rotation": 270,
+      "rotation": -90.0,
       "footprint": "CarrierDraft:Header_1x3_P2.54",
       "pins": {
         "1": "+5V_IN",
@@ -248,10 +248,10 @@
     },
     "J7": {
       "position_mm": [
-        109.22,
-        99.06
+        165.414,
+        124.615
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:Header_1x3_P2.54",
       "pins": {
         "1": "+5V_ESP",
@@ -263,11 +263,11 @@
     },
     "J8": {
       "position_mm": [
-        86.36,
-        35.56
+        143.824,
+        61.115
       ],
-      "rotation": 0,
-      "footprint": "CarrierDraft:Terminal_1x2_P5.08_GENERIC",
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY",
       "pins": {
         "1": "+24V",
         "2": "MOTOR_SW24"
@@ -277,11 +277,11 @@
     },
     "J9": {
       "position_mm": [
-        71.12,
-        35.56
+        128.584,
+        61.115
       ],
-      "rotation": 0,
-      "footprint": "CarrierDraft:Terminal_1x2_P5.08_GENERIC",
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY",
       "pins": {
         "1": "MOTOR_SW24",
         "2": "GND"
@@ -291,10 +291,10 @@
     },
     "Q2": {
       "position_mm": [
-        109.22,
-        88.9
+        165.414,
+        114.455
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:NPN_EBC_Wire_Form_VERIFY",
       "pins": {
         "E": "GND",
@@ -302,14 +302,14 @@
         "C": "K2_IN_L"
       },
       "kind": "NPN interface",
-      "value": "NPN E/B/C VERIFY PART"
+      "value": "S9014 C331 / EBC VERIFY"
     },
     "R1": {
       "position_mm": [
-        99.06,
-        85.09
+        155.254,
+        110.645
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:R_Axial_P7.62",
       "pins": {
         "1": "GPIO2_K2_DRIVE",
@@ -320,10 +320,10 @@
     },
     "R2": {
       "position_mm": [
-        99.06,
-        93.98
+        155.254,
+        119.535
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:R_Axial_P7.62",
       "pins": {
         "1": "Q2_BASE",
@@ -334,10 +334,10 @@
     },
     "R3": {
       "position_mm": [
-        109.22,
-        93.98
+        165.414,
+        119.535
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:R_Axial_P7.62",
       "pins": {
         "1": "+5V_IN",
@@ -348,10 +348,10 @@
     },
     "R4": {
       "position_mm": [
-        114.3,
-        49.53
+        170.494,
+        75.085
       ],
-      "rotation": 180,
+      "rotation": 180.0,
       "footprint": "CarrierDraft:R_Axial_P7.62",
       "pins": {
         "1": "HC_ECHO_5V",
@@ -362,24 +362,24 @@
     },
     "R5": {
       "position_mm": [
-        104.14,
-        49.53
+        160.334,
+        75.085
       ],
-      "rotation": 180,
+      "rotation": 180.0,
       "footprint": "CarrierDraft:R_Axial_P7.62",
       "pins": {
         "1": "HC_ECHO_DIV",
         "2": "GND"
       },
       "kind": "resistor",
-      "value": "20k"
+      "value": "15k"
     },
     "D1": {
       "position_mm": [
-        45.72,
-        35.56
+        101.914,
+        61.115
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:D_DO201_P15.24",
       "pins": {
         "K": "MOTOR_SW24",
@@ -390,10 +390,10 @@
     },
     "H1": {
       "position_mm": [
-        33.02,
-        33.02
+        89.214,
+        58.575
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
       "pins": {},
       "kind": "mount",
@@ -401,10 +401,10 @@
     },
     "H2": {
       "position_mm": [
-        33.02,
-        104.14
+        89.214,
+        129.695
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
       "pins": {},
       "kind": "mount",
@@ -412,14 +412,146 @@
     },
     "H3": {
       "position_mm": [
-        119.38,
-        104.14
+        175.574,
+        129.695
       ],
-      "rotation": 0,
+      "rotation": 0.0,
       "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
       "pins": {},
       "kind": "mount",
       "value": "M2.5 clearance - verify case"
+    },
+    "J12": {
+      "position_mm": [
+        94.294,
+        123.345
+      ],
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
+      "value": "TOF3 FUTURE / NOT WITH HC",
+      "kind": "Future ToF3 external female socket; HC mutually exclusive",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "TOF1_SCL",
+        "4": "TOF1_SDA",
+        "5": null,
+        "6": "HC_TRIG"
+      }
+    },
+    "J11": {
+      "position_mm": [
+        145.602,
+        119.535
+      ],
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY",
+      "value": "WATER EXT 3V3",
+      "kind": "Water sensor external 3V3 female socket",
+      "pins": {
+        "1": "WATER_ADC",
+        "2": "3V3",
+        "3": "GND"
+      }
+    },
+    "J10": {
+      "position_mm": [
+        145.602,
+        110.645
+      ],
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY",
+      "value": "DHT11 EXT 3V3",
+      "kind": "DHT11 external 3V3 female socket",
+      "pins": {
+        "1": "3V3",
+        "2": "DHT11_DAT",
+        "3": "GND"
+      }
     }
-  }
+  },
+  "outline_segments_mm": [
+    {
+      "start_mm": [
+        86.674,
+        56.035
+      ],
+      "end_mm": [
+        178.114,
+        56.035
+      ]
+    },
+    {
+      "start_mm": [
+        86.674,
+        132.235
+      ],
+      "end_mm": [
+        86.674,
+        56.035
+      ]
+    },
+    {
+      "start_mm": [
+        174.304,
+        81.435
+      ],
+      "end_mm": [
+        174.304,
+        104.295
+      ]
+    },
+    {
+      "start_mm": [
+        174.304,
+        104.295
+      ],
+      "end_mm": [
+        178.114,
+        104.295
+      ]
+    },
+    {
+      "start_mm": [
+        178.114,
+        56.035
+      ],
+      "end_mm": [
+        178.114,
+        81.435
+      ]
+    },
+    {
+      "start_mm": [
+        178.114,
+        81.435
+      ],
+      "end_mm": [
+        174.304,
+        81.435
+      ]
+    },
+    {
+      "start_mm": [
+        178.114,
+        104.295
+      ],
+      "end_mm": [
+        178.114,
+        132.235
+      ]
+    },
+    {
+      "start_mm": [
+        178.114,
+        132.235
+      ],
+      "end_mm": [
+        86.674,
+        132.235
+      ]
+    }
+  ],
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "revision": "R3"
 }

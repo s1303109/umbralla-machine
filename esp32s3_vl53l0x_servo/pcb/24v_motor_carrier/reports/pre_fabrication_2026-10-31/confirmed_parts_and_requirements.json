@@ -1,0 +1,71 @@
+{
+  "date_timezone": "2026-10-31 Asia/Taipei",
+  "assembly_requirements": {
+    "HC_SR04": "external wired module",
+    "ToF1": "external wired module, 6-pin interface",
+    "ToF2": "external wired module, 4-pin interface",
+    "K1_K2": "external wired modules",
+    "headers": "single-row straight through-hole female headers, 2.54 mm pitch confirmed by user",
+    "J1_J8_J9": "user requests same 2.54 mm female headers; current PCB still 5.08 mm",
+    "power_header_current_rating": "user explicitly chose to retain existing headers and mark current rating pending"
+  },
+  "parts": {
+    "A1": {
+      "model": "VCC-GND Studio YD-ESP32-S3 Type-A V1.5, ESP32-S3-WROOM-1-N16R8",
+      "evidence": "workspace photograph and prior user confirmation",
+      "row_spacing_mm": 25.4,
+      "pitch_mm": 2.54,
+      "oem_dimension_pdf_git_blob": "72bd1777dbceb9425eb6a43454df505cef8d2b6f",
+      "oem_dimension_url": "https://github.com/vcc-gnd/YD-ESP32-S3/blob/main/5-public-YD-ESP32-S3-Hardware%20info/ESP32-S3-Metric.pdf"
+    },
+    "Q2": {
+      "marking": "S9014 C331",
+      "confirmed_this_conversation": true,
+      "exact_manufacturer_confirmed": false,
+      "reference_only_url": "https://www.jscj-elec.com/gallery/file/S9014%20TO-92%20V1.1.pdf",
+      "reference_requires_lead_forming_for_adjacent_2p54_mm": true
+    },
+    "D1": {
+      "marking": "GW627 1N5408",
+      "confirmed_this_conversation": true,
+      "likely_brand_not_uniquely_bound": "GW / GOODWORK",
+      "brand_evidence_url": "https://www.goodwork.com.tw/tc/about.htm",
+      "producer_authored_non_G_reference_hosted_by_distributor": "https://www.syntax.com.tw/upload/pdf/ZD-1N5400-1N5408.pdf",
+      "reference_lead_diameter_mm": [
+        1.2,
+        1.3
+      ],
+      "reference_body_mm": {
+        "length": [
+          7.2,
+          9.5
+        ],
+        "diameter": [
+          5.0,
+          5.6
+        ]
+      },
+      "code_627_meaning": "not established"
+    },
+    "R1_R5": {
+      "type": "ordinary 0.25 W axial",
+      "body_length_mm_approx": 6,
+      "confirmed_this_conversation": true,
+      "manufacturer_or_series": "unknown",
+      "resistance_ohms": {
+        "R1": 1500,
+        "R2": 47000,
+        "R3": 4700,
+        "R4": 10000,
+        "R5": 20000
+      }
+    },
+    "female_headers": {
+      "evidence": "two photos attached by user in chat and explicit 2.54 mm confirmation",
+      "pitch_mm": 2.54,
+      "manufacturer": "unknown",
+      "body_and_tail_exact_dimensions": "not measured",
+      "current_rating": "pending by user choice"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+PASS: valid DHT11 frames/decimal bytes/timing jitter; rejected bad checksum, truncated frames, invalid pulse widths/levels, absent preamble and unsupported format.
+Synthetic pulse tests only; no physical sensor or PCB energization tested.

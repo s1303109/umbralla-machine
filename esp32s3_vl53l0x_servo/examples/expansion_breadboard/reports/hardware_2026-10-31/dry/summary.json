@@ -1,0 +1,56 @@
+{
+  "status": "REAL_SERIAL_CAPTURE_COMPLETE_REQUIRES_REVIEW",
+  "label": "dry",
+  "physical_condition_confirmed_by_user": true,
+  "started": "2026-10-31T18:27:33.457+08:00",
+  "finished": "2026-10-31T18:28:08.523+08:00",
+  "port": "/dev/ttyACM0",
+  "dht_valid_count": 17,
+  "water_count": 17,
+  "temperature_c": {
+    "min": 28.0,
+    "max": 28.0,
+    "median": 28.0
+  },
+  "humidity_percent": {
+    "min": 76.0,
+    "max": 76.0,
+    "median": 76.0
+  },
+  "water_raw": {
+    "min": 0,
+    "max": 0,
+    "median": 0
+  },
+  "water_mv": {
+    "min": 0,
+    "max": 0,
+    "median": 0
+  },
+  "water_near_full_scale_count": 0,
+  "errors": [],
+  "boot_events_during_capture": [
+    {
+      "time": "2026-10-31T18:27:33.467+08:00",
+      "line": "ESP-ROM:esp32s3-20210327"
+    },
+    {
+      "time": "2026-10-31T18:27:33.481+08:00",
+      "line": "rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)"
+    }
+  ],
+  "files": {
+    "measurements.csv": {
+      "sha256": "5bd5f8eb07f09ec43ec7cc913427fc8a425cc11eec8032efe8d386512add9ce9",
+      "bytes": 1875
+    },
+    "raw.bin": {
+      "sha256": "4432149e1eb984c3fc928a6b296301b3df713af1a453c84dd71bb1a8b37e72c6",
+      "bytes": 5833
+    },
+    "serial.log": {
+      "sha256": "fc0f81496909a5e4129b9e57620d9db396a19710b505627df18acef9209725f5",
+      "bytes": 8529
+    }
+  }
+}

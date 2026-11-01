@@ -1,0 +1,2442 @@
+{
+  "created_utc": "2026-11-01T09:48:27.303098+00:00",
+  "scope": "New review evidence only; excludes this manifest and Python caches",
+  "files": {
+    "README.md": {
+      "bytes": 9311,
+      "sha256": "aa1af41bcba5f5ffc7130ea47049f48ed1081ce19dc1b8bf05ab65a750a55fbc"
+    },
+    "baseline.json": {
+      "bytes": 6419,
+      "sha256": "6813f58d411d25cd6332470b06a884e533440e84eb8a36f4883814ed2625c227"
+    },
+    "electrical/audit_pins.py": {
+      "bytes": 23726,
+      "sha256": "fbd0c5f92f154f994cb2e22f553e257b76514fd4cbcab9ed840b912f1db0d875"
+    },
+    "electrical/dc_crosscheck.json": {
+      "bytes": 1425,
+      "sha256": "87706ce244513ab30c2ebdb46adc1b112ebb40f2818e4f91d6daf814480c0870"
+    },
+    "electrical/electrical_audit.json": {
+      "bytes": 28074,
+      "sha256": "0f375b2be87ec24c69fbacad49168fe8ca0fca3ecb91a686d0b9def7a076efc9"
+    },
+    "electrical/electrical_audit.md": {
+      "bytes": 14009,
+      "sha256": "0763070a0bbbc7ff76e83ff4e2b339edb12c023f1396caa73f92523ed4b6ba0b"
+    },
+    "electrical/file_manifest.json": {
+      "bytes": 3640,
+      "sha256": "3c06d9b3f07ba8a6ebc290de6a3dd538be390061a00982af141a59fd74ab51e1"
+    },
+    "electrical/first_powerup_checklist.md": {
+      "bytes": 6669,
+      "sha256": "dcb557a8c8e0ba8c6592e3462ee59861ee8d5926e768166c24524d8f9f70765e"
+    },
+    "electrical/pin_by_pin_125.csv": {
+      "bytes": 44761,
+      "sha256": "36360f2d02ab70bcd51004388ec7bfc8261c2256c98264904611e1164642c958"
+    },
+    "electrical/pin_by_pin_125.json": {
+      "bytes": 132581,
+      "sha256": "2a1bd9946e460c900100834ffc7bbf3ddcc6c46462edc03890dd1b23dd828e79"
+    },
+    "electrical/release_conditions.json": {
+      "bytes": 6366,
+      "sha256": "5dde102f7e087b6c6b6f51b94c0584b0fe1a2311ebf3c1ad9faba8b0ab5b3988"
+    },
+    "electrical/sources/esp32_s3_datasheet.pdf": {
+      "bytes": 1098115,
+      "sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    },
+    "electrical/sources/esp32_s3_datasheet.txt": {
+      "bytes": 276366,
+      "sha256": "b846a6640197f44bfdddd56feb8a84ccc9c000693ed3b86ee7cff619e39f1e0c"
+    },
+    "electrical/sources/esp32_s3_wroom1.pdf": {
+      "bytes": 1280501,
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    "electrical/sources/esp32_s3_wroom1.txt": {
+      "bytes": 250177,
+      "sha256": "0b40dc77fe19addf3b483a71d59da3ce96002cb68317800c06d7b70c9d8fa0ab"
+    },
+    "electrical/sources/esp_arduino_adc_range.html": {
+      "bytes": 47668,
+      "sha256": "168739953912e03ff0b1e37caa9027caccbfd3d62579875777a2378791cc2162"
+    },
+    "electrical/sources/esp_arduino_adc_range.json": {
+      "bytes": 241,
+      "sha256": "fe65dfadc70873062d8676b0e8af90554ee9379879fa736d5ee11913d47b0d92"
+    },
+    "electrical/sources/esp_idf_adc_oneshot.html": {
+      "bytes": 125831,
+      "sha256": "3c21bc111e04f74d6b3650acba60d49fa1ec01a3c00bc74aa858b9133a182c1e"
+    },
+    "electrical/sources/meanwell_d50.pdf": {
+      "bytes": 401839,
+      "sha256": "9ef1212d6f4a76de38dbf111c4456ebcb58723fa8af75973e6070889f862c9b7"
+    },
+    "electrical/sources/meanwell_d50.txt": {
+      "bytes": 15067,
+      "sha256": "c0b6613191b8e57d3cc2db6c70047284f38a4f2a5f83c5df12ab52a63cd73246"
+    },
+    "electrical/sources/retrieval.json": {
+      "bytes": 1780,
+      "sha256": "8bb2352ef3ec9be72e444e0325208a879139ca7f1413f27270c86079ab53426e"
+    },
+    "electrical/sources/s9014_jscj_reference.pdf": {
+      "bytes": 882190,
+      "sha256": "cdb09b55ace74095d93c6d07773396af070268a2ff890dac34a7f9ef3ef32b52"
+    },
+    "electrical/sources/s9014_jscj_reference.txt": {
+      "bytes": 21407,
+      "sha256": "b7a25fe0b0ef3190e9df7f0eb344fbc833421882e3885af12cb1e2bf88ef7aab"
+    },
+    "electrical/sources/yd_esp32_s3_oem_v1p4.pdf": {
+      "bytes": 429073,
+      "sha256": "ec1844f0e7d736b7ccca556e6cec6f1876f5ee7d661b249d0f780e4124790609"
+    },
+    "electrical/sources/yd_esp32_s3_oem_v1p4.txt": {
+      "bytes": 100494,
+      "sha256": "2795904084c75ced4bf3cb98cc9be39016409c06aee9065a52f380e76bc0f85e"
+    },
+    "electrical/sources/yd_oem_retrieval.json": {
+      "bytes": 359,
+      "sha256": "a235f31f328c6304d52735b3cca4690ecc3b3fd22b264aae526f8320b6aae06e"
+    },
+    "electrical/sources/yd_schematic.png": {
+      "bytes": 381998,
+      "sha256": "bf8d9353abbe173f6fad2ec637b1eef25a77147bda7db24e9d3df7486d99efab"
+    },
+    "final_review.json": {
+      "bytes": 2539,
+      "sha256": "ce724c138ab5359a35a798c9ea09deb6da353caf5b3162222cc2f6f542f000ad"
+    },
+    "independent/check_factory_copper.py": {
+      "bytes": 14760,
+      "sha256": "0680f6c4c1dcb7cd38fce23115a59589fa69335fd99e04f48391ba464107635f"
+    },
+    "independent/check_fault_detection.py": {
+      "bytes": 2861,
+      "sha256": "81d6d9ee9675b665b759f6c650948e384eb122affadd8d08753b07afcef358a0"
+    },
+    "independent/factory_copper_check.json": {
+      "bytes": 3786,
+      "sha256": "81158325fd0034a3f7d195d8d0353969dc9f2620a7b271ed933bb93f4c022dc8"
+    },
+    "independent/factory_copper_per_pin.csv": {
+      "bytes": 5993,
+      "sha256": "8741f037ed20a4cd7bed2c37f5cef9e8de5a30c2e6bfba9dfb55643bb57346b9"
+    },
+    "independent/fault_detection_check.json": {
+      "bytes": 717,
+      "sha256": "7a3ac80133647ed991f203739ee5a17781f125e4c3b7f406e6dd8f3a04b81768"
+    },
+    "independent/fault_injection/synthetic_open_HC_TRIG/factory_copper_check.json": {
+      "bytes": 3987,
+      "sha256": "ef27775147436782efaffbe96eae88dcf2ed647cfba2de24ba31f1791e9795bc"
+    },
+    "independent/fault_injection/synthetic_open_HC_TRIG/factory_copper_per_pin.csv": {
+      "bytes": 5991,
+      "sha256": "26fa15bcb0c9355909a1a8bf223f8b0d5dd531ee900fc2c2357c1f522c537209"
+    },
+    "independent/fault_injection/synthetic_short_J1_power/factory_copper_check.json": {
+      "bytes": 3980,
+      "sha256": "0b246b26f052eb108aec0b3702d059ca7b43a280ee2589ee9099f2401a48ead3"
+    },
+    "independent/fault_injection/synthetic_short_J1_power/factory_copper_per_pin.csv": {
+      "bytes": 5990,
+      "sha256": "3ba8507bbc352f2a38903e4cb38f421bf56623c2a21565b3d1daab8aaed7a40f"
+    },
+    "independent/jlc_capabilities.html": {
+      "bytes": 158702,
+      "sha256": "4664080ffc1730f316b98b068934accfdfe52d51ad4df5509ba13ac7b6432f4c"
+    },
+    "independent/jlc_capabilities_text.txt": {
+      "bytes": 23807,
+      "sha256": "90a14971bc5b2502756bc2ab3913fdb83fa030e40c694905e21ba65eb5d7df80"
+    },
+    "manufacturing/README.md": {
+      "bytes": 6133,
+      "sha256": "b5d9c8e119e50340cfb30a38eb0b34ee342d6fab8bb2d3bb5961872bcbc21bb4"
+    },
+    "manufacturing/compare_exports.py": {
+      "bytes": 5233,
+      "sha256": "5de3368b2e4bebf3052ca70adb052836ca959fbb5aca6e77347e44031666dfb7"
+    },
+    "manufacturing/export_comparison.json": {
+      "bytes": 23911,
+      "sha256": "c0331cd4b200522aeb9dd0a2538a3a7c17ca73b88dd143842a225d4880c23b66"
+    },
+    "manufacturing/export_comparison.log": {
+      "bytes": 268,
+      "sha256": "d3334efaa8bfbac0ed4d7487e37bb465732b482e6e4e3e8b8f69fa907037e05c"
+    },
+    "manufacturing/frozen_pro_current_board/configuration_before_native.json": {
+      "bytes": 16521,
+      "sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d"
+    },
+    "manufacturing/frozen_pro_current_board/drc.json": {
+      "bytes": 1327,
+      "sha256": "804da4b8659377a59377fb80762af41281a75fbe59d15355798393b706a9ac46"
+    },
+    "manufacturing/frozen_pro_current_board/drc.log": {
+      "bytes": 233,
+      "sha256": "23febc3b844859e862d7470b252fc3ffbae04b9df5fb68a691a847b16c5ba546"
+    },
+    "manufacturing/frozen_pro_current_board/drill.log": {
+      "bytes": 758,
+      "sha256": "4c46278d25bc57680d4d687ab5f4bdd1e6b5d9a360e0c461c12ca60a95256284"
+    },
+    "manufacturing/frozen_pro_current_board/drill_report.txt": {
+      "bytes": 835,
+      "sha256": "2ce6b2be5001787945e2c56e41979474e88f928ee14027d1f81e159206b1c639"
+    },
+    "manufacturing/frozen_pro_current_board/erc.json": {
+      "bytes": 1013,
+      "sha256": "1dc6163365975f294994c957d78ca2735038cbc063b19963d2e0f15d19f4f8f0"
+    },
+    "manufacturing/frozen_pro_current_board/erc.log": {
+      "bytes": 175,
+      "sha256": "35c0bb0ec0b7bbc36991239150f212d8ffeb53f659e432801c9a7f05d3aec308"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-B_Cu.gbl": {
+      "bytes": 201272,
+      "sha256": "51911f402c20bd11f8e992a58f3be522ce414b3b2887fe6ce2594a7a2127fd3d"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-B_Mask.gbs": {
+      "bytes": 4507,
+      "sha256": "dfaf4eaac48908d0115ba2c88f7ceec4144f0a440861867e84f174b3aa68077b"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-B_Silkscreen.gbo": {
+      "bytes": 4517,
+      "sha256": "09b67c03afdcd874116714a8b989e27e6cd9e9c39326a7d4e372c2ce3e58e157"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-Edge_Cuts.gm1": {
+      "bytes": 940,
+      "sha256": "c85ffb1b45bd96941a01145701b493854fbb84369cfc8438f4b1bdf381c66326"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-F_Cu.gtl": {
+      "bytes": 22210,
+      "sha256": "2c4028522e4f4ee62401842f5bab9c94145f5ce437327f34387d4dc7b93f7b96"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-F_Mask.gts": {
+      "bytes": 4507,
+      "sha256": "a725cd5ff1db3e9b9bdd4175b52fa0775247884ab8818823f9f8da0ca6287ac7"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-F_Silkscreen.gto": {
+      "bytes": 81453,
+      "sha256": "d057ef2ae762142f124b2ad0090d1f20c69308e2230113ce93908acfc849882e"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-NPTH-drl_map.pdf": {
+      "bytes": 12218,
+      "sha256": "f7aa7482f6f772f18f4ac40f2065ff6d22d609616927e973179fd51c9ceca266"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-NPTH.drl": {
+      "bytes": 421,
+      "sha256": "3601f6a735c263b56237151c99d51f517343ddfb6a1a3c9be91b8b367414d55e"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-PTH-drl_map.pdf": {
+      "bytes": 18251,
+      "sha256": "e5accc8568ab1ae4c9f5820f74e712e48aecb8beb862ab13db82c58863825da8"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-PTH.drl": {
+      "bytes": 3711,
+      "sha256": "0faee86b5b3dd9bcc31605b79af89cf3672b8b3f968a1b9baa42b9537fdf4580"
+    },
+    "manufacturing/frozen_pro_current_board/gerber_drill/esp32s3_24v_carrier-job.gbrjob": {
+      "bytes": 2553,
+      "sha256": "73c03c360c144a5334edd4536a313302c81913f193c39452f87bbcc1eeb98b7c"
+    },
+    "manufacturing/frozen_pro_current_board/gerbers.log": {
+      "bytes": 1306,
+      "sha256": "c26be393192fb2733df23d8adbdee925a805440dfb436d1c0706bd949ee3a2ab"
+    },
+    "manufacturing/frozen_pro_current_board/result.json": {
+      "bytes": 8390,
+      "sha256": "4ea51749655f6398837d425a96d721aa88e72c3a351693f307276c80fd0d4b06"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.kicad_sym": {
+      "bytes": 57997,
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "bytes": 1111,
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "bytes": 2606,
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "bytes": 1103,
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "bytes": 1216,
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "bytes": 1469,
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "bytes": 892,
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "bytes": 1268,
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "bytes": 980,
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1035,
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1143,
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1152,
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1520,
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1120,
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "bytes": 7541,
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 348953,
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "bytes": 2306,
+      "sha256": "d4f1402b01aba1b3dfd6ffd8039456f5010ce7d2027bb57c403cb3671ef0f5a9"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16521,
+      "sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/fp-lib-table": {
+      "bytes": 161,
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1"
+    },
+    "manufacturing/frozen_pro_current_board/source_snapshot/sym-lib-table": {
+      "bytes": 165,
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460"
+    },
+    "manufacturing/geometry_verification.json": {
+      "bytes": 46542,
+      "sha256": "cd59f73c840d85aa957cc7dc514621cdd179277b863fcf2da12c6f8b15da8885"
+    },
+    "manufacturing/geometry_verification.log": {
+      "bytes": 16642,
+      "sha256": "bac64ac65c3cb37407a657cd7eb1467393afb555b3be5653811ee03b21f98087"
+    },
+    "manufacturing/independent_counts.json": {
+      "bytes": 790,
+      "sha256": "29397a4492136dc51763417d64ad4ecf5e7f568a9288a0b8380d8102a235ac8b"
+    },
+    "manufacturing/inventory_silkscreen.py": {
+      "bytes": 4794,
+      "sha256": "bb3f805c71b5d0f0ee06d12b4b05aecb9df05286f43f343cd95708bbd230fef0"
+    },
+    "manufacturing/jlc_silkscreen_probe/drc.json": {
+      "bytes": 399,
+      "sha256": "317dd5c045cab2f41d481f500d753631e9e3ff074a4f637ab6045c34bd086184"
+    },
+    "manufacturing/jlc_silkscreen_probe/drc.log": {
+      "bytes": 229,
+      "sha256": "28bf50f2229ed2581ea56d6d761dd844ff22259cdde261fd541dbfba7bfbc232"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.kicad_sym": {
+      "bytes": 57997,
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "bytes": 1111,
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "bytes": 2606,
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "bytes": 1103,
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "bytes": 1216,
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "bytes": 1469,
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "bytes": 892,
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "bytes": 1268,
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "bytes": 980,
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1035,
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1143,
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1152,
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1520,
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1120,
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "bytes": 7541,
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 348953,
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "bytes": 2306,
+      "sha256": "d4f1402b01aba1b3dfd6ffd8039456f5010ce7d2027bb57c403cb3671ef0f5a9"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16426,
+      "sha256": "41695b93895d6b2fd99598efa5f75759c10ea9b886aef51061ed5003ec1392cb"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/fp-lib-table": {
+      "bytes": 161,
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1"
+    },
+    "manufacturing/jlc_silkscreen_probe/source_snapshot/sym-lib-table": {
+      "bytes": 165,
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460"
+    },
+    "manufacturing/kicad-cli": {
+      "bytes": 269,
+      "sha256": "51376788571569287c42b3b7d149a00d1b553cab85822335deba8ab095936e61"
+    },
+    "manufacturing/kicad_config/10.0/3d_viewer.json": {
+      "bytes": 9269,
+      "sha256": "7c95b3fdd72f837a3cc49248249c40bc24c07b75bafe02d0d091a0864746b6a9"
+    },
+    "manufacturing/kicad_config/10.0/cvpcb.json": {
+      "bytes": 8409,
+      "sha256": "3a24bbacab369da74efdaff851be8869d8ca2e5e4ca28304f9eb57041bdad759"
+    },
+    "manufacturing/kicad_config/10.0/eeschema.json": {
+      "bytes": 12148,
+      "sha256": "ad360fd6896e8d8f65059a2aaff40139e8c37f5f758954d3b94be9033fb114fb"
+    },
+    "manufacturing/kicad_config/10.0/fpedit.json": {
+      "bytes": 7196,
+      "sha256": "4d824ab97688dcfc144494386c6991dc0a31f324228d6a85cea279a474f51bb0"
+    },
+    "manufacturing/kicad_config/10.0/kicad.json": {
+      "bytes": 5767,
+      "sha256": "20c9db1c1f2caacc9f2fb9bf25909f0e50dcb86f5fbda21233168c0d751bc650"
+    },
+    "manufacturing/kicad_config/10.0/kicad_common.json": {
+      "bytes": 2710,
+      "sha256": "a5b8957162caf757b06a2037c43b5ab35858b697e1fcdb0da1824f4d3e7eadf2"
+    },
+    "manufacturing/kicad_config/10.0/pcbnew.json": {
+      "bytes": 13751,
+      "sha256": "412c1fe43f0db375147a9d25f5c7da6768ae054d94300cef57c9349bd3374e7a"
+    },
+    "manufacturing/kicad_config/10.0/symbol_editor.json": {
+      "bytes": 4247,
+      "sha256": "9b42635c84a17cb400a5ff58be7e9376289054294c8ab6b9d92257af7f87a8aa"
+    },
+    "manufacturing/manufacturing_summary.json": {
+      "bytes": 4525,
+      "sha256": "2c965aa4ab4cd9803912cfce73553cf313dae26ea7c66392e459457826de64bf"
+    },
+    "manufacturing/mechanical_summary.json": {
+      "bytes": 14574,
+      "sha256": "19549f57bcf552c32763c4fd20035962417a329abdefecda886aa5bb1f1a6959"
+    },
+    "manufacturing/mechanical_summary.log": {
+      "bytes": 3923,
+      "sha256": "f225caf66835b4e6af2ec5a7b30dd9b0db1e76dcf55dea0e51aad0c0747939ca"
+    },
+    "manufacturing/normal/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": {
+      "bytes": 92938,
+      "sha256": "381431cba7da73dd189af9e14257f9ae62045ffc1a45a95c405c07f0fbc3a0d6"
+    },
+    "manufacturing/normal/MANUFACTURING_NOTE.txt": {
+      "bytes": 598,
+      "sha256": "172808e39d7f280ad3b31187dfa8c0da92de3a1b80e21791db44fac5469edb4e"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-B_Cu.gbl": {
+      "bytes": 201272,
+      "sha256": "2f0c245c8a6ef1107c81715fb1640e844d64deedd7e82a50c28b1c28abd78350"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-B_Mask.gbs": {
+      "bytes": 4507,
+      "sha256": "6db80a15e77b9332e0eac6bd1388e459f09ed955d7da224669418726f4a7fe7a"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-B_Silkscreen.gbo": {
+      "bytes": 4517,
+      "sha256": "ed1495907f82722180b033c9f208e5214db140a91f957836de9c1c65cc99e891"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-Edge_Cuts.gm1": {
+      "bytes": 940,
+      "sha256": "93c54fd6af0e7481861e7702be3477c4dd3a23ab8b108f51fb5273e67b522cae"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-F_Cu.gtl": {
+      "bytes": 22210,
+      "sha256": "f6a37ffc041fa774c43a73801f467867ef3c94c15ec6fb14a971008f17173f0c"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-F_Mask.gts": {
+      "bytes": 4507,
+      "sha256": "484122e8cdae0aef5460dd1d9f0d9e737ec93d1a8622f584efb17ce0b2e76028"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-F_Silkscreen.gto": {
+      "bytes": 81453,
+      "sha256": "56ce835159e49e0d1210ed6126016eb024fdbbcc696dec246b17bbb2c86ba98c"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-NPTH-drl_map.pdf": {
+      "bytes": 12218,
+      "sha256": "6aec2b6cc8fff9f65bdabfbc09e4ac9cae91b20dfeb8f9daac5e8ae99d81e52c"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-NPTH.drl": {
+      "bytes": 421,
+      "sha256": "76d78ff12be31a90fc85099ae1f72fa34cf4e3edf16aa39f954a42edaef3737b"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-PTH-drl_map.pdf": {
+      "bytes": 18251,
+      "sha256": "c5cb06aafbfd69ee0afa493db0f1bf8adfa6e3dee264936ed86e353864285803"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-PTH.drl": {
+      "bytes": 3711,
+      "sha256": "2f239a18a31f3800f76b0c0e6ddc608344d629277bd8b02315a95b49cbc8ac74"
+    },
+    "manufacturing/normal/gerber_drill/esp32s3_24v_carrier-job.gbrjob": {
+      "bytes": 2553,
+      "sha256": "93d35865f3f9d399576c5f801a85a9cff1fb8688306a928bb5b89bfc42b500d9"
+    },
+    "manufacturing/normal/reports/drc.json": {
+      "bytes": 1327,
+      "sha256": "42074d806b51bb27615d9c6eb4539b89c5720ba15d595484a950cb07902cd1e9"
+    },
+    "manufacturing/normal/reports/drc.log": {
+      "bytes": 235,
+      "sha256": "5741396d9d1b5010b53c4c3bf5667f0e6cc58734556b44d51c6ce2a8c857bb89"
+    },
+    "manufacturing/normal/reports/drill.log": {
+      "bytes": 686,
+      "sha256": "7a831610c95102e785e25f9b317e8be85fc6367144d4f83633e299a85d391402"
+    },
+    "manufacturing/normal/reports/drill_report.txt": {
+      "bytes": 835,
+      "sha256": "fd1c83a0c9b5b1523d7d33726af2f4f247717956d46515821938e77a563b1848"
+    },
+    "manufacturing/normal/reports/erc.json": {
+      "bytes": 1013,
+      "sha256": "3fb36c70a3718e7608df955ae316e3dbcf872712cd6cd398bfdf6fe57676a348"
+    },
+    "manufacturing/normal/reports/erc.log": {
+      "bytes": 165,
+      "sha256": "5b379aadc1708efb303b2a0b74a6c7364e85ad7e9c854b0703bf03c0b0baecce"
+    },
+    "manufacturing/normal/reports/gerbers.log": {
+      "bytes": 1180,
+      "sha256": "4c236764020e43fd968b96a1f7311bde8f57f1dd74aca496fe4adc4959c6b639"
+    },
+    "manufacturing/normal/reports/netlist.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "manufacturing/normal/reports/netlist.xml": {
+      "bytes": 50659,
+      "sha256": "376f46020af345724224db7cf963a0a3d4c6eea1b3219deb4d66b2d3debe6dd7"
+    },
+    "manufacturing/normal/reports/release_audit.json": {
+      "bytes": 12022,
+      "sha256": "d70a950480017c3d8e03f2911c255192ee432c1cb63e5e795fbb161204e3d9da"
+    },
+    "manufacturing/normal/reports/version.log": {
+      "bytes": 7,
+      "sha256": "ec9490b1fa59c343578afc5dd1f54b38f4278f1107c9d72bd440e60b44175945"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.kicad_sym": {
+      "bytes": 57997,
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "bytes": 1111,
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "bytes": 2606,
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "bytes": 1103,
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "bytes": 1216,
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "bytes": 1469,
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "bytes": 892,
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "bytes": 1268,
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "bytes": 980,
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1035,
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1143,
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1152,
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1520,
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1120,
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0"
+    },
+    "manufacturing/normal/source_snapshot/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "bytes": 7541,
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+    },
+    "manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 348953,
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079"
+    },
+    "manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "bytes": 2306,
+      "sha256": "d4f1402b01aba1b3dfd6ffd8039456f5010ce7d2027bb57c403cb3671ef0f5a9"
+    },
+    "manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16432,
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91"
+    },
+    "manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "manufacturing/normal/source_snapshot/fp-lib-table": {
+      "bytes": 161,
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1"
+    },
+    "manufacturing/normal/source_snapshot/sym-lib-table": {
+      "bytes": 165,
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460"
+    },
+    "manufacturing/normal_pipeline.log": {
+      "bytes": 1169,
+      "sha256": "881c75c29e23f187cb7605971dd0414a71d7350876cee222f03e6ad60d33834c"
+    },
+    "manufacturing/project_settings_difference.json": {
+      "bytes": 1154,
+      "sha256": "b524d1d628f025d0b2b2e3cabdf2dcf3f6b691bffd6947467c66d693076056e2"
+    },
+    "manufacturing/run_normal.py": {
+      "bytes": 448,
+      "sha256": "08467592e09308c5c84f7548b3add58cae639b3af53feba51b3249221381d1f8"
+    },
+    "manufacturing/run_strict_and_frozen.py": {
+      "bytes": 4702,
+      "sha256": "1d3178c35f17791ca73bab7d45d064bcec20a6d02cd92e77e1ae369943a556f2"
+    },
+    "manufacturing/silkscreen_inventory.csv": {
+      "bytes": 7482,
+      "sha256": "4dacac8728d874c570a5ff293556e38707f8226b00fb9cc56b9d52e4959cb01b"
+    },
+    "manufacturing/silkscreen_inventory.json": {
+      "bytes": 26481,
+      "sha256": "7fb296927ac9b16ace37e5c7acd5095026e1a40a64597001ba2d8382c516519c"
+    },
+    "manufacturing/silkscreen_inventory.log": {
+      "bytes": 1968,
+      "sha256": "c7ceda19c58780cadb97422c55401d54ef0f90727b51168b2ce73647d35fd899"
+    },
+    "manufacturing/source_preservation.json": {
+      "bytes": 10720,
+      "sha256": "0eb6875e0ecc3f0fbf081e6a17cad3995caddfac052deacf2d80d9dcfde5cb61"
+    },
+    "manufacturing/strict_all_ignored_enabled/configuration_before_native.json": {
+      "bytes": 16421,
+      "sha256": "d37eff92cfebe559edbbcc1ef237de0784238e2620044dc4a44eb19262b96cee"
+    },
+    "manufacturing/strict_all_ignored_enabled/drc.json": {
+      "bytes": 399,
+      "sha256": "9042c0bda97b066ddc5b0434dba0430fe92bfcb9c40afe5684bb6a71c73a1e9b"
+    },
+    "manufacturing/strict_all_ignored_enabled/drc.log": {
+      "bytes": 235,
+      "sha256": "406011cdedbe023ce6d375f54148774187faa903b890bd2eaeeddade71b561c0"
+    },
+    "manufacturing/strict_all_ignored_enabled/erc.json": {
+      "bytes": 483,
+      "sha256": "5d35d566303e317fdb19f827bca0239466dbe41eee9d1ffec4e747a49b6149fc"
+    },
+    "manufacturing/strict_all_ignored_enabled/erc.log": {
+      "bytes": 177,
+      "sha256": "9ddd5fbdeb0c85dbf6af34fd9dbd0681513377deff6df1fd83fda26453ea7131"
+    },
+    "manufacturing/strict_all_ignored_enabled/result.json": {
+      "bytes": 5369,
+      "sha256": "5f434b1fbee62b9b4f2750b3183faff05f4b7595938608f34fb441618b69e187"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.kicad_sym": {
+      "bytes": 57997,
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "bytes": 1111,
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "bytes": 2606,
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "bytes": 1103,
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "bytes": 1216,
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "bytes": 1469,
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "bytes": 892,
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "bytes": 1268,
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "bytes": 980,
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1035,
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1143,
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1152,
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1520,
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1120,
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "bytes": 7541,
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 348953,
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "bytes": 2306,
+      "sha256": "d4f1402b01aba1b3dfd6ffd8039456f5010ce7d2027bb57c403cb3671ef0f5a9"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16421,
+      "sha256": "d37eff92cfebe559edbbcc1ef237de0784238e2620044dc4a44eb19262b96cee"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/fp-lib-table": {
+      "bytes": 161,
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1"
+    },
+    "manufacturing/strict_all_ignored_enabled/source_snapshot/sym-lib-table": {
+      "bytes": 165,
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460"
+    },
+    "manufacturing/strict_and_frozen_pipeline.log": {
+      "bytes": 1819,
+      "sha256": "6e8c563b487b09db27618341b55f3f926e6fda3bfb9fea98852d8a4faffc0302"
+    },
+    "manufacturing/strict_and_frozen_summary.json": {
+      "bytes": 1819,
+      "sha256": "6e8c563b487b09db27618341b55f3f926e6fda3bfb9fea98852d8a4faffc0302"
+    },
+    "manufacturing/verify_geometry.py": {
+      "bytes": 13848,
+      "sha256": "606a91b38c2099b59c7240e017247bd42ebf25aa83c8c0fa11f0d7b4009f2e41"
+    },
+    "manufacturing/verify_mechanical.py": {
+      "bytes": 9936,
+      "sha256": "9346f44f05f8b66063c48d7d3e2d2db78b0e98ebcf8f6eee95c6aa45ff54363a"
+    },
+    "simulation/README.md": {
+      "bytes": 12086,
+      "sha256": "9258c346f00fa3f29286644a686f29de4efc980bb6425c5d3b51d178240b2200"
+    },
+    "simulation/charts/01_echo_dc.png": {
+      "bytes": 49646,
+      "sha256": "bd88a8b054ee0a28f059b0bf04aa306d26b6f0c878466b3b9a59eec1587f9362"
+    },
+    "simulation/charts/01_echo_dc.svg": {
+      "bytes": 18181,
+      "sha256": "4a74eccf685ac9dd59ccac745e93a3e771a423cf0181189f7e70119c71e3944a"
+    },
+    "simulation/charts/02_echo_pulse.png": {
+      "bytes": 27703,
+      "sha256": "5eefba8b22c07a6f82782a9b98dc066e094df2979f5f47d1f3037da169942283"
+    },
+    "simulation/charts/02_echo_pulse.svg": {
+      "bytes": 30751,
+      "sha256": "a311512671ed8b83d56eba04f9ab581202a21ffdac70bcc564a9dcad69098def"
+    },
+    "simulation/charts/03_q2_dc.png": {
+      "bytes": 41653,
+      "sha256": "71759d6b467c74229be8ff57195505bd6b30642df9c3c68caa2d7758554f8a4b"
+    },
+    "simulation/charts/03_q2_dc.svg": {
+      "bytes": 11836,
+      "sha256": "a66ea0680aa1f809b680b43c1fe1adc1e6bb4dd508814f0d59495aa902f3acd9"
+    },
+    "simulation/charts/04_q2_pulse.png": {
+      "bytes": 30883,
+      "sha256": "cdd8dd39c4476bfb3fbbabaa72e6bb867f6a90ebb2d9a4f9f60e6aedc9d250af"
+    },
+    "simulation/charts/04_q2_pulse.svg": {
+      "bytes": 30660,
+      "sha256": "3b6fb1d5a50d88b742301cc2e0efaf7b549e73db8a0ac394d5cbd8b27f6ca2cb"
+    },
+    "simulation/charts/05_motor_terminal.png": {
+      "bytes": 36209,
+      "sha256": "e730cb289f52c099983a241bab4c245b96ed856746c5b88b1cf41587f853c627"
+    },
+    "simulation/charts/05_motor_terminal.svg": {
+      "bytes": 8853,
+      "sha256": "9bc0d31b42f4e87c125b3e3dc255143d9f61b1edf388669b48c3365575e2c7de"
+    },
+    "simulation/charts/06_motor_current.png": {
+      "bytes": 39569,
+      "sha256": "348e3bf6bc6c19cfd372cb4c576796236463849262485b0b15b8db4c4822fc8f"
+    },
+    "simulation/charts/06_motor_current.svg": {
+      "bytes": 15594,
+      "sha256": "b539d67ec1ada5c791dc602aff86a8f18006acfa25e3c4cf04d1b4d6cc6a9060"
+    },
+    "simulation/charts/07_q2_reset.png": {
+      "bytes": 38626,
+      "sha256": "00e7378a634bdd4aeb5e9567d9aa1c147b25135c3e6310650d91d931d467758b"
+    },
+    "simulation/charts/07_q2_reset.svg": {
+      "bytes": 19605,
+      "sha256": "b21ad342c9a8eced4b60f1ae34183e8a77dd46c3118ca1854ee456e457452af2"
+    },
+    "simulation/charts/08_dht_rc.png": {
+      "bytes": 54394,
+      "sha256": "70e45a1bf154b5f6c06c90dbc080396e0b2339586817daa7660e19a1e32063c8"
+    },
+    "simulation/charts/08_dht_rc.svg": {
+      "bytes": 25925,
+      "sha256": "6126f4365f4318eada9aa131abfbde5fd001269d1314c1f0ff88939a1d4a4b0f"
+    },
+    "simulation/charts/09_water_input.png": {
+      "bytes": 48788,
+      "sha256": "2571408638a01039cd5384ad691cab3dec55605fff8dc5a94f37559b4937e45c"
+    },
+    "simulation/charts/09_water_input.svg": {
+      "bytes": 7854,
+      "sha256": "1288da74d95338062870f6524cacb18898035c69c3ae19f30ad404880d967ce4"
+    },
+    "simulation/charts/10_water_ideal_adc.png": {
+      "bytes": 39025,
+      "sha256": "1f69ad0c90637fd704edf8c0d1a7e5796ebb7cbe6bbeb4f6e933b836c0ff7c4a"
+    },
+    "simulation/charts/10_water_ideal_adc.svg": {
+      "bytes": 7600,
+      "sha256": "0a9de094dbc1678c79ba41ccab784cd53e33c7f6522081cb0d69cb02385bb96e"
+    },
+    "simulation/charts/11_i2c_rc.png": {
+      "bytes": 54500,
+      "sha256": "94d707b267f6aba845238a5cc28cb88646df4d6a3d40b3dd05efb4148ada67b2"
+    },
+    "simulation/charts/11_i2c_rc.svg": {
+      "bytes": 4560,
+      "sha256": "d956c72d79a59d1a845bff44387812c38e1b691ce1f71f39936b776d5831fb33"
+    },
+    "simulation/charts/ngspice_dht_r45000_c500.svg": {
+      "bytes": 5674,
+      "sha256": "1cdb6e360346f21d9239f58d9d31b4dc455819e9e58b6bda73275395e34b3739"
+    },
+    "simulation/charts/ngspice_echo_pulse_candidate.svg": {
+      "bytes": 4493,
+      "sha256": "844c97ea08e306bbc7f039673fd13e0d76725a75d104b785673d0c8791881092"
+    },
+    "simulation/charts/ngspice_i2c_r4700_c100.svg": {
+      "bytes": 3858,
+      "sha256": "47db32efb4347c38514b67eb2689fba4f32acd77f9a0b0e05c9029724376226f"
+    },
+    "simulation/charts/ngspice_motor_flyback.svg": {
+      "bytes": 5649,
+      "sha256": "9be3cded540d2657f9d44c8775a71b37e29732dae0ee01f7d8a9f4309464e134"
+    },
+    "simulation/charts/ngspice_q2_pulse.svg": {
+      "bytes": 5774,
+      "sha256": "c513c424027a7f9be1b9c3e2b0a1269bc356648f89b6f09b1234c147b0ecadbd"
+    },
+    "simulation/charts/ngspice_reset_floating_bf60.svg": {
+      "bytes": 6234,
+      "sha256": "3feab04f6c3bd4986200b4e33b1460f41bc94f43552b5251fbee7bd5cf8e5113"
+    },
+    "simulation/charts/ngspice_water_r100.svg": {
+      "bytes": 5245,
+      "sha256": "21f8c41b646157650b3cb51b3df13aefb5672c8efae545cd96eb4381e430ea7a"
+    },
+    "simulation/circuits/dht_r10000_c100.cir": {
+      "bytes": 489,
+      "sha256": "a5362d114f21b8b38523d4183585b28ca6a33d353611377b6816d20cfeef7c0d"
+    },
+    "simulation/circuits/dht_r10000_c1000.cir": {
+      "bytes": 491,
+      "sha256": "87826dc1201c047a6b50454b5420a497376f96f45a871335101173d332e41b81"
+    },
+    "simulation/circuits/dht_r10000_c500.cir": {
+      "bytes": 489,
+      "sha256": "8af5589b96407cddc26500e8bf3cf2508625642c9d960a415d356ccd77bbad0e"
+    },
+    "simulation/circuits/dht_r45000_c100.cir": {
+      "bytes": 489,
+      "sha256": "feaf702bba3a2d77b76c0f47c20f1e7e7dc7f2ad9df002c68815d9c27c732050"
+    },
+    "simulation/circuits/dht_r45000_c1000.cir": {
+      "bytes": 491,
+      "sha256": "4ead0361d1895bddcd084b0cbc88c04e22043b63a0009eb08b2e6fb74c317b5a"
+    },
+    "simulation/circuits/dht_r45000_c500.cir": {
+      "bytes": 694,
+      "sha256": "2a7c87abd505602fff4010a1eef03cd380efe2ff1d130f9bb420ce3bc032f90e"
+    },
+    "simulation/circuits/dht_r4700_c100.cir": {
+      "bytes": 486,
+      "sha256": "ab933b149e4f20798e49bac4601d6832bcaf2226e416db31bc61e7d3413b844a"
+    },
+    "simulation/circuits/dht_r4700_c1000.cir": {
+      "bytes": 488,
+      "sha256": "537f1d15d7e6fcfde51fc1eaf21761454e5ed5566775db4758b89db5f2fe1c7e"
+    },
+    "simulation/circuits/dht_r4700_c500.cir": {
+      "bytes": 486,
+      "sha256": "58a69bacfddb775f4e53e7ae3077fea4343747410ed7da70c598f0e2a605f011"
+    },
+    "simulation/circuits/echo_15000_0p95_0p95.cir": {
+      "bytes": 311,
+      "sha256": "b9dead0d985584f9f78996d27f2daea80d39784380c401453526921e68c333de"
+    },
+    "simulation/circuits/echo_15000_0p95_1p00.cir": {
+      "bytes": 309,
+      "sha256": "4938afd850b01b1fed9a52622bc66416060ec68ea850e2f452224dfc14a8a7bd"
+    },
+    "simulation/circuits/echo_15000_0p95_1p05.cir": {
+      "bytes": 311,
+      "sha256": "30f5be22e726c70c34fef87a292c75aa71c3c801522e93a57b23cc017864863a"
+    },
+    "simulation/circuits/echo_15000_1p00_0p95.cir": {
+      "bytes": 310,
+      "sha256": "9c3a71bd3cac394f15e08ecb6af30e3115d62e0ea912c08a7b87181b20852415"
+    },
+    "simulation/circuits/echo_15000_1p00_1p00.cir": {
+      "bytes": 308,
+      "sha256": "d0e4676650fb5fde01f87f03b683fb98f93f33c62fb89c78693fdf1c6ede3804"
+    },
+    "simulation/circuits/echo_15000_1p00_1p05.cir": {
+      "bytes": 310,
+      "sha256": "50fca24ab568d0907ee20e148fa4af413bee822e4106f7235bc65e6f8663fa2b"
+    },
+    "simulation/circuits/echo_15000_1p05_0p95.cir": {
+      "bytes": 312,
+      "sha256": "df14f5cba720a67d8e219b6e0aac0a26639f7508568bdd4659628393e92cfca7"
+    },
+    "simulation/circuits/echo_15000_1p05_1p00.cir": {
+      "bytes": 310,
+      "sha256": "7b5a5239835195e33352b40ecbe5c70a536ce75c533ae8be59a0c3a26008e28e"
+    },
+    "simulation/circuits/echo_15000_1p05_1p05.cir": {
+      "bytes": 312,
+      "sha256": "44a979c45548cfb35ffc6669c283e01b5d8e769365b81374a17e301341e97335"
+    },
+    "simulation/circuits/echo_20000_0p95_0p95.cir": {
+      "bytes": 311,
+      "sha256": "54b1ecfe658e51405c8e7060533f2b1d47db0fa2537b0cf77e54648e395be374"
+    },
+    "simulation/circuits/echo_20000_0p95_1p00.cir": {
+      "bytes": 309,
+      "sha256": "e6fba8b52ebd8f299b2b327a99f56a1491e8005ac4bad5aa5e47deab464445c8"
+    },
+    "simulation/circuits/echo_20000_0p95_1p05.cir": {
+      "bytes": 311,
+      "sha256": "3eef9ef486fdfe94fbfc37c1be34dd775c5360b61aca408712858f85095cb246"
+    },
+    "simulation/circuits/echo_20000_1p00_0p95.cir": {
+      "bytes": 310,
+      "sha256": "1a58063f474457eda0293a6b9664d1514c7cc80026a06cb2b23beef1c1c499d0"
+    },
+    "simulation/circuits/echo_20000_1p00_1p00.cir": {
+      "bytes": 308,
+      "sha256": "9ace4fe5d85084bd77b7e2efe9d947506c9447ac79e97e4b72a522808245cabf"
+    },
+    "simulation/circuits/echo_20000_1p00_1p05.cir": {
+      "bytes": 310,
+      "sha256": "fcab21ea80bb37f3a3da0c82fc1a4063ea340f588eecf3cdb8cb6fd64988c376"
+    },
+    "simulation/circuits/echo_20000_1p05_0p95.cir": {
+      "bytes": 312,
+      "sha256": "fe0f80c45a16ac8c119acd1cb3b3b7f0ba592b304b6dcfe601e7c40cf6292bf9"
+    },
+    "simulation/circuits/echo_20000_1p05_1p00.cir": {
+      "bytes": 310,
+      "sha256": "046e6df5c0cb1f68516502efdaf5e952020149351ece6d6a463b3a1a6058a17a"
+    },
+    "simulation/circuits/echo_20000_1p05_1p05.cir": {
+      "bytes": 312,
+      "sha256": "86353c2eda3756dac7bcc52fc0431859e8d20aed3f7b9cf5a41a1f731f24b001"
+    },
+    "simulation/circuits/echo_pulse_candidate.cir": {
+      "bytes": 565,
+      "sha256": "176da6e941088eacf5922055d17a0481ed4abdaa505e3d130aa9910da52d2677"
+    },
+    "simulation/circuits/i2c_r10000_c100.cir": {
+      "bytes": 420,
+      "sha256": "5188a608820c161b4460caf289d8f9b3dd41a09dd6ac2bdb4962c6b972c76884"
+    },
+    "simulation/circuits/i2c_r10000_c200.cir": {
+      "bytes": 420,
+      "sha256": "6789538a97c41e8d39068b9716e5aa1e251426297679c2ecdae95117b3c66ace"
+    },
+    "simulation/circuits/i2c_r10000_c400.cir": {
+      "bytes": 420,
+      "sha256": "4e031ed4acff33c3f5544377ce8580ba40ee85012cf2d5d20a2a458b17840978"
+    },
+    "simulation/circuits/i2c_r10000_c50.cir": {
+      "bytes": 418,
+      "sha256": "6c22572a80f0fedcd71e044d63d334d33a073ee23d102161a7716be575672a8f"
+    },
+    "simulation/circuits/i2c_r2200_c100.cir": {
+      "bytes": 417,
+      "sha256": "2d94e7dcc1c7ad855b0b847a9518ab3d2a2ef8ce56dee6a8feeeac771bdb576b"
+    },
+    "simulation/circuits/i2c_r2200_c200.cir": {
+      "bytes": 417,
+      "sha256": "3b02098ef968a7627a6fdf3c3874898f33b83d75f02b5b40a92bffbde4910d7f"
+    },
+    "simulation/circuits/i2c_r2200_c400.cir": {
+      "bytes": 417,
+      "sha256": "b8f404655eb20fda4ac518c28c3179944950ef1eba4fc5ebe2ef26c6547a5d78"
+    },
+    "simulation/circuits/i2c_r2200_c50.cir": {
+      "bytes": 415,
+      "sha256": "3c8efbbfc442b4f556f45ba28e978ac376a7251ad3de896d75b462ab3d2eaaa8"
+    },
+    "simulation/circuits/i2c_r45000_c100.cir": {
+      "bytes": 420,
+      "sha256": "11a165bbc0c921fa895cc0d11666e22c64bd22284f31d41588689cdea2873525"
+    },
+    "simulation/circuits/i2c_r45000_c200.cir": {
+      "bytes": 420,
+      "sha256": "1d5a850a9779976d44c685764288648c27760a954dbf6584d347aad7df3d3fe1"
+    },
+    "simulation/circuits/i2c_r45000_c400.cir": {
+      "bytes": 420,
+      "sha256": "a1974d122f271220f3dba63ffd768f9b5856c4b6ebc52d46e4ad85034fc44be7"
+    },
+    "simulation/circuits/i2c_r45000_c50.cir": {
+      "bytes": 418,
+      "sha256": "5949e5ae985653066d4541046ae06b097b550c03e7b0d9ec50bcf07f7a64878e"
+    },
+    "simulation/circuits/i2c_r4700_c100.cir": {
+      "bytes": 621,
+      "sha256": "bad74f2f62f24d66170417bfdfc6daebb989e47987c6cba9e2828d03daccdb70"
+    },
+    "simulation/circuits/i2c_r4700_c200.cir": {
+      "bytes": 417,
+      "sha256": "72188f02c9ce8960ee39ac4045a1b7b3fc532c3b62cbaba8bf241ddeb6533a7c"
+    },
+    "simulation/circuits/i2c_r4700_c400.cir": {
+      "bytes": 417,
+      "sha256": "f027b431cd0e564f6af5ca98b61c9280f4096692f80878804e14974cfab35ffd"
+    },
+    "simulation/circuits/i2c_r4700_c50.cir": {
+      "bytes": 415,
+      "sha256": "bd8ab824c199fa955d4bcfe814a6f3ba2d48dd331de744fb4d9f41eab8709e0b"
+    },
+    "simulation/circuits/ideal_current_limit_12p00.cir": {
+      "bytes": 402,
+      "sha256": "64d8d3655267498367ac888b7169df33c236dfcbc8628d47e54fc7cfafea900d"
+    },
+    "simulation/circuits/ideal_current_limit_171p43.cir": {
+      "bytes": 413,
+      "sha256": "8c4b492290c97607435695bf0294da4770182585f63e2e5bd8b57d8307cd6bd5"
+    },
+    "simulation/circuits/ideal_current_limit_24p00.cir": {
+      "bytes": 402,
+      "sha256": "e8a4c87a7dc7140f8aefa9660149232c50f57d027dd22893c5b7cec2dee6bf43"
+    },
+    "simulation/circuits/ideal_current_limit_36p92.cir": {
+      "bytes": 410,
+      "sha256": "661910f410ee751d22697518e554dcc908ef13ac43d79a9bd6e1f4d3ca9ae3a3"
+    },
+    "simulation/circuits/ideal_current_limit_48p00.cir": {
+      "bytes": 402,
+      "sha256": "2094cc020205474dee64ec72072b8acc3d9e34fd936753f83eaa8e40d4b04036"
+    },
+    "simulation/circuits/ideal_current_limit_8p00.cir": {
+      "bytes": 399,
+      "sha256": "4c0eba87c6bb99bc978205115e60dbea0f7eb4bdc73250d09f8b52c205b97b1f"
+    },
+    "simulation/circuits/motor_flyback.cir": {
+      "bytes": 799,
+      "sha256": "f66808b3bc2c7a768f04cf70e9e6e5d0372084d74c3a5b611f1e382117f1185a"
+    },
+    "simulation/circuits/power_sequence_0_5_1000.cir": {
+      "bytes": 444,
+      "sha256": "dca991306695ba3a4dd32d77c33bb4b25a6c1753f25ad7ddd22192f3d0be3f67"
+    },
+    "simulation/circuits/power_sequence_0_5_500.cir": {
+      "bytes": 441,
+      "sha256": "609f98847eb38ee949199d6bb562859adb6cb82d48977653d2e75cad590f1494"
+    },
+    "simulation/circuits/power_sequence_0_5_5000.cir": {
+      "bytes": 444,
+      "sha256": "3897ce533faf568361fb1c1625c618e3474438aabbe2de3e05438ae3a637d69d"
+    },
+    "simulation/circuits/power_sequence_5_0_1000.cir": {
+      "bytes": 444,
+      "sha256": "7fbf87616763afb3ede92f40cd67b4130b1db17d333dfb9053f91c0c6f5bbfaf"
+    },
+    "simulation/circuits/power_sequence_5_0_500.cir": {
+      "bytes": 441,
+      "sha256": "29482f9bca5da5243ed71fd45c710fdd34c536bb2bc9b9f28c68c97c3bb6b402"
+    },
+    "simulation/circuits/power_sequence_5_0_5000.cir": {
+      "bytes": 444,
+      "sha256": "e89d315430be455d746828c2fcd0a87be232e0f4fa90628cb312b3495fe58baf"
+    },
+    "simulation/circuits/power_sequence_5_5_1000.cir": {
+      "bytes": 444,
+      "sha256": "d898e730ced1e7c8e25274b64a882216a0e661c03d88abfdf2b51203c87c5773"
+    },
+    "simulation/circuits/power_sequence_5_5_500.cir": {
+      "bytes": 441,
+      "sha256": "aab6b0abbab38c750fa608dbe62bad15e04360e452b64af0e44080b415553842"
+    },
+    "simulation/circuits/power_sequence_5_5_5000.cir": {
+      "bytes": 444,
+      "sha256": "882cf108799b0e230d133c018be95356a9bb8be6d2e80561654ae99ee0a229e9"
+    },
+    "simulation/circuits/q2_gain200_load1000.cir": {
+      "bytes": 518,
+      "sha256": "1fff46fe58c3ef5abe44702af302f4ec559b3977ba5236c6c5d992a03271165a"
+    },
+    "simulation/circuits/q2_gain200_load1000000000000.cir": {
+      "bytes": 547,
+      "sha256": "066e420de6c4e98a9fbbc6b54c797e6056b50d4bf50329b18ef04635174c5a9e"
+    },
+    "simulation/circuits/q2_gain200_load500.cir": {
+      "bytes": 515,
+      "sha256": "4a9998ff059ea14bd722df8405575c122596cf44e7512d46e0899f3cad05ec39"
+    },
+    "simulation/circuits/q2_gain200_load5000.cir": {
+      "bytes": 518,
+      "sha256": "50a995d629cdcf49d6c02fed447a04c4e481ea8f26c7f056acce6f9dbf54e26c"
+    },
+    "simulation/circuits/q2_gain600_load1000.cir": {
+      "bytes": 518,
+      "sha256": "68df0c7a91aa932268b00ec14ffd69a434cb07384f4851e28aa13d5fd00fdacc"
+    },
+    "simulation/circuits/q2_gain600_load1000000000000.cir": {
+      "bytes": 547,
+      "sha256": "d9804f77ba962a0cbae6de40ea048b947896ce9805b44909a7ba5d24dab9e8e3"
+    },
+    "simulation/circuits/q2_gain600_load500.cir": {
+      "bytes": 515,
+      "sha256": "54ecddeefbe27560dd9f984f54649e9c448c535da9bd8e019f8ec60301c0abaa"
+    },
+    "simulation/circuits/q2_gain600_load5000.cir": {
+      "bytes": 518,
+      "sha256": "da7c26962d3a06766095de96a4a042eab8d8a483d8701a04205d4eb61d8d4fe8"
+    },
+    "simulation/circuits/q2_gain60_load1000.cir": {
+      "bytes": 515,
+      "sha256": "0cfa880f2965fd5712040aafeb322acf9a8cf268f78ea25c62a946a56d1b4952"
+    },
+    "simulation/circuits/q2_gain60_load1000000000000.cir": {
+      "bytes": 544,
+      "sha256": "12de31338ac46f6bf301c1897d2db38ab9e3be0758899c5b069a23dc6820b41a"
+    },
+    "simulation/circuits/q2_gain60_load500.cir": {
+      "bytes": 512,
+      "sha256": "755bbceec757d2a214787db4737f9d4fe28c1f71ae2726ca154e5ee314124c46"
+    },
+    "simulation/circuits/q2_gain60_load5000.cir": {
+      "bytes": 515,
+      "sha256": "59aebb3a68c0de6c75d062bba536b6ff8df556978981659fe963d9dafe8719a7"
+    },
+    "simulation/circuits/q2_pulse.cir": {
+      "bytes": 724,
+      "sha256": "856317e9011882a09cd5dce99ce1f52a35782342d46454c78f1837f6082f46d1"
+    },
+    "simulation/circuits/reset_floating_bf60.cir": {
+      "bytes": 797,
+      "sha256": "5dadb784216bea66cd994fa537e4b39372ebe83cf71182486cc6fb0e6e789525"
+    },
+    "simulation/circuits/reset_floating_bf600.cir": {
+      "bytes": 575,
+      "sha256": "82015696dcd55c97e26190096943c1de138cee09729248febba3d0d8f95c1752"
+    },
+    "simulation/circuits/reset_leak_source_1uA_bf60.cir": {
+      "bytes": 601,
+      "sha256": "76b1f9a9313fef810ff06ac8988cc3f1f3ea4e7efb92f625ef2876ad644e6bab"
+    },
+    "simulation/circuits/reset_leak_source_1uA_bf600.cir": {
+      "bytes": 604,
+      "sha256": "be963f638d7a4f15f7be486896d9731970afeb881f620f1ca8e7e1de2c131a92"
+    },
+    "simulation/circuits/reset_leak_source_5uA_bf60.cir": {
+      "bytes": 601,
+      "sha256": "eb253f600077cc9c17f1083fcaabb112a1286f096e01a0d79b6905db7df360cf"
+    },
+    "simulation/circuits/reset_leak_source_5uA_bf600.cir": {
+      "bytes": 604,
+      "sha256": "82d4b5780e7e6e8b3922bc6f314bb37e91e2bd49ec9945240a31d12124acd5a6"
+    },
+    "simulation/circuits/reset_weak_PD_45k_bf60.cir": {
+      "bytes": 594,
+      "sha256": "638888f80e0d8707a9a2a4faa4d2e51d79bc5eec57a3769acbae3e882302f4ab"
+    },
+    "simulation/circuits/reset_weak_PD_45k_bf600.cir": {
+      "bytes": 597,
+      "sha256": "3f04a798a163420fd778076b571dbd2c2c21e2ac296048019e118b49e96a0ddb"
+    },
+    "simulation/circuits/reset_weak_PU_45k_bf60.cir": {
+      "bytes": 596,
+      "sha256": "ed700b6531e05f4c97d71e869a38f60b656fb0a42f8a58eaccf64867c2bb1c3d"
+    },
+    "simulation/circuits/reset_weak_PU_45k_bf600.cir": {
+      "bytes": 599,
+      "sha256": "2a9c2d76f146af2e10bddabbfc2b79fe662e31695a3c9fbe3f9af787911fec88"
+    },
+    "simulation/circuits/water_r100.cir": {
+      "bytes": 558,
+      "sha256": "813dc30fbe64aee09cabf6841e025a6f31fa226ae63cfeae9dc5bf1131442696"
+    },
+    "simulation/circuits/water_r10000.cir": {
+      "bytes": 364,
+      "sha256": "431e116b99bd969a15a7d11f8ba38318d14c54578db1a9001f3d06bca76d89e5"
+    },
+    "simulation/demo.html": {
+      "bytes": 601565,
+      "sha256": "44de58f15ebaa1c491cdd52ab74988158f92de9bc29810690ef09b2b2600c4c8"
+    },
+    "simulation/evidence_manifest.json": {
+      "bytes": 41107,
+      "sha256": "b629d99c1a3bd45d13c23238672aca1344b41d3feb98f1051bf83a775c97fe9c"
+    },
+    "simulation/extra_cases.py": {
+      "bytes": 12540,
+      "sha256": "ecc81476ce2dcd5b10fb8d420d85235b0eb2745463e02798ebd9b00ffa0f8f4c"
+    },
+    "simulation/raw/dht_passive_rc_sweep.json": {
+      "bytes": 7352,
+      "sha256": "db4137b32b878de2334049980b3691d1ffa39e7833f802a007ae668e42ccf72e"
+    },
+    "simulation/raw/dht_r10000_c100.csv": {
+      "bytes": 265480,
+      "sha256": "8f5f3317df24e78512c3c808e1add27de9c13b0192e1157394c7f302dbaa1726"
+    },
+    "simulation/raw/dht_r10000_c100.dat": {
+      "bytes": 411012,
+      "sha256": "4813f3b33b3da10b9e6d94b89f2d4cf80763142169799bc3d396723ad236ce46"
+    },
+    "simulation/raw/dht_r10000_c100.log": {
+      "bytes": 641,
+      "sha256": "119ad558d9f343bc68e5a09a18201c5d2b4eb97ece9807fd65311f9ccf97fa93"
+    },
+    "simulation/raw/dht_r10000_c1000.csv": {
+      "bytes": 264307,
+      "sha256": "de1e791188b7d451e0b411b575d6a806639f27af567f2b43ba6a09a569c0d30a"
+    },
+    "simulation/raw/dht_r10000_c1000.dat": {
+      "bytes": 409934,
+      "sha256": "01ab8819e1fdedfb47bb65b9a73a19398ff7ab9d59456552c55a7a54fe929265"
+    },
+    "simulation/raw/dht_r10000_c1000.log": {
+      "bytes": 642,
+      "sha256": "baeb70c9252228c68fc54b2cbdf705c9c7d05cc5ee25ed0f1dd6c6bbb71c2da5"
+    },
+    "simulation/raw/dht_r10000_c500.csv": {
+      "bytes": 262973,
+      "sha256": "79ffb9951b67cbb9dd27f3db3d4d75b883bc485cf2f71b2bc6bbdbb667e37167"
+    },
+    "simulation/raw/dht_r10000_c500.dat": {
+      "bytes": 410081,
+      "sha256": "039a55d6f78a2f8e6fdeb74a8a05bd560ba99df5168593c2953d4ff99c9f5af1"
+    },
+    "simulation/raw/dht_r10000_c500.log": {
+      "bytes": 641,
+      "sha256": "db7544c3f5a5a25c64c9b1256767f056af116b4b2550b08d448ef2ae53444871"
+    },
+    "simulation/raw/dht_r45000_c100.csv": {
+      "bytes": 279221,
+      "sha256": "9d68bf2cabba906cfff59650f29791e900fb5e105fd64aee187d7e132ef3ae13"
+    },
+    "simulation/raw/dht_r45000_c100.dat": {
+      "bytes": 412629,
+      "sha256": "9fb753d66ae92e2cc0b374d701f99d61a27669827bc65f02edf1bde1d1e17b0a"
+    },
+    "simulation/raw/dht_r45000_c100.log": {
+      "bytes": 641,
+      "sha256": "6d3c6203b38ea7b31a87cf49f0928204a79e012c1881300e500dff7c2d5f301b"
+    },
+    "simulation/raw/dht_r45000_c1000.csv": {
+      "bytes": 275451,
+      "sha256": "04e1ec805fa18514885e3d0c455affaa52959e93dae3f851a5bc68aa2ea641f2"
+    },
+    "simulation/raw/dht_r45000_c1000.dat": {
+      "bytes": 411306,
+      "sha256": "44ad5451f57df937ada769e2cda83e8fe0d2574e937f4041d66162f685d8ae2d"
+    },
+    "simulation/raw/dht_r45000_c1000.log": {
+      "bytes": 642,
+      "sha256": "4878341f29995836e9a3aeedec7406491cd00857b2425f091a3ac70c6ea8a296"
+    },
+    "simulation/raw/dht_r45000_c500.csv": {
+      "bytes": 277423,
+      "sha256": "aaee98ffb6cd370ad958121a66c591a7a52c267909acb30ed3bdab045913fa23"
+    },
+    "simulation/raw/dht_r45000_c500.dat": {
+      "bytes": 411649,
+      "sha256": "615ba2e5cf8a0046a16d0ff4bd1984b7f38981dc2d72dcca0fc7dfb1527c5a58"
+    },
+    "simulation/raw/dht_r45000_c500.log": {
+      "bytes": 828,
+      "sha256": "812e35cc676ea37e9768a19f5f33fe47e56fedf66e224ee70a644860f3bd7751"
+    },
+    "simulation/raw/dht_r4700_c100.csv": {
+      "bytes": 271806,
+      "sha256": "d9e5aaa4166c50983c78576b006e55836e8b7254b63a41a569541498975a6e2e"
+    },
+    "simulation/raw/dht_r4700_c100.dat": {
+      "bytes": 410718,
+      "sha256": "9ff631fe2a1d292812df4e7d3cca25fbae585b202d7a2bad50858d1043052787"
+    },
+    "simulation/raw/dht_r4700_c100.log": {
+      "bytes": 640,
+      "sha256": "a389c93c325344bd648ac1d4b23d408578e2a9d96330c11934b67a3a094a0afe"
+    },
+    "simulation/raw/dht_r4700_c1000.csv": {
+      "bytes": 269704,
+      "sha256": "137b238dbf634b8b7c1cd5dcd332a7b5eb084d6e755b7a2d52e414cc7e837c00"
+    },
+    "simulation/raw/dht_r4700_c1000.dat": {
+      "bytes": 409199,
+      "sha256": "a9babf469f5388255aec722424a9621b8f95c775cba80a0a7e737cdfda869804"
+    },
+    "simulation/raw/dht_r4700_c1000.log": {
+      "bytes": 641,
+      "sha256": "0211c9ce9a177a9786455b953d5c2a05a86cff06fd5d842ef8788c9cc117b575"
+    },
+    "simulation/raw/dht_r4700_c500.csv": {
+      "bytes": 269784,
+      "sha256": "d439b9afec4745b414bd56d02a953c6fe711ffa5307b7dc477beaa44c8ca65c4"
+    },
+    "simulation/raw/dht_r4700_c500.dat": {
+      "bytes": 409101,
+      "sha256": "6e56c2d283d68c1af1d433abb781fabf8bec9f25e69eb4627e0cb1c7561cf0d8"
+    },
+    "simulation/raw/dht_r4700_c500.log": {
+      "bytes": 640,
+      "sha256": "00c97627c3adf85f71b556e583d7984164086b521acaf2929cdd32ea56ba34bb"
+    },
+    "simulation/raw/echo_15000_0p95_0p95.csv": {
+      "bytes": 6454,
+      "sha256": "e6ff4d6ba933f86907e70bbdb741d4c9ffeb499edf008a99dd4259f9a297b887"
+    },
+    "simulation/raw/echo_15000_0p95_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "16532cbf569e46f9734d8846a473dc104059e45faf432ce8f8fbac43048632d0"
+    },
+    "simulation/raw/echo_15000_0p95_0p95.log": {
+      "bytes": 259,
+      "sha256": "3ac5df67473957e5618abd07881ddb27e113bd3d09fb604dfd7a21ef3a4a8901"
+    },
+    "simulation/raw/echo_15000_0p95_1p00.csv": {
+      "bytes": 9380,
+      "sha256": "e1042090dfffa4658cdd32f60c77a8964f77c71e911473c2491c7c99bdb54011"
+    },
+    "simulation/raw/echo_15000_0p95_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "451295b5d52a75310290f287c329a620b4cb44e7d7574cb39e6eecf600b0e155"
+    },
+    "simulation/raw/echo_15000_0p95_1p00.log": {
+      "bytes": 259,
+      "sha256": "a0af133ef0e36c1eba26743fb48204a39e78e7b98fc0eb0b02423c499b13ec68"
+    },
+    "simulation/raw/echo_15000_0p95_1p05.csv": {
+      "bytes": 9418,
+      "sha256": "6ef7666d5c6416a6330a1975803b292932462c5ae1c13dc352f226e531e8c90f"
+    },
+    "simulation/raw/echo_15000_0p95_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "ea63670610dd9f46de2a7afdb87fbb1b126a1cb5d6aefb4c54b6d0581037b004"
+    },
+    "simulation/raw/echo_15000_0p95_1p05.log": {
+      "bytes": 259,
+      "sha256": "9ebd6030c9e82b65eb306513a988f51b6478bba19d64abb863acd33149c87fe7"
+    },
+    "simulation/raw/echo_15000_1p00_0p95.csv": {
+      "bytes": 9434,
+      "sha256": "997711356fadd6ab32157c10974aa76717c508b7fc9841d7a8f25895a1b5056f"
+    },
+    "simulation/raw/echo_15000_1p00_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "64fd27138b55ee4bfb380dde2945b54c876e9d1a5bbd6b65e33c8cb22cd7169d"
+    },
+    "simulation/raw/echo_15000_1p00_0p95.log": {
+      "bytes": 259,
+      "sha256": "4faefc0cfe738eb19ec99b03d4895ea68e4d015b8fc972f2c098ac18ecb3068f"
+    },
+    "simulation/raw/echo_15000_1p00_1p00.csv": {
+      "bytes": 6454,
+      "sha256": "e6ff4d6ba933f86907e70bbdb741d4c9ffeb499edf008a99dd4259f9a297b887"
+    },
+    "simulation/raw/echo_15000_1p00_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "16532cbf569e46f9734d8846a473dc104059e45faf432ce8f8fbac43048632d0"
+    },
+    "simulation/raw/echo_15000_1p00_1p00.log": {
+      "bytes": 259,
+      "sha256": "2d5d350df06ca34cbc01464bfa37754a4d68334446de3d3cab9dfc245f5b1028"
+    },
+    "simulation/raw/echo_15000_1p00_1p05.csv": {
+      "bytes": 9420,
+      "sha256": "f9dbf23325d5249151d8d3bc137b476f12c4a42a1d572f7bdf2a967c3c042e8b"
+    },
+    "simulation/raw/echo_15000_1p00_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "6bfcbdcae5ab92071484897c63d4de3aea2c69c353fc191f13ce39a966bfb9ce"
+    },
+    "simulation/raw/echo_15000_1p00_1p05.log": {
+      "bytes": 259,
+      "sha256": "986a410166c90c149418bfd0283926117c7f519234b8e9919e59315b024bea56"
+    },
+    "simulation/raw/echo_15000_1p05_0p95.csv": {
+      "bytes": 9381,
+      "sha256": "f57832ca8c805b0c356dd5cb9f9bdbad42148974c05b4f1415ee04bb686e437f"
+    },
+    "simulation/raw/echo_15000_1p05_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "aa8585728230c3dab93f48c9e02b28623291c7a50ee862b03085717b156008b7"
+    },
+    "simulation/raw/echo_15000_1p05_0p95.log": {
+      "bytes": 259,
+      "sha256": "e6d859e2ce20a7d3d063a0602fdf2cee549417f39eb2c5ae4e87bb9d5df5600b"
+    },
+    "simulation/raw/echo_15000_1p05_1p00.csv": {
+      "bytes": 9278,
+      "sha256": "fca4fe3f2d7175726477dc4a0a6e81d5196573ff7a3dafb049424a8db584e448"
+    },
+    "simulation/raw/echo_15000_1p05_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "b5c4bb9b34f9081bef804264821f0f99deca9845014aee5453c909897330ab66"
+    },
+    "simulation/raw/echo_15000_1p05_1p00.log": {
+      "bytes": 259,
+      "sha256": "86c83580fd57410a782c80633f611e8080eb6ba22511424ed3e91123f05755fa"
+    },
+    "simulation/raw/echo_15000_1p05_1p05.csv": {
+      "bytes": 6454,
+      "sha256": "e6ff4d6ba933f86907e70bbdb741d4c9ffeb499edf008a99dd4259f9a297b887"
+    },
+    "simulation/raw/echo_15000_1p05_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "16532cbf569e46f9734d8846a473dc104059e45faf432ce8f8fbac43048632d0"
+    },
+    "simulation/raw/echo_15000_1p05_1p05.log": {
+      "bytes": 259,
+      "sha256": "0096952c9ed31baa8f4170abda3565a70c3ef1585b41a862f2a550505c18e1c6"
+    },
+    "simulation/raw/echo_20000_0p95_0p95.csv": {
+      "bytes": 8302,
+      "sha256": "d5beffee2e71c9203073acad751fef0cf430f4cf6330fbc0a6b23f593b64ba31"
+    },
+    "simulation/raw/echo_20000_0p95_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "fd04b57b73b5844e1d49e5279e5584632007f4c5d78022fe47d3a4f001ecac11"
+    },
+    "simulation/raw/echo_20000_0p95_0p95.log": {
+      "bytes": 259,
+      "sha256": "aae7febff6882754c51ee3619b4a355168dc901e7d1268d5be13bfe1839ebdb8"
+    },
+    "simulation/raw/echo_20000_0p95_1p00.csv": {
+      "bytes": 9385,
+      "sha256": "b41a6f6a82405ce945a1af6235dbe7e68d031bc03fa4f3a58ce3c7fc3f442742"
+    },
+    "simulation/raw/echo_20000_0p95_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "b2e6e4b6d470428763fb6cdc55f741dce5ea895ae8045b9e93ce56a6dee85d3a"
+    },
+    "simulation/raw/echo_20000_0p95_1p00.log": {
+      "bytes": 259,
+      "sha256": "5002e33548cc25a0d9db90f3a9fa9e6a64f0406c3519d2083ad4eb2bdda9d082"
+    },
+    "simulation/raw/echo_20000_0p95_1p05.csv": {
+      "bytes": 9372,
+      "sha256": "8fe4663a3261e9450d2446cdd5f66c4c8e9025b8334dbb35beac78e72155657e"
+    },
+    "simulation/raw/echo_20000_0p95_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "40bd3172af26cab2a5fcf925afd1a7391ff838aa33a0f4e8efc156811502a891"
+    },
+    "simulation/raw/echo_20000_0p95_1p05.log": {
+      "bytes": 259,
+      "sha256": "c260ed38e39e93468a4aba534a37ce096e3ba45f3fc496cd2afc7995f9e69d27"
+    },
+    "simulation/raw/echo_20000_1p00_0p95.csv": {
+      "bytes": 9342,
+      "sha256": "c3507d1fecc81754fa2a20fa083e5ff7cdaf158ac15fd5a735863f5c2f6b4d84"
+    },
+    "simulation/raw/echo_20000_1p00_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "a87f1e0b4d69827ec3aab94b0921235351f3061379c1525cf4613dec6f6e65fb"
+    },
+    "simulation/raw/echo_20000_1p00_0p95.log": {
+      "bytes": 259,
+      "sha256": "6f002d939990cd7f36c65681b74b177a4808345d8d90a5e308c29e4a3bbd6707"
+    },
+    "simulation/raw/echo_20000_1p00_1p00.csv": {
+      "bytes": 8302,
+      "sha256": "d5beffee2e71c9203073acad751fef0cf430f4cf6330fbc0a6b23f593b64ba31"
+    },
+    "simulation/raw/echo_20000_1p00_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "fd04b57b73b5844e1d49e5279e5584632007f4c5d78022fe47d3a4f001ecac11"
+    },
+    "simulation/raw/echo_20000_1p00_1p00.log": {
+      "bytes": 259,
+      "sha256": "6ae865a54d3b0754be8b7e66cb6bb428f0753118e577dad2a9f6774d20e55468"
+    },
+    "simulation/raw/echo_20000_1p00_1p05.csv": {
+      "bytes": 9344,
+      "sha256": "6642d804f69b4215ea35f63884a0cd00f0ec88ba6ca8be3fd83ace64ad4926b9"
+    },
+    "simulation/raw/echo_20000_1p00_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "cbdc816d4cb2eafd3e9210020a057548554271d9d7b1faa184a91c9a3866fc8a"
+    },
+    "simulation/raw/echo_20000_1p00_1p05.log": {
+      "bytes": 259,
+      "sha256": "44bb75b73cc4f9dc5a6b6ec944eb14bd71828832f8e4cea1c57039ef318cf228"
+    },
+    "simulation/raw/echo_20000_1p05_0p95.csv": {
+      "bytes": 9403,
+      "sha256": "c69eab9ddd5c75a9b2a1d272b02290e4dc2ef7c45cc7bb78151ef26b162c3bac"
+    },
+    "simulation/raw/echo_20000_1p05_0p95.dat": {
+      "bytes": 18216,
+      "sha256": "2d7401c0c2c45d06d496c109fa4d3ba5a88c5879d7d69659c6633df2261508fe"
+    },
+    "simulation/raw/echo_20000_1p05_0p95.log": {
+      "bytes": 259,
+      "sha256": "99472a193aae5334c53a661707a81f3497776b74aa3b19fc0373a960717ecd79"
+    },
+    "simulation/raw/echo_20000_1p05_1p00.csv": {
+      "bytes": 9375,
+      "sha256": "941621dcb15b110b1a5c910e39091bcaf8a8adfc66ffc6a55ea18eac2fa82615"
+    },
+    "simulation/raw/echo_20000_1p05_1p00.dat": {
+      "bytes": 18216,
+      "sha256": "33ae012fd9db64767c155cbd31dd5788ec952bd948a5abbe0aeffa8bd7f6c218"
+    },
+    "simulation/raw/echo_20000_1p05_1p00.log": {
+      "bytes": 259,
+      "sha256": "03dddd26bd4a34f802ee8e440b298c4b17f166896b7805d8c61c7f5c0621fe7d"
+    },
+    "simulation/raw/echo_20000_1p05_1p05.csv": {
+      "bytes": 8302,
+      "sha256": "d5beffee2e71c9203073acad751fef0cf430f4cf6330fbc0a6b23f593b64ba31"
+    },
+    "simulation/raw/echo_20000_1p05_1p05.dat": {
+      "bytes": 18216,
+      "sha256": "fd04b57b73b5844e1d49e5279e5584632007f4c5d78022fe47d3a4f001ecac11"
+    },
+    "simulation/raw/echo_20000_1p05_1p05.log": {
+      "bytes": 259,
+      "sha256": "656b3141f8e96e6972d6e97d3d653495ee42a7eea1db3fdbd4663080799ce012"
+    },
+    "simulation/raw/echo_pulse_candidate.csv": {
+      "bytes": 173501,
+      "sha256": "16ff16ec6a639f616472ddc140d27916e0950063359117a7d88e753e90ed3eee"
+    },
+    "simulation/raw/echo_pulse_candidate.dat": {
+      "bytes": 299171,
+      "sha256": "d9b0aae97aec80816f6147ea666804776e4a113d4d87baa9c43c5306e80404b4"
+    },
+    "simulation/raw/echo_pulse_candidate.log": {
+      "bytes": 744,
+      "sha256": "e260426801db5b7bfec3beb1b22f61759c5faddff5712d88d245d0707000bc03"
+    },
+    "simulation/raw/echo_tolerance_corners.json": {
+      "bytes": 7338,
+      "sha256": "14cae787d0021cf7583359f467876b01f263612fda36b59db25a8c6e88d7b0c7"
+    },
+    "simulation/raw/i2c_passive_rc_sweep.json": {
+      "bytes": 6331,
+      "sha256": "685a71ae81831d29d6713e02b1a1038a67de43aa601fdd9b67076e76758cf94c"
+    },
+    "simulation/raw/i2c_r10000_c100.csv": {
+      "bytes": 270683,
+      "sha256": "8d471971fc04937b5c14b49bcc649889110ff4906220d0a0e5567e277b0d40fb"
+    },
+    "simulation/raw/i2c_r10000_c100.dat": {
+      "bytes": 331419,
+      "sha256": "5608c8167a7ffa648ae321362653ab64717a728ec917e85a63388f5e1fe92efc"
+    },
+    "simulation/raw/i2c_r10000_c100.log": {
+      "bytes": 642,
+      "sha256": "67063532a09f1ff9853676c7756343c848a093e379491e178394459530ac668f"
+    },
+    "simulation/raw/i2c_r10000_c200.csv": {
+      "bytes": 270465,
+      "sha256": "0cf7a56e76fdb802dab0d833f74d5d3b8d7169c30a66763d9571aa526d7e42db"
+    },
+    "simulation/raw/i2c_r10000_c200.dat": {
+      "bytes": 331419,
+      "sha256": "bf386f6514f6800096108f60220ce970d753f464b2ca43679465dee7ec4320bd"
+    },
+    "simulation/raw/i2c_r10000_c200.log": {
+      "bytes": 642,
+      "sha256": "1f1f3536d0de50c8baec3e9a0b67b041082fed6656bc89a7239d0daf64ad76bc"
+    },
+    "simulation/raw/i2c_r10000_c400.csv": {
+      "bytes": 270071,
+      "sha256": "677d89b14b6e46ac215cb08921fd99b789ca26e8998ffeb3663331368c84a66e"
+    },
+    "simulation/raw/i2c_r10000_c400.dat": {
+      "bytes": 331287,
+      "sha256": "13253cde5f91d9801b46961e1739da40b9cd65ecc578d6260a893b13531cd6e2"
+    },
+    "simulation/raw/i2c_r10000_c400.log": {
+      "bytes": 642,
+      "sha256": "59ea9c88f005378257e986fa4a881eed66ee81cd747ac0c6da83118a91fd8239"
+    },
+    "simulation/raw/i2c_r10000_c50.csv": {
+      "bytes": 270979,
+      "sha256": "6558fff6734975c6246c1e306d640e9dcedaf102cb0af2682c358207bdafdbf8"
+    },
+    "simulation/raw/i2c_r10000_c50.dat": {
+      "bytes": 331683,
+      "sha256": "89055834a07d5994807fade797c5928f7b7ae9b08400c777f5ffe9af5125ff92"
+    },
+    "simulation/raw/i2c_r10000_c50.log": {
+      "bytes": 641,
+      "sha256": "f2e97e445d903078162770d32f34bc5e196f6a75b98ba354cc5746bd3c939c9a"
+    },
+    "simulation/raw/i2c_r2200_c100.csv": {
+      "bytes": 270841,
+      "sha256": "fb95c4fad21a0ffe8f77fd05c34a0fe4c8c6f62d8a725ec1355db38b13e2dc0a"
+    },
+    "simulation/raw/i2c_r2200_c100.dat": {
+      "bytes": 331485,
+      "sha256": "ed3bbe11a347ca1093435af92c1ef7e1d066e72942d06bfe6d3683960254e9ff"
+    },
+    "simulation/raw/i2c_r2200_c100.log": {
+      "bytes": 641,
+      "sha256": "82831e8f064b591477fc65065f8e70e317427ebfc734e7a167e164798bfcbedf"
+    },
+    "simulation/raw/i2c_r2200_c200.csv": {
+      "bytes": 270780,
+      "sha256": "34e37813f1bf93794168b64ed9efbef8b69bc003b3bda76555b8da549fc10216"
+    },
+    "simulation/raw/i2c_r2200_c200.dat": {
+      "bytes": 331452,
+      "sha256": "4b4e24ccd439d4eee979cbe1beaee15bef8af9b64286b1d7518f7d45a6079b6c"
+    },
+    "simulation/raw/i2c_r2200_c200.log": {
+      "bytes": 641,
+      "sha256": "dccdf9e398d3c9202fc97c542ab5a329c71b89bb3a88f47e40fdfe51359129e0"
+    },
+    "simulation/raw/i2c_r2200_c400.csv": {
+      "bytes": 270560,
+      "sha256": "1f87c7bdb8b57267692d7560b2bd77e3f8959e1e771faba799c6aac8f8ddaa12"
+    },
+    "simulation/raw/i2c_r2200_c400.dat": {
+      "bytes": 331287,
+      "sha256": "04602c9e228e8bc4a429b0206fead9dd29fe26f42d8ac709b64a50d0cb9261c8"
+    },
+    "simulation/raw/i2c_r2200_c400.log": {
+      "bytes": 641,
+      "sha256": "2c296d30705e7bbdd7cba18348a214877a427816a6f6f023b78e4bba3a45d1f2"
+    },
+    "simulation/raw/i2c_r2200_c50.csv": {
+      "bytes": 271126,
+      "sha256": "d8a37f2e52f38091bf6358c251a82042e907d6c16f708b32618f7e2c8f7246cf"
+    },
+    "simulation/raw/i2c_r2200_c50.dat": {
+      "bytes": 331815,
+      "sha256": "19ded215d70a8fac412f706f895c5d560f5c933def0336c164e0ac2a3af7b773"
+    },
+    "simulation/raw/i2c_r2200_c50.log": {
+      "bytes": 640,
+      "sha256": "2cf02c408dab393d1fa03891fce0c7eefab04a534ce665ef0edb9e5d336d4dd7"
+    },
+    "simulation/raw/i2c_r45000_c100.csv": {
+      "bytes": 270257,
+      "sha256": "2dbeed98e4646de699243ed3a2b8f4ef00b00950ec7a1fd1a115cb547b3edc40"
+    },
+    "simulation/raw/i2c_r45000_c100.dat": {
+      "bytes": 331320,
+      "sha256": "c982c13af2db0fb24c4782461a9c0d923e6089c927dadf8401537d1c01a69299"
+    },
+    "simulation/raw/i2c_r45000_c100.log": {
+      "bytes": 642,
+      "sha256": "be3c0b49d2271e198b5656acd12ba145a179d42d9a60284df1aeb415497b9bcc"
+    },
+    "simulation/raw/i2c_r45000_c200.csv": {
+      "bytes": 261377,
+      "sha256": "19cb46f8baea26a448dc54eaa0c764150a7564e15665ae0b375bdca4d8792a49"
+    },
+    "simulation/raw/i2c_r45000_c200.dat": {
+      "bytes": 331419,
+      "sha256": "cdc92b48b31ad9db0111188662a4f5f2da2ca11289e8d23f915dccfc65a521d2"
+    },
+    "simulation/raw/i2c_r45000_c200.log": {
+      "bytes": 642,
+      "sha256": "e87a796ee6f29e4f537c89b2f4361787895de32374a2878d732b5e59d204dced"
+    },
+    "simulation/raw/i2c_r45000_c400.csv": {
+      "bytes": 270526,
+      "sha256": "cbccb66d7038276ca2d05d0444d318e60c7650c8e228199f2dc7a0191e83b26f"
+    },
+    "simulation/raw/i2c_r45000_c400.dat": {
+      "bytes": 331287,
+      "sha256": "93c856737a0f9cf420d4de6e01080b754b5872d1ddc58e88d0aac688db205b8b"
+    },
+    "simulation/raw/i2c_r45000_c400.log": {
+      "bytes": 642,
+      "sha256": "4e038b8f92d8b5176e0a36587bb63d16f2bd38dcfdd8e7533884b2d17f84e6cf"
+    },
+    "simulation/raw/i2c_r45000_c50.csv": {
+      "bytes": 270892,
+      "sha256": "26d2c176337089e6bf9c3f186ab0172239094ce48082096516c9c29ea06229f3"
+    },
+    "simulation/raw/i2c_r45000_c50.dat": {
+      "bytes": 331650,
+      "sha256": "95120604cfb5507a35cd5c9d1f339407464df142ee3d645c24d7cef4c4cf2645"
+    },
+    "simulation/raw/i2c_r45000_c50.log": {
+      "bytes": 641,
+      "sha256": "9208bed109770d72b69d66c50b90f7e86c8c717c009b882de016eae866b90330"
+    },
+    "simulation/raw/i2c_r4700_c100.csv": {
+      "bytes": 270895,
+      "sha256": "bd949d380704d4e2038ab6e9b6000e48708eeb889c386951be9f92346033945b"
+    },
+    "simulation/raw/i2c_r4700_c100.dat": {
+      "bytes": 331452,
+      "sha256": "d5a3b0b13d0fb039c0e4442dd175908b9f0aee98b5f99f66fb5e6fab8b8d5e51"
+    },
+    "simulation/raw/i2c_r4700_c100.log": {
+      "bytes": 827,
+      "sha256": "94f2bcda26c5ccfc18c82cba8963524cebd5dce89ac85b9a328cc28b18d98caf"
+    },
+    "simulation/raw/i2c_r4700_c200.csv": {
+      "bytes": 270802,
+      "sha256": "d45f629390545059e7f75ba375740eef1afcd93f858cf374092452f3f15e9d3a"
+    },
+    "simulation/raw/i2c_r4700_c200.dat": {
+      "bytes": 331386,
+      "sha256": "bdf69fce00845d520ccc39be7fdbec680faed107dda15a150d72df146e30c2e5"
+    },
+    "simulation/raw/i2c_r4700_c200.log": {
+      "bytes": 641,
+      "sha256": "d17ff116a0a247f3639aaaa60bf475bcb826d07d6922b5f5ddd0595c0e163b6c"
+    },
+    "simulation/raw/i2c_r4700_c400.csv": {
+      "bytes": 270538,
+      "sha256": "128516e1f0794efda4bae4c35b47a2eded0d420c0dfff7640da4dea39c59fa0f"
+    },
+    "simulation/raw/i2c_r4700_c400.dat": {
+      "bytes": 331287,
+      "sha256": "742fd9d7a33b939eef511b1cf5d74b10e3932698f7e7b562461dca1efeb1fad3"
+    },
+    "simulation/raw/i2c_r4700_c400.log": {
+      "bytes": 641,
+      "sha256": "8be9343318c753223350487be77b581065e9101d01b5fc94fe2e28349c1b2658"
+    },
+    "simulation/raw/i2c_r4700_c50.csv": {
+      "bytes": 271157,
+      "sha256": "9b7938e2de0ad99f3d098627e5359b4b02c6553b236faf638306518307d6149d"
+    },
+    "simulation/raw/i2c_r4700_c50.dat": {
+      "bytes": 331683,
+      "sha256": "1ef83f52bb8237d4cebb85d889190eb0ae21b59a9f72ab6ce4637ca222471c3b"
+    },
+    "simulation/raw/i2c_r4700_c50.log": {
+      "bytes": 640,
+      "sha256": "f23aee8ad42c0d8f2847cf6b3a7564821fe5851096a0eef43181e4e20028b710"
+    },
+    "simulation/raw/ideal_current_limit_12p00.csv": {
+      "bytes": 38,
+      "sha256": "9ef3bc7521a9bc471a656f0a9ef4600c2b8a85bf62e76059fad05907a4eac603"
+    },
+    "simulation/raw/ideal_current_limit_12p00.dat": {
+      "bytes": 66,
+      "sha256": "2ae77eb16e1430566620f74bfa63507823eb3bc5d29e15616684d648aa923d15"
+    },
+    "simulation/raw/ideal_current_limit_12p00.log": {
+      "bytes": 262,
+      "sha256": "510e076f94f6c7ed46e59565de6d2c8ca3612adb93762602eb89ab9bf78ff9db"
+    },
+    "simulation/raw/ideal_current_limit_171p43.csv": {
+      "bytes": 38,
+      "sha256": "bfe9b364084d3ffc622106545e50f20b2e9e9e44ade24576e9ae9bc83b2df35b"
+    },
+    "simulation/raw/ideal_current_limit_171p43.dat": {
+      "bytes": 66,
+      "sha256": "a1ef0d19ec62a3881315d5d3da86acc304730c26b1424b30e9c51bfaa55ce697"
+    },
+    "simulation/raw/ideal_current_limit_171p43.log": {
+      "bytes": 263,
+      "sha256": "c5701c8a18385cfe103176020d4223f304afabea2501d300378979c57f7125ed"
+    },
+    "simulation/raw/ideal_current_limit_24p00.csv": {
+      "bytes": 38,
+      "sha256": "044095cf778744bd7e93792af81ba92e521260857205530bb9e30e45d09588fb"
+    },
+    "simulation/raw/ideal_current_limit_24p00.dat": {
+      "bytes": 66,
+      "sha256": "5bf77ef6ecf3ac22cee9657272903fd4cbbe0dc5a0c231435e5253a42ad43b9d"
+    },
+    "simulation/raw/ideal_current_limit_24p00.log": {
+      "bytes": 262,
+      "sha256": "4332140d9ba40cd95371d45f45623dc7270e0f47c3042b15bdbc44bd8e9f9104"
+    },
+    "simulation/raw/ideal_current_limit_36p92.csv": {
+      "bytes": 38,
+      "sha256": "ad5e088e2007353467a302540d551c5990549a0c3c4c1b2aa6d18932648466ef"
+    },
+    "simulation/raw/ideal_current_limit_36p92.dat": {
+      "bytes": 66,
+      "sha256": "e990a6a9ad94750d5f2e5cc86bc3a4fab45e6bec7e0aa15acbd8b302280602e9"
+    },
+    "simulation/raw/ideal_current_limit_36p92.log": {
+      "bytes": 262,
+      "sha256": "26f23f185adc73ac545ab39ff4184f483321d08047e9dfe2b92593bc7c8a7322"
+    },
+    "simulation/raw/ideal_current_limit_48p00.csv": {
+      "bytes": 38,
+      "sha256": "0ca63a93e8a3cb930b9135ae427fd19a3895db465a9a5bd9680ef4dc0163eae7"
+    },
+    "simulation/raw/ideal_current_limit_48p00.dat": {
+      "bytes": 66,
+      "sha256": "ffdac3434a29253c70754ccf4e9bad9a56dcae56bce47fd1cc5d5a4e75763670"
+    },
+    "simulation/raw/ideal_current_limit_48p00.log": {
+      "bytes": 262,
+      "sha256": "627887c9dbe91eb0119932a6ae00d8d5c4bed7947d0f24c89ed0ad226563786f"
+    },
+    "simulation/raw/ideal_current_limit_8p00.csv": {
+      "bytes": 38,
+      "sha256": "a39e9b8d622aee949c82565a2500d80c25405b7c95cf3a9b4d0eb4c407d16631"
+    },
+    "simulation/raw/ideal_current_limit_8p00.dat": {
+      "bytes": 66,
+      "sha256": "9c52a8f4601ea7234e650c57e8c9119ecfe565e9e6271723974f2b606e39aed6"
+    },
+    "simulation/raw/ideal_current_limit_8p00.log": {
+      "bytes": 261,
+      "sha256": "fadd566b24b6f8f5fe852acf266e7dbdf482617e7ab1a97496ae2c512f8f3d53"
+    },
+    "simulation/raw/motor_flyback.csv": {
+      "bytes": 3377279,
+      "sha256": "2764fe175160dd1f65addd9191e6b5b862f51a8660e360d5ff7ea09e16b66df3"
+    },
+    "simulation/raw/motor_flyback.dat": {
+      "bytes": 3926232,
+      "sha256": "83483686223a9f658a3cbd1e76672ca2368699bb30870cffb58afbd38fbcba6e"
+    },
+    "simulation/raw/motor_flyback.log": {
+      "bytes": 919,
+      "sha256": "599b562f0b8be4c96342cbb718369d65935d7821f8b7c951563e3578f69febf1"
+    },
+    "simulation/raw/ngspice_version.txt": {
+      "bytes": 449,
+      "sha256": "d18ced87a01768ec53b4682c549f1182be38030c71159f071a008b747a8f04be"
+    },
+    "simulation/raw/power_sequence_0_5_1000.csv": {
+      "bytes": 30,
+      "sha256": "9fd9df380c28ed945dc406edb574c17c378e58e65921076c620ea7b59dfbcd7b"
+    },
+    "simulation/raw/power_sequence_0_5_1000.dat": {
+      "bytes": 66,
+      "sha256": "23b401f3d58d0a029147ddde277fc7e660c67f19307aacf306f1c7c0eb18a084"
+    },
+    "simulation/raw/power_sequence_0_5_1000.log": {
+      "bytes": 260,
+      "sha256": "2a7708f666d09861d27bb04db51a16e641204c714be3fec0599d5446dd9ef9fb"
+    },
+    "simulation/raw/power_sequence_0_5_500.csv": {
+      "bytes": 30,
+      "sha256": "f3416c1ad926e51a0b98e166ba282a573b2a225f88fabbd2f6e036dc4776c8e2"
+    },
+    "simulation/raw/power_sequence_0_5_500.dat": {
+      "bytes": 66,
+      "sha256": "3b494e977d1f3763859e1b00db05a0e76285772d1f33b4b581906a029454c811"
+    },
+    "simulation/raw/power_sequence_0_5_500.log": {
+      "bytes": 259,
+      "sha256": "ee8a64648233e88303ec1adb3ca370f93658f9a9edee6b2445d712d6b94411ae"
+    },
+    "simulation/raw/power_sequence_0_5_5000.csv": {
+      "bytes": 29,
+      "sha256": "a2153e7db32cfc75dc3947312f1daad7c44944ca234bb81801e898fe0991810d"
+    },
+    "simulation/raw/power_sequence_0_5_5000.dat": {
+      "bytes": 66,
+      "sha256": "fecec14c0712c00f30c1e408426b1f3456bede90f39c33cc65c11572ed339a33"
+    },
+    "simulation/raw/power_sequence_0_5_5000.log": {
+      "bytes": 260,
+      "sha256": "fc3c03119b730c44cbd47173648dfe45570f6073a1b441e820a3796e6a281f17"
+    },
+    "simulation/raw/power_sequence_5_0_1000.csv": {
+      "bytes": 31,
+      "sha256": "de40856168485d355b2ff68bc91919371741477f6d53fb56697563d63f1cc443"
+    },
+    "simulation/raw/power_sequence_5_0_1000.dat": {
+      "bytes": 66,
+      "sha256": "5a7feef2f4933c12b43a57d2f97127120301986dfc2e00be2dddcadf28820e14"
+    },
+    "simulation/raw/power_sequence_5_0_1000.log": {
+      "bytes": 260,
+      "sha256": "1002d2006ecd2ea286059a4fd5b5c875e822d0161d5a1c6ee89c490e12a4aadc"
+    },
+    "simulation/raw/power_sequence_5_0_500.csv": {
+      "bytes": 30,
+      "sha256": "59d7c3474c0f64e19d1418abcd1c5a618e3dc30d7c2bcdc97e04483e6d67b416"
+    },
+    "simulation/raw/power_sequence_5_0_500.dat": {
+      "bytes": 66,
+      "sha256": "0089c6f29e9f6f48507193fe6129ed2a88ad91983a7436208fa59bc2e689867f"
+    },
+    "simulation/raw/power_sequence_5_0_500.log": {
+      "bytes": 259,
+      "sha256": "84176eef03edda0e194d0dfcf339d858a6a4078ee5258aa07f6979df7fa1cb09"
+    },
+    "simulation/raw/power_sequence_5_0_5000.csv": {
+      "bytes": 30,
+      "sha256": "1e7c2217bbedb9372c87b31f79ac0449cc914983b293c5c448481726a4d27bc9"
+    },
+    "simulation/raw/power_sequence_5_0_5000.dat": {
+      "bytes": 66,
+      "sha256": "b603c31c522addd5b0b029ed0955afcf48d79df41ddb115e595fc22e55120865"
+    },
+    "simulation/raw/power_sequence_5_0_5000.log": {
+      "bytes": 260,
+      "sha256": "780eecbebd578b647d35bd7bed0be40c0fd7e171b229bd138767a8041b0f0e9b"
+    },
+    "simulation/raw/power_sequence_5_5_1000.csv": {
+      "bytes": 30,
+      "sha256": "77fd6b4b5e534a7f886b89b974b30854d8b9ac91422a133e7917e559ee863487"
+    },
+    "simulation/raw/power_sequence_5_5_1000.dat": {
+      "bytes": 66,
+      "sha256": "b976b7fc7c3a253d173730485991278f36f6d08fa32204bfcae8d2c856c112e1"
+    },
+    "simulation/raw/power_sequence_5_5_1000.log": {
+      "bytes": 260,
+      "sha256": "98b6d918861d9d5530edc30138e72984d2dbca55f2c9736159cce31481f02c2c"
+    },
+    "simulation/raw/power_sequence_5_5_500.csv": {
+      "bytes": 23,
+      "sha256": "93c8fa97f123bea9566705adad3ead7bea6e93825b2174e0f537beecaa8d1a2a"
+    },
+    "simulation/raw/power_sequence_5_5_500.dat": {
+      "bytes": 66,
+      "sha256": "3af3e6693bf9733ca0c5037d3b1028005bed4f51e0e541a2b86084aa442aeb51"
+    },
+    "simulation/raw/power_sequence_5_5_500.log": {
+      "bytes": 259,
+      "sha256": "cb218272020f9a662ad96f52852101014ded040b7ce1d3116f4031c2ec02c9c0"
+    },
+    "simulation/raw/power_sequence_5_5_5000.csv": {
+      "bytes": 30,
+      "sha256": "8ed17f26751326dd4471024aa7d70b8c057e1bb4535e2a3985bff1ae9a77cb21"
+    },
+    "simulation/raw/power_sequence_5_5_5000.dat": {
+      "bytes": 66,
+      "sha256": "f4b2b742e900369f62bf223bcf915b8c59d706d52d1f9480f5b8b246dd28f2f0"
+    },
+    "simulation/raw/power_sequence_5_5_5000.log": {
+      "bytes": 260,
+      "sha256": "a092bb00bb50c91e7d726ea225c9f9670400ec993def3106152a5265950a0c61"
+    },
+    "simulation/raw/q2_gain200_load1000.csv": {
+      "bytes": 14715,
+      "sha256": "35aecd7f8d357500878a31789bcc1e9916e2d50c1932deecb89a2e1fbec6123a"
+    },
+    "simulation/raw/q2_gain200_load1000.dat": {
+      "bytes": 21580,
+      "sha256": "cfcb82cbd158693ea3641fb7597fc412e309c6519a6c884c6108ed47a64e5619"
+    },
+    "simulation/raw/q2_gain200_load1000.log": {
+      "bytes": 258,
+      "sha256": "13173dad02cc4f65405b972bfe1ccee25f1d469cfbdd928a05c8a9d809f6144e"
+    },
+    "simulation/raw/q2_gain200_load1000000000000.csv": {
+      "bytes": 14752,
+      "sha256": "f92af3d707c8a5588a509d7075b54a600014800bc76b792c40e315b63f1bec11"
+    },
+    "simulation/raw/q2_gain200_load1000000000000.dat": {
+      "bytes": 21580,
+      "sha256": "43de415c64d51eb7652bc844a59c27b4e116fb93a2e0b88b45bd30cebb8108da"
+    },
+    "simulation/raw/q2_gain200_load1000000000000.log": {
+      "bytes": 267,
+      "sha256": "f3d7e5e4dcda409e4fe4ef90459ea29083c630de3c4984f33dad9a518c9ccbe7"
+    },
+    "simulation/raw/q2_gain200_load500.csv": {
+      "bytes": 14342,
+      "sha256": "1643623372144ce0e2252bcef11a53a9c3abba5cbc9b97bafaaf49f52d2ad5d3"
+    },
+    "simulation/raw/q2_gain200_load500.dat": {
+      "bytes": 21580,
+      "sha256": "281cece76d390e67359fb191a849c16e90008aff6268468f268d6167b9c83088"
+    },
+    "simulation/raw/q2_gain200_load500.log": {
+      "bytes": 257,
+      "sha256": "4ac5371bce87279f14ea03059f39e48e29511aa68bb0f6ebeb05521249d3ac40"
+    },
+    "simulation/raw/q2_gain200_load5000.csv": {
+      "bytes": 14732,
+      "sha256": "1c8aec05df3630c141e3fa2b1a3496ba24bdac562ccbdc950f9db209bbe558ed"
+    },
+    "simulation/raw/q2_gain200_load5000.dat": {
+      "bytes": 21580,
+      "sha256": "7e9e73707ad943b9413112362e6b91de248aa57adc2fee6b157b3db22ee48502"
+    },
+    "simulation/raw/q2_gain200_load5000.log": {
+      "bytes": 258,
+      "sha256": "6e206d8a31901aab2f06a7701634461055842008ff653836ac21100494572936"
+    },
+    "simulation/raw/q2_gain600_load1000.csv": {
+      "bytes": 14728,
+      "sha256": "33921b017646fe80b733c0faad69192e7da06e976f2a694c89d4a565b6e3e84a"
+    },
+    "simulation/raw/q2_gain600_load1000.dat": {
+      "bytes": 21580,
+      "sha256": "2d609a588dc462bae544d03715d59f21f902dd643fe9229e41711f359eb4c245"
+    },
+    "simulation/raw/q2_gain600_load1000.log": {
+      "bytes": 258,
+      "sha256": "29653d997affb5a74b41c8a5a0ae01f53abf7b001277001cc706ffb69659164b"
+    },
+    "simulation/raw/q2_gain600_load1000000000000.csv": {
+      "bytes": 14751,
+      "sha256": "3aa163b7b0b6879f1e52fbe78d183c8f8fecbc349d3390d9c1ad9c853724e113"
+    },
+    "simulation/raw/q2_gain600_load1000000000000.dat": {
+      "bytes": 21580,
+      "sha256": "2ffa5b8ee2391642d285e3a529bb7f87b207f67244f0c7b3792cc1e96e1e6672"
+    },
+    "simulation/raw/q2_gain600_load1000000000000.log": {
+      "bytes": 267,
+      "sha256": "8798b74d7d30b03bde56781f64cf376cbe2c9db9b2af0eb84be5c30d67c1374f"
+    },
+    "simulation/raw/q2_gain600_load500.csv": {
+      "bytes": 14359,
+      "sha256": "be9e2563da6ebc356f03a33af98d30b044fdefe91186b8b74cda1cc78ea5c88a"
+    },
+    "simulation/raw/q2_gain600_load500.dat": {
+      "bytes": 21580,
+      "sha256": "a94b9ac2921effe7d961f02b0a641991dabfc62ce5fca9ee17fee935153ca60c"
+    },
+    "simulation/raw/q2_gain600_load500.log": {
+      "bytes": 257,
+      "sha256": "1aa86fd485808a06d3f44d10516ecacea88357e86489c89c5805d6172a9bbd13"
+    },
+    "simulation/raw/q2_gain600_load5000.csv": {
+      "bytes": 14739,
+      "sha256": "619705c13314ded39217026e193fcbe9134d5729b6dfb918a09396efaaf193e5"
+    },
+    "simulation/raw/q2_gain600_load5000.dat": {
+      "bytes": 21580,
+      "sha256": "4528633df39d327dd2fe1b3db5fa7851de95bb6ec88a9ac9eb609cb37b5e883e"
+    },
+    "simulation/raw/q2_gain600_load5000.log": {
+      "bytes": 258,
+      "sha256": "bb79b04e8a009d6a90220d95a3b29f30b94a522ee9f764ea16125392f1f8ff03"
+    },
+    "simulation/raw/q2_gain60_load1000.csv": {
+      "bytes": 14703,
+      "sha256": "5f15e96289acd4d20491213458af8886550004ce2cd8680ab2b149340c653fa4"
+    },
+    "simulation/raw/q2_gain60_load1000.dat": {
+      "bytes": 21580,
+      "sha256": "f5ac8e79375af05837a5023ad6ee1a2b3c236f2d5431bd7ad7b14a2ca98c6273"
+    },
+    "simulation/raw/q2_gain60_load1000.log": {
+      "bytes": 257,
+      "sha256": "410669f7397092249694bdc48c9e93ceaf534d1af73fdf2737ae3a73b30c2654"
+    },
+    "simulation/raw/q2_gain60_load1000000000000.csv": {
+      "bytes": 14724,
+      "sha256": "9b5db91d63b4298d9af75316699e5f4da175da4b46882fa08b302c1be79484f9"
+    },
+    "simulation/raw/q2_gain60_load1000000000000.dat": {
+      "bytes": 21580,
+      "sha256": "715a92ea76a6715e3208253ac5470d75825467dc6f21b93c6a8f82b06d1f264a"
+    },
+    "simulation/raw/q2_gain60_load1000000000000.log": {
+      "bytes": 266,
+      "sha256": "195d7669453c8243a1bcb8f9f0cfc365d78d123a52b1c46c2ae7270715670d70"
+    },
+    "simulation/raw/q2_gain60_load500.csv": {
+      "bytes": 14331,
+      "sha256": "e34b32bfaa210364bb7b2d6600ba0b806a82f446eaa06080afb4e5b0ed357edd"
+    },
+    "simulation/raw/q2_gain60_load500.dat": {
+      "bytes": 21580,
+      "sha256": "9a20508eec2ea5144011d9bfed93cc4fdf742def6a7addb9b6dff2403745fbad"
+    },
+    "simulation/raw/q2_gain60_load500.log": {
+      "bytes": 256,
+      "sha256": "4668fa09b0461e566507791e8a9d9755457d86fa76e710b31b0a826c1db146dd"
+    },
+    "simulation/raw/q2_gain60_load5000.csv": {
+      "bytes": 14744,
+      "sha256": "13547e76ff5af9cde2b743334bd2762a8628c7083bc03ccb0bdf5beba0df9c73"
+    },
+    "simulation/raw/q2_gain60_load5000.dat": {
+      "bytes": 21580,
+      "sha256": "f2c73a76e6c5c4c219c84f9f84f679f4fc8864eedb0c9af3974bc57b89054e5f"
+    },
+    "simulation/raw/q2_gain60_load5000.log": {
+      "bytes": 257,
+      "sha256": "438c826957924e4cc7d308fcff76816b021da64fce7b552c6c22286b7e89c6ae"
+    },
+    "simulation/raw/q2_model_sweep.json": {
+      "bytes": 10567,
+      "sha256": "22ee8caeea2c0e3b69f4e798944aae213f98218cc602e6b4df6be55d3ad3da5e"
+    },
+    "simulation/raw/q2_pulse.csv": {
+      "bytes": 360808,
+      "sha256": "891d77cf2c457d29111f8d74d175de64f5e76ab5c477497d7f2b39cfcaf7d702"
+    },
+    "simulation/raw/q2_pulse.dat": {
+      "bytes": 522535,
+      "sha256": "fec46a4dc87400172d165cefd4642c827238933dbf6ceb9b064f77d9f2215f72"
+    },
+    "simulation/raw/q2_pulse.log": {
+      "bytes": 955,
+      "sha256": "083e09a6d49b3028f72349f8478adaccf78c62e4834cd7e636a589bcdbb383c3"
+    },
+    "simulation/raw/q2_reset_bias.json": {
+      "bytes": 2780,
+      "sha256": "9de939f0dabddc5c8bfa187dd684400e872c9326de631ea7023c4ec1bdd57fe1"
+    },
+    "simulation/raw/reset_floating_bf60.csv": {
+      "bytes": 1171266,
+      "sha256": "89f55e427367c85f704d41683e49125ef0d19b8d05aa62ced8c3fddc8d880075"
+    },
+    "simulation/raw/reset_floating_bf60.dat": {
+      "bytes": 1553746,
+      "sha256": "33b8a4d1dab31899f6707a7f0412966c58bb64f39cabfabf689b878243a0e7a4"
+    },
+    "simulation/raw/reset_floating_bf60.log": {
+      "bytes": 1025,
+      "sha256": "69be9a64add8dbaf14b4af60422a3bf7ce57a0befa607c7c6551e8a1858077a9"
+    },
+    "simulation/raw/reset_floating_bf600.csv": {
+      "bytes": 1171313,
+      "sha256": "2b3c25152c551ad8c20582d38e942a9a7bb60ae7f21d42476a3fdec176bb80a5"
+    },
+    "simulation/raw/reset_floating_bf600.dat": {
+      "bytes": 1553746,
+      "sha256": "8eeb41fb87d3b58ef8cccfcbd68acaa49475457e232856e87d1d615828d39194"
+    },
+    "simulation/raw/reset_floating_bf600.log": {
+      "bytes": 835,
+      "sha256": "6e508b193f3ecd4407584c117165976c86fd95267bc112b439c2dc1f0d31ef74"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf60.csv": {
+      "bytes": 1101015,
+      "sha256": "3643fbba1d148db0cc2b08c9d6d6ab9f1b2bee8c779b1bf3f4c3d50ee6f96639"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf60.dat": {
+      "bytes": 1553746,
+      "sha256": "7c4d4890ebe5faf39102543fac78811f7169b68552daeeef567e2827558fda4b"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf60.log": {
+      "bytes": 841,
+      "sha256": "dd5dcf8ef7ed6a44765323dbd58cf905287f030eb6f79f19dcc0d12c9b7bb41f"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf600.csv": {
+      "bytes": 1101108,
+      "sha256": "1c10ed961852c1dcf05ff95f54405dcc2dfee4cfd6ae97817bdf02d3830f0b3c"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf600.dat": {
+      "bytes": 1553746,
+      "sha256": "c4bd118c51e562e57e0a8419a42d04be9a4a108c040a4de3fbe66121a5e2d768"
+    },
+    "simulation/raw/reset_leak_source_1uA_bf600.log": {
+      "bytes": 842,
+      "sha256": "78a0ef246d8fdf7c3628b69e259f8a8b764da940b2e8de276ea21f9d7344c5fd"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf60.csv": {
+      "bytes": 1068041,
+      "sha256": "17fe57471ee3e4cd19b6d8fbb95bb26f352e2b69ffc401a61b58fecd2c6183d2"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf60.dat": {
+      "bytes": 1553746,
+      "sha256": "48120220137fac7e9654a853e6c80b602ac51fd19d5cd90b2d414c1c639f3054"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf60.log": {
+      "bytes": 841,
+      "sha256": "1d3a9eb6309d9ddd47b71a8a2e26b8bd2a23844cf433fca2bb689788e6925d30"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf600.csv": {
+      "bytes": 1069464,
+      "sha256": "d25d73ea8d995808f63ede6ea92ac3a1d7a55b181c1598a3e00e4460725f91b5"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf600.dat": {
+      "bytes": 1553746,
+      "sha256": "1d12f9c9adfd2021f3f87f70e94cc190602aec16bdbe078948d39273851a371f"
+    },
+    "simulation/raw/reset_leak_source_5uA_bf600.log": {
+      "bytes": 842,
+      "sha256": "9d1fc2d863c9c8e6e59783154eceb9679af0372166a4afe290ee269134e0afc3"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf60.csv": {
+      "bytes": 1171129,
+      "sha256": "a069c9e18843dbd36599540a0a04a22efe7600375f2374039c70d70641b624fd"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf60.dat": {
+      "bytes": 1553746,
+      "sha256": "49dd6b0f1c08eadd5542912ad60b850b21ae0fc433d96bc20bffba699ba61886"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf60.log": {
+      "bytes": 837,
+      "sha256": "59b36f32b4231c2189094a05a5d35928907dea14f445e94d31f456b815d2694e"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf600.csv": {
+      "bytes": 1171173,
+      "sha256": "c426095b09998b222b96a51f9c0e5467d6a71670d00fa2cdd9fb8d6a85ef3b1b"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf600.dat": {
+      "bytes": 1553746,
+      "sha256": "a8dddb44ee7cef8ec48c699798aae7e9d489e0f6dec779a605ffc5955ca4c457"
+    },
+    "simulation/raw/reset_weak_PD_45k_bf600.log": {
+      "bytes": 838,
+      "sha256": "45cd3286e107dd8d1e3a8c4a848868bd46bdd4b1e808332d9899775f857cf668"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf60.csv": {
+      "bytes": 1056257,
+      "sha256": "c5e576fe44d26885f7469267528d8324a498aaca8d09ad58ed042b55e755ab4c"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf60.dat": {
+      "bytes": 1553746,
+      "sha256": "d27715ed986074fd1360fc297e582f5960c2839335eb017ffc0299762ea9884e"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf60.log": {
+      "bytes": 837,
+      "sha256": "9a17e57b250ffec0534940660e24a976b5de75b05c92fe08adb090491bb7f93e"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf600.csv": {
+      "bytes": 1057303,
+      "sha256": "927d03cab5a2aa411a62ab1402551c800ce499b68f25256b21687513ff47d25d"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf600.dat": {
+      "bytes": 1553746,
+      "sha256": "be5dbe8ae91b1c1269383520e6b01c4057300081b27b25fd0ce0d38031dc9c5f"
+    },
+    "simulation/raw/reset_weak_PU_45k_bf600.log": {
+      "bytes": 838,
+      "sha256": "d01af9a2af2eae7e5a45e2c49ce06e785310cd7e1d5f05e60c2a4c811ebd452a"
+    },
+    "simulation/raw/water_ideal_input_sweep.json": {
+      "bytes": 3500,
+      "sha256": "034837814a03dc65c89744e1b9256c234429c8ae901b419ae1244b066391d85c"
+    },
+    "simulation/raw/water_r100.csv": {
+      "bytes": 9928,
+      "sha256": "51098c78cd9a5a7dcf01e5ce394abc6c72f560bcaaf6495a1521bab68ca5b8b2"
+    },
+    "simulation/raw/water_r100.dat": {
+      "bytes": 17738,
+      "sha256": "b8012788dc74e4a3f0ad576284c17163009b89d7c3089b9ddbc95c7febdeba24"
+    },
+    "simulation/raw/water_r100.log": {
+      "bytes": 431,
+      "sha256": "8d6eb05558b7f56cf1c072fe656795161e4229d60e07f8ed1c60e010e075a88d"
+    },
+    "simulation/raw/water_r10000.csv": {
+      "bytes": 9466,
+      "sha256": "4463a3d6196455e8549c2c741b533d000ae24a68d7f115a3b89bd6675311298a"
+    },
+    "simulation/raw/water_r10000.dat": {
+      "bytes": 17738,
+      "sha256": "12f0f59eb198f7710a1193d4c74bf48a33ced977aa0ea307b61db53069f07d98"
+    },
+    "simulation/raw/water_r10000.log": {
+      "bytes": 251,
+      "sha256": "feb1467e616cecb3b33c39b22ed56db7e1b27953001cff45144026c7a7b5861d"
+    },
+    "simulation/reporting.py": {
+      "bytes": 21532,
+      "sha256": "f733e6a10782d095cfa0e5877289f982e0110602e7fb2a3bb07991ca33843198"
+    },
+    "simulation/results.json": {
+      "bytes": 38589,
+      "sha256": "9c8752b7bf6dbcb736511bf52ab19628fec63ad860cbbee3cbf0b882fadcdc91"
+    },
+    "simulation/run_simulation.py": {
+      "bytes": 29441,
+      "sha256": "354ade9651b5b6586eab7fae3879f49b595c757572b737c0449fd15cee1bee0e"
+    },
+    "simulation/sources/NXP_UM10204.pdf": {
+      "bytes": 750958,
+      "sha256": "dc91f00f65584e06ef36e26c93bf9d91a95fb3c8a1830a9223e53caf678b36af"
+    },
+    "simulation/sources/NXP_UM10204.txt": {
+      "bytes": 335540,
+      "sha256": "0d6e4354933bff85233d511bb95b39bb93874dd502d15e2b1f16c7f9bd658a96"
+    },
+    "simulation/sources/catalog.json": {
+      "bytes": 2487,
+      "sha256": "a4e65aa344021af9610105aa8e227ff221496289d9bd13577f74fef7e32a94d8"
+    },
+    "simulation/sources/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf": {
+      "bytes": 1280501,
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    "simulation/sources/esp_idf_adc_oneshot.html": {
+      "bytes": 351,
+      "sha256": "8705bd2bf5f24fe72d9947ed6ae48e225d2a6ca06f91ef5ce7bf36f2faa4d4a0"
+    },
+    "simulation/sources/esp_idf_adc_oneshot_current.html": {
+      "bytes": 74592,
+      "sha256": "2fa084935adcc497c70caed73c3254d75cf70e2e9f5f06b1cffe04ddc24d44d3"
+    },
+    "simulation/sources/espressif_arduino_adc.html": {
+      "bytes": 47668,
+      "sha256": "168739953912e03ff0b1e37caa9027caccbfd3d62579875777a2378791cc2162"
+    },
+    "simulation/sources/espressif_arduino_adc.txt": {
+      "bytes": 14256,
+      "sha256": "d4d53eca476058860da96719575452791ad14cb7e4f3c6f8b60127b1f3e8db89"
+    },
+    "verify_evidence.py": {
+      "bytes": 14145,
+      "sha256": "6dd1e7f6084b354fd6f460789a82f643f6929e4a5bf1e5b4778367271137d8f2"
+    }
+  }
+}

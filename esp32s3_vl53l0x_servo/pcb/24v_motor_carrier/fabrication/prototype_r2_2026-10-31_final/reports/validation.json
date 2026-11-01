@@ -1,0 +1,40 @@
+{
+  "status": "BARE_PCB_NATIVE_CHECKS_PASSED_EXTERNAL_HARDWARE_UNVERIFIED",
+  "kicad_version": "10.0.8",
+  "functional_nets": 33,
+  "firmware_used_gpio": 22,
+  "footprints": 23,
+  "board_bbox_mm": [
+    91.44,
+    76.2
+  ],
+  "routed_segments": 336,
+  "vias": 51,
+  "ground_zones": 1,
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "rules_excluded": 0,
+  "netlist_exact_match": true,
+  "pcb_pad_net_match": true,
+  "firmware_unchanged_sha256": {
+    "main/main.c": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472"
+  },
+  "hardware_verified": false,
+  "manufacturing_files_generated": true,
+  "pending_hardware_checks": [
+    "Actual socket-tail dimensions and board fit: print current 1:1 drawing and trial insert; 2.54mm pitch confirmed",
+    "User retained unknown-brand power sockets and mating cables: current/thermal ratings pending",
+    "ToF VIN=3.3V user-confirmed, JP2/JP3 1-2. Verify actual I2C pull-up / XSHUT levels",
+    "S9014 C331 manufacturer and physical E/B/C mapping / formed leads require verification",
+    "K1 3.3V input and reset-OFF behavior; HW307 K2 IN sink current / threshold require verification",
+    "USB-only mode: JP1 open, external5V/24V off, J7 K2 disconnected; R3 stays+5V_IN per user topology",
+    "D50B light-load cross regulation,24V1A motor startup and actual current measurement",
+    "K2 DC motor load rating, 1N5408 flyback transient/thermal, current path/contact/cable/fault protection",
+    "Bare-PCB first physical energization and final assembly/mechanical/RF clearance not performed"
+  ],
+  "source_pcb_sha256": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+  "source_schematic_sha256": "50e548739b0020443dbd3307931f3e265823997092cdeda372abc30ac1ff7099"
+}

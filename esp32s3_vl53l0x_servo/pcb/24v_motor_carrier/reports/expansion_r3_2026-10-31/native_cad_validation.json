@@ -1,0 +1,238 @@
+{
+  "status": "PASS_NATIVE_CAD_AND_CONTRACT_CHECKS",
+  "generated_utc": "2026-10-31T11:22:16.342059+00:00",
+  "kicad_version": "10.0.8",
+  "baseline_zip_sha256": "c17b0c45347ca3a17272b258354a0ac57f8b30d40952a628d946ca18f0cde853",
+  "files": {
+    "esp32s3_24v_carrier.kicad_pcb": {
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+      "bytes": 348953
+    },
+    "esp32s3_24v_carrier.kicad_sch": {
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+      "bytes": 141033
+    },
+    "esp32s3_24v_carrier.kicad_pro": {
+      "sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+      "bytes": 16521
+    },
+    "CarrierDraft.kicad_sym": {
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7",
+      "bytes": 57997
+    },
+    "design_contract.json": {
+      "sha256": "7161efd8432a4d04a4753b93fac26fd2f3ce15d113b8b8d7b52689782b299dfb",
+      "bytes": 32707
+    },
+    "component_layout.json": {
+      "sha256": "0cafacb19f08f8c299b3c7b9d45658560107f66b338f6cf14e0a6b8dc8b7d35b",
+      "bytes": 11476
+    },
+    "scripts/prepare_expansion_r3.py": {
+      "sha256": "516d53acec5a8edc0ead84b76836104ceaaadab4cb2b23d63e634e813c77a5c3",
+      "bytes": 22469
+    },
+    "scripts/verify_expansion_r3.py": {
+      "sha256": "10a25285205a114c8f1275a222f431f67a59f482078d3527db42bc4d12f145ef",
+      "bytes": 11931
+    },
+    "CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+      "bytes": 1152
+    },
+    "CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+      "bytes": 1520
+    }
+  },
+  "native_checks": {
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "individual_drc_exclusions": 0,
+    "individual_erc_exclusions": 0,
+    "rule_configuration_unchanged_from_r2": true,
+    "inherited_drc_ignored_checks": [
+      {
+        "description": "Footprint has no courtyard defined",
+        "key": "missing_courtyard"
+      },
+      {
+        "description": "Track endpoint not centered on via",
+        "key": "track_not_centered_on_via"
+      },
+      {
+        "description": "Tuning profile track geometries",
+        "key": "tuning_profile_track_geometries"
+      },
+      {
+        "description": "Footprint doesn't match symbol's footprint filters",
+        "key": "footprint_filters_mismatch"
+      },
+      {
+        "description": "PTH inside courtyard",
+        "key": "pth_inside_courtyard"
+      },
+      {
+        "description": "NPTH inside courtyard",
+        "key": "npth_inside_courtyard"
+      },
+      {
+        "description": "Footprint component type doesn't match footprint pads",
+        "key": "footprint_type_mismatch"
+      }
+    ],
+    "inherited_erc_ignored_checks": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ]
+  },
+  "netlist_contract": {
+    "functional_nets": 35,
+    "components": 26,
+    "all_pin_nets_match": true,
+    "source": "final_netlist.xml",
+    "sha256": "96e0a1594fed36daaf6ed6b61b3b90d9164caab0e70f08d87cd40c7380b86b0b"
+  },
+  "preserved_from_r2": {
+    "footprints": 23,
+    "all_existing_positions_and_rotations": true,
+    "all_existing_footprints_values_and_pad_geometry": true,
+    "original_tracks_and_vias_unchanged": 387,
+    "original_power_copper_unchanged": true,
+    "outline_layers_board_thickness_and_setup_unchanged": true,
+    "intentional_nc_pad_changes": [
+      {
+        "reference": "A1",
+        "pad": "J2.4",
+        "old_net": "unconnected-(A1-GPIO1-PadJ2.4)",
+        "new_net": "WATER_ADC"
+      },
+      {
+        "reference": "A1",
+        "pad": "J2.6",
+        "old_net": "unconnected-(A1-GPIO42-PadJ2.6)",
+        "new_net": "DHT11_DAT"
+      }
+    ]
+  },
+  "added_copper": {
+    "track_segments": 74,
+    "vias": 6,
+    "by_net": {
+      "3V3": 12,
+      "GND": 12,
+      "TOF1_SCL": 15,
+      "TOF1_SDA": 9,
+      "HC_TRIG": 6,
+      "WATER_ADC": 17,
+      "DHT11_DAT": 9
+    },
+    "unrelated_5v_24v_motor_segments": 0
+  },
+  "counts": {
+    "component_pads": 125,
+    "plated_component_holes": 122,
+    "npth": 3,
+    "track_segments": 410,
+    "vias": 57,
+    "total_plated_holes": 179,
+    "total_drill_holes": 182
+  },
+  "sockets": {
+    "J10": {
+      "position_mm": [
+        145.602,
+        110.645
+      ],
+      "rotation_degrees": 0,
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "DHT11_DAT",
+        "3": "GND"
+      }
+    },
+    "J11": {
+      "position_mm": [
+        145.602,
+        119.535
+      ],
+      "rotation_degrees": 0,
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "pins": {
+        "1": "WATER_ADC",
+        "2": "3V3",
+        "3": "GND"
+      }
+    },
+    "J12": {
+      "position_mm": [
+        94.294,
+        123.345
+      ],
+      "rotation_degrees": 0,
+      "pitch_mm": 2.54,
+      "drill_mm": 1.1,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "TOF1_SCL",
+        "4": "TOF1_SDA",
+        "5": null,
+        "6": "HC_TRIG"
+      }
+    }
+  },
+  "firmware": {
+    "source_comparison_sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+    "built": true,
+    "hc_retained": true,
+    "third_tof_software_implemented": false
+  },
+  "scope": "DHT11/water independent breadboard demo passed. Native CAD checks and compiled R3 mapping verified; no new physical PCB exists for energization. Third ToF is an untested mutually exclusive hardware reservation.",
+  "remaining_assumptions": [
+    "Actual socket-tail dimensions and board fit: print current 1:1 drawing and trial insert; 2.54mm pitch confirmed",
+    "User retained unknown-brand power sockets and mating cables: current/thermal ratings pending",
+    "ToF VIN=3.3V user-confirmed, JP2/JP3 1-2. Verify actual I2C pull-up / XSHUT levels",
+    "S9014 C331 manufacturer and physical E/B/C mapping / formed leads require verification",
+    "K1 3.3V input and reset-OFF behavior; HW307 K2 IN sink current / threshold require verification",
+    "USB-only mode: JP1 open, external5V/24V off, J7 K2 disconnected; R3 stays+5V_IN per user topology",
+    "D50B light-load cross regulation,24V1A motor startup and actual current measurement",
+    "K2 DC motor load rating, 1N5408 flyback transient/thermal, current path/contact/cable/fault protection",
+    "Bare-PCB first physical energization and final assembly/mechanical/RF clearance not performed",
+    "J12 future ToF3 is untested; HC J5 OR ToF3 J12 only, shared GPIO5. User must request future HC replacement and compile.",
+    "Added third-ToF 3V3 regulator capacity, actual I2C pull-up/XSHUT voltage, sensor addressing, optical interaction and physical module still need test.",
+    "R3 diagnostic firmware compiles, but full application and the new physical carrier still need bring-up. Legacy R2 GPIO1 PWM firmware is incompatible with water S attached."
+  ]
+}

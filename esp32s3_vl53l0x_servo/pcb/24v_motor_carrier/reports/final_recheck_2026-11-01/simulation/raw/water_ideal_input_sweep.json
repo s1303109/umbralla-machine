@@ -1,0 +1,114 @@
+[
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 0,
+    "ADC_pin_v": 0.0,
+    "illustrative_ideal_clipped_12bit_code": 0.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 1,
+    "ADC_pin_v": 0.9999999,
+    "illustrative_ideal_clipped_12bit_code": 1320.96761,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 3,
+    "ADC_pin_v": 2.9999997,
+    "illustrative_ideal_clipped_12bit_code": 3962.90283,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 3.1,
+    "ADC_pin_v": 3.09999969,
+    "illustrative_ideal_clipped_12bit_code": 4094.99959,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 3.2,
+    "ADC_pin_v": 3.19999968,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 3.3,
+    "ADC_pin_v": 3.29999967,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  },
+  {
+    "source_ohm": 100,
+    "sensor_output_v": 3.6,
+    "ADC_pin_v": 3.59999964,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": false,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 0,
+    "ADC_pin_v": 0.0,
+    "illustrative_ideal_clipped_12bit_code": 0.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 1,
+    "ADC_pin_v": 0.99999,
+    "illustrative_ideal_clipped_12bit_code": 1320.95453,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 3,
+    "ADC_pin_v": 2.99997,
+    "illustrative_ideal_clipped_12bit_code": 3962.8636,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 3.1,
+    "ADC_pin_v": 3.099969,
+    "illustrative_ideal_clipped_12bit_code": 4094.95905,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": true
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 3.2,
+    "ADC_pin_v": 3.199968,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 3.3,
+    "ADC_pin_v": 3.299967,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": true,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  },
+  {
+    "source_ohm": 10000,
+    "sensor_output_v": 3.6,
+    "ADC_pin_v": 3.599964,
+    "illustrative_ideal_clipped_12bit_code": 4095.0,
+    "within_assumed_0_to_3p3V_signal_domain": false,
+    "below_illustrative_3p1V_measurement_ceiling": false
+  }
+]

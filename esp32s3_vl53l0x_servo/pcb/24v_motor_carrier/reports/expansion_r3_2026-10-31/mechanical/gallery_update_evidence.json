@@ -1,0 +1,15 @@
+{
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "historical_3d_binaries_unchanged": {
+    "ESP32S3_3D_Assembly.zip": "7632f3a001e41d9956f0e4b18471c4865f673b56d4a93f071532006ec730ab3e",
+    "esp32s3_complete_assembly.blend": "07f7ea80842be878b8a573be10cd0f47305c8d32625d013c6bf6560da1656a79",
+    "esp32s3_complete_assembly.blend1": "e995c7ee7793b64b939777856a2e491be814d76cd4c873bd887b21dc6cc0425e",
+    "esp32s3_complete_assembly.glb": "6b6fd4ba11729e1b2408454c52d03bfe4ac5e4f944adde7e3506a24b769996b7"
+  },
+  "updated_document_sha256": {
+    "README.md": "69908e676558d3fca060d8dead89f6cdf8a28031b3a01fc895d1db164fbf0b9f",
+    "gallery.html": "9ea1d34c1a801a8e8a63f9c02fbf293233c14e1ff89f05f4b4bba0a0d2cb0dc2"
+  },
+  "current_native_mechanical_figure": "dimension_check_r3_1to1_preview.png",
+  "scope": "Current R3 CAD drawing is linked; old 3D binary/render assets explicitly remain historical."
+}

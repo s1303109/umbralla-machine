@@ -1,0 +1,29 @@
+{
+  "revision": "R2",
+  "changes": [
+    {
+      "reference": "J1",
+      "pitch_mm": 2.54,
+      "pad_mm": 2,
+      "drill_mm": 1.1
+    },
+    {
+      "reference": "J8",
+      "pitch_mm": 2.54,
+      "pad_mm": 2,
+      "drill_mm": 1.1
+    },
+    {
+      "reference": "J9",
+      "pitch_mm": 2.54,
+      "pad_mm": 2,
+      "drill_mm": 1.1
+    }
+  ],
+  "R5": "20k -> 15k; acquire 0.25W +/-5% or better",
+  "D1": "1.60mm finished drill target, 3.20mm pad; conditional GW reference lead max1.3mm",
+  "resistors": "6.8 x 2.6mm maximum appearance/body envelope, unchanged7.62mm pitch",
+  "silkscreen": "1.0mm font / 0.15mm stroke",
+  "R3_supply": "Retained +5V_IN by prior user topology; USB-only K2-input sequence remains conditional",
+  "no_real_hardware_power_test": true
+}

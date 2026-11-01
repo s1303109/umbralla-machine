@@ -1,0 +1,459 @@
+{
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_unchanged": true,
+  "geometry_pad_centers_match_native_pcbnew": true,
+  "page_mm": [
+    297,
+    210
+  ],
+  "drawing_board_mm": [
+    91.44,
+    76.20000000000002
+  ],
+  "calibration_ruler_mm": 100,
+  "native_pcb_pad_count": 125,
+  "conditional_Q2_clearance": true,
+  "minimum_conditional_Q2_body_gap_mm": 0.6,
+  "pdf_verified_page_mm": [
+    297.00000007777777,
+    210.0000001583333
+  ],
+  "pdf_verified_100mm_ruler_lengths_mm": [
+    100.00015277777776
+  ],
+  "new_socket_checks": [
+    {
+      "ref": "J10",
+      "pad_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "pad_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": 1.1,
+      "nominal_annular_ring_mm": 0.45,
+      "body_box_mm": [
+        144.332,
+        109.375,
+        151.952,
+        111.915
+      ],
+      "physical_housing_status": "Conditional generic envelope; actual unknown-brand housing, height and leads need dry fit"
+    },
+    {
+      "ref": "J11",
+      "pad_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "pad_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": 1.1,
+      "nominal_annular_ring_mm": 0.45,
+      "body_box_mm": [
+        144.332,
+        118.265,
+        151.952,
+        120.805
+      ],
+      "physical_housing_status": "Conditional generic envelope; actual unknown-brand housing, height and leads need dry fit"
+    },
+    {
+      "ref": "J12",
+      "pad_count": 6,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54
+      ],
+      "pad_mm": [
+        2.0,
+        2.0
+      ],
+      "drill_mm": 1.1,
+      "nominal_annular_ring_mm": 0.45,
+      "body_box_mm": [
+        93.024,
+        122.075,
+        108.264,
+        124.615
+      ],
+      "physical_housing_status": "Conditional generic envelope; actual unknown-brand housing, height and leads need dry fit"
+    }
+  ],
+  "new_socket_F_Fab_overlap_pairs": [],
+  "new_socket_refs": [
+    "J10",
+    "J11",
+    "J12"
+  ],
+  "new_socket_geometry": {
+    "J10": {
+      "position_mm": [
+        145.602,
+        110.645
+      ],
+      "rotation_deg": 0.0,
+      "pad_count": 3,
+      "pads": [
+        {
+          "ref": "J10",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            145.602,
+            110.645
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 21.59,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J10",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            148.142,
+            110.645
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "DHT11_DAT",
+          "center_to_edge_mm": 21.59,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J10",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            150.682,
+            110.645
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 21.59,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "body_bbox_mm": [
+        144.332,
+        109.375,
+        151.952,
+        111.915
+      ]
+    },
+    "J11": {
+      "position_mm": [
+        145.602,
+        119.535
+      ],
+      "rotation_deg": 0.0,
+      "pad_count": 3,
+      "pads": [
+        {
+          "ref": "J11",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            145.602,
+            119.535
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "WATER_ADC",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J11",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            148.142,
+            119.535
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J11",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            150.682,
+            119.535
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "body_bbox_mm": [
+        144.332,
+        118.265,
+        151.952,
+        120.805
+      ]
+    },
+    "J12": {
+      "position_mm": [
+        94.294,
+        123.345
+      ],
+      "rotation_deg": 0.0,
+      "pad_count": 6,
+      "pads": [
+        {
+          "ref": "J12",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            94.294,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J12",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            96.834,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J12",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            99.374,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF1_SCL",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J12",
+          "pin": "4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            101.914,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF1_SDA",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J12",
+          "pin": "5",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            10.16,
+            0.0
+          ],
+          "position_mm": [
+            104.454,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(J12-INT_NC-Pad5)",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J12",
+          "pin": "6",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            0.0
+          ],
+          "position_mm": [
+            106.994,
+            123.345
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "HC_TRIG",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "body_bbox_mm": [
+        93.024,
+        122.075,
+        108.264,
+        124.615
+      ]
+    }
+  },
+  "artifacts": {
+    "geometry_snapshot.json": "38f887773e580c695fef656b0a64863bc642bc7cfa45b6d0fe7732ca9140569b",
+    "component_dimensions_r3.csv": "6b07f5f87d5278d19970ba103d325c81c0e0c235879107c34ce7e0be5dbf7ea3",
+    "q2_resistor_conditional_clearance.json": "3cfd60d664927b28e0c55e32e28833762c9cd3aa082ffff1f9b48b1f22c786de",
+    "dimension_check_r3_1to1.svg": "4d9d132e7ca50ca93e54712125527b32b026b4bed1fce57051d38b9d09cacd6f",
+    "dimension_check_r3_1to1.pdf": "17c782dca05d2f113f95c42e6074bec87d9a02a04d497a65912bfef3dea6dabe",
+    "dimension_check_r3_1to1_preview.png": "adbfa587a165177a9f0e1c5b4e24dad35dddec7e29c1a8d1b89931493b985843",
+    "pcb_front_r3.svg": "480c30e186a3abad1fcf4797bd1da68ea027b41bc6be3d892c3d714a9e817166",
+    "pcb_front_r3.png": "9c5d3fde0824fbeef23a6b3edb120a9f2ab0993ff81c7d0dad232426e5a2638f",
+    "README.md": "50310785a6890a2fb7359171479c0514f305065ebddd833d8b7fa74cd66da5de"
+  }
+}

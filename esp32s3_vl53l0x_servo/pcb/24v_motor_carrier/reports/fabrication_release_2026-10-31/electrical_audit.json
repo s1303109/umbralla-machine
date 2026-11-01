@@ -1,0 +1,314 @@
+{
+  "date_timezone": "2026-10-31 Asia/Taipei",
+  "audit_status": "CONDITIONAL_PROTOTYPE_ELECTRICAL_AUDIT",
+  "scope": "Independent static electricalreviewandboundedcalculations;noactualenergizationorflash",
+  "inspected_source_hashes": {
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": "9a53a18fed91bd4afc41ce14341363d08113e9cb90574ed4e13f8acbafaa6afb",
+    "main/main.c": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "pcb/24v_motor_carrier/reports/pre_fabrication_2026-10-31/netlist-current.xml": "543e8ece0b060ae1095758e69b7b0904480b30e9d50a847aecc89631c81baa6a"
+  },
+  "native_ERC_DRC_manufacturing_gate": "PASSED for bare-PCB prototype:0ERC,0DRC,0unconnected,0parity; physical hardware not tested",
+  "assumptions": {
+    "resistor_tolerance": "+/-5%",
+    "regulated_5V_V": [
+      4.75,
+      5.25
+    ],
+    "actual_3V3_V": [
+      3.2,
+      3.4
+    ],
+    "HC_ECHO_high_min_V": 4.43,
+    "Q2_module_collector_budget_mA": 10
+  },
+  "calculations": {
+    "HC_divider_old_R4_10k_R5_20k": {
+      "nominal_V_at_5V": 3.3333333333333335,
+      "Vout_min_4p75V_tolerance": 3.059322033898305,
+      "Vout_max_5p25V_tolerance": 3.6147540983606556,
+      "Vout_max_at_5p5V": 3.7868852459016393,
+      "input_operating_limit_at_3p3V": 3.6,
+      "result": "FAIL at regulated 5V +5% corner; must change ratio"
+    },
+    "HC_divider_recommended_R4_10k_R5_15k": {
+      "nominal_V_at_5V": 3,
+      "Vout_min_4p75V_tolerance": 2.734848484848485,
+      "Vout_max_5p25V_tolerance": 3.2747524752475248,
+      "Vout_max_at_5p5V": 3.4306930693069306,
+      "VDD_assumed_min_V": 3.2,
+      "VDD_assumed_max_V": 3.4,
+      "VIH_required_max_V": 2.55,
+      "Vin_allowed_min_V": -0.3,
+      "Vin_allowed_max_at_VDD_min_V": 3.5,
+      "HC_ECHO_VOH_required_min_V": 4.428947368421052,
+      "tolerance_percent": 5,
+      "result": "PASS DC divider assumptions only; actual HC ECHO VOH, rail range, edge noise and power sequence pending"
+    },
+    "Q2_base_interface": {
+      "R1_ohm": 1500,
+      "R2_ohm": 47000,
+      "R3_ohm": 4700,
+      "GPIO_VOH_assumption_V": 2.64,
+      "VBE_assumption_max_V": 1,
+      "IB_min_mA_under_these_assumptions": 1.018873424696493,
+      "IB_min_mA_at_GPIO_VOH_2p56V": 0.9680797739028423,
+      "R3_sink_max_mA_at_5p25V_and_R3_minus5percent": 1.1758118701007838,
+      "R3_sink_max_mA_at_5p5V_and_R3_minus5percent": 1.2318029115341544,
+      "conditional_collector_budget_mA": 10,
+      "conditional_Q2_power_mW_at_Ic10mA_Vce0p3V_Ib1mA_Vbe1V": 4,
+      "condition": "GPIO VOH2.64 is an assumed loaded operating point; exact S9014 manufacturer and module sink current unbound; forced-beta sizing is not an exact device guarantee"
+    },
+    "D50B": {
+      "5V_rated_A": 6,
+      "24V_rated_A": 1,
+      "5V_specified_current_range_A": [
+        1,
+        6
+      ],
+      "24V_specified_current_range_A": [
+        0.2,
+        1
+      ],
+      "motor_listing_not_measured_A": {
+        "no_load": 0.14,
+        "rated": 0.65,
+        "stall": 3
+      },
+      "conclusion": "No proof of motor startup, short circuit safety, rail behavior below stated minimum loads or simultaneous load transient stability"
+    },
+    "motor_freewheel": {
+      "topology": "D1 cathode to MOTOR_SW24, anode to GND, across motor",
+      "energy_if_L_given_J": "0.5*L*I^2",
+      "inductance_known": false,
+      "exact_manufacturer_revision_known": false,
+      "transient_thermal_verified": false
+    },
+    "resistor_powers_W": {
+      "R3_max_5p5V_4k7_minus5percent": 0.0067749160134378495,
+      "R4_recommended_max_5p5V_all_5percent_corners": 0.0005185185185185186,
+      "R5_recommended_max_5p5V_all_5percent_corners": 0.0007642105263157893
+    }
+  },
+  "checks": [
+    {
+      "id": "GPIO_MAPPING",
+      "status": "PASS_STATIC",
+      "finding": "22 functionalGPIOs match contract/firmware; GPIO35/36/37 and GPIO0/3/45/46 remain NC. GPIO1 servo output remains NC on carrier.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": false
+    },
+    {
+      "id": "TOF_ADDRESS_BUSES",
+      "status": "PASS_STATIC",
+      "finding": "ToF1I2C0(GPIO8/9),ToF2I2C1(GPIO11/12); both address0x29 is valid on separate buses.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": false
+    },
+    {
+      "id": "HC_ECHO_RATIO",
+      "status": "FIX_APPLIED_SOURCE_FINAL_MANUFACTURING_CHECK_PENDING",
+      "finding": "R5correctedto15k in sourcePCB/schematic/designcontract;R4retains10k. UpdatedBOMandfinalnativeDRC/parity/exportmustremainconsistent. DCpassconditionalonstatedrails/echoVOH.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "HC_LEVEL_QUALIFICATION",
+      "status": "PENDING_EXTERNAL_MEASUREMENT",
+      "finding": "3V3mustbe3.2..3.4V,5V4.75..5.25V,echoVOH>=4.43V and no overshoot/injection beyond GPIOlimits; 3.3VTRIG acceptance of exactclone unknown.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "Q2_POLARITY",
+      "status": "LOGIC_PASS_ASSEMBLY_PENDING",
+      "finding": "GPIO2HIGH sourcesR1 intoNPNbase; collectorLOW activatesK2; R2pullsbase down. Verify realE/B/C and formedleadassembly.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "Q2_CURRENT",
+      "status": "CONDITIONAL_MODEL",
+      "finding": "Q2drivesK2inputonly, notmotororbarecoil. ~1.019mAbaseunderVOH2.64/VBE1V/5% assumptions; totalcollectorsinkincludingR3target<=10mA; realmoduleVIL/sinkcurrentpending.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "USB_AND_R3_SEQUENCE",
+      "status": "RESTRICTED_MODE",
+      "finding": "JP1mustbeopenforUSBpoweredmode. R3stillon+5V_IN peruserpreference, K2on+5V_ESP; USB-only withdeadexternalbuscanpullK2INlowthroughR3. DisconnectJ7K2andloadsforUSBmode; do not claim JP1 aloneisolatesallpowerpaths.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "K1_DIRECT_INPUT",
+      "status": "PENDING_EXTERNAL_MEASUREMENT",
+      "finding": "GPIO7directtoK1hightrigger; exact3.3Vthreshold/currentand5Vbackdriveunknown. FirmwareOFFonlyafterinitialization; resetOFFdependsmodulebias.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "K2_MODULE",
+      "status": "PENDING_EXTERNAL_MEASUREMENT",
+      "finding": "HW307photoorderIN/GND/VCC; carrierJ7orderVCC/GND/IN; harnessmustmatchlabels. Do not infer motor rating from10Aresistivemarking.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "TOF_SUPPLY_IO",
+      "status": "ASSEMBLY_HOLD",
+      "finding": "JP2/JP3OPENuntilactualVINrating,levelshift,pulluprailandToF1XSHUTinputareverified. BareSTsensorPDFcannotprovewholemodule5Vcompatibility.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "LCD_INTERFACE",
+      "status": "PASS_MAPPING_MODULE_PENDING",
+      "finding": "All15usedcablefunctions matchfirmware; LCDRDheldHIGHanddataareoutputs. NativeShieldorderdiffersJ2; exactshield3.3Vlogic/powersequencepending.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "MOTOR_FREEWHEEL",
+      "status": "PASS_TOPOLOGY_THERMAL_PENDING",
+      "finding": "24V->J8COM,NO->MOTOR_SW24->J9positive; D1bandtoSW24andAtoGND. ActualmotorL/stall,diodethermal,relayDCinductivelifetimeunverified.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "D50B_SUPPLY",
+      "status": "PENDING_SYSTEM_QUALIFICATION",
+      "finding": "24V1Arated doesnotprove3Astart;specifiedminimumloads5V1A/24V.2Amaynotbemetatidle. Need loadedrail/starttestordifferentqualifiedsupply.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "POWER_HEADERS",
+      "status": "USER_ACCEPTED_PENDING_CURRENT",
+      "finding": "Retainunknownbrand2.54mmfemaleheadersasrequested; currentratingofheaders,matingplugs,wires,solderjointspending. J1GNDcarriesmotor+5Vreturn.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "MOTOR_RETURN_NOISE",
+      "status": "PENDING_LAYOUT_AND_SYSTEM",
+      "finding": "WidehighcurrentreturnandGNDpourhelpbutcannotprovebrowns/noiseimmunity; finalnativeDRC/continuitychecksseparatefromEMCandloadtesting.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    },
+    {
+      "id": "MAINS_BOUNDARY",
+      "status": "PASS_STATIC_SCOPE",
+      "finding": "No110V/L/N/PEorACrelaycontactnetsoncarrier; K1ACloadremainsboardexternal.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": false
+    },
+    {
+      "id": "FIRMWARE_FAIL_BEHAVIOR",
+      "status": "PASS_STATIC_LIMITED",
+      "finding": "BothrelayspresetOFF; enableonly3consecutiveallactivecycles; invalid/clearrequestsOFF. Detectionlatencyincludesblockingmeasurements,pollingandrelaymechanics; nosafetyinterlockclaim.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": false
+    },
+    {
+      "id": "PHYSICAL_POWER_TEST",
+      "status": "NOT_PERFORMED_BY_SCOPE",
+      "finding": "Userrequesteddesigninternaldemo; noUSB/serial/flashing/power/ACoperationsperformedbythisaudit. Simulationvalidatesmodeledassumptionsonly.",
+      "requires_PCB_or_BOM_design_correction_before_release": false,
+      "blocks_unconditional_loaded_system_pass": true
+    }
+  ],
+  "release_policy": {
+    "bare_board_prototype_fabrication": "ConditionallypermittedonlyafterR5correctionandprimaryagentnativeDRC/geometry/Gerberdrillpass;unknownexternalmodule/currentitemsremainassemblyqualificationconditions",
+    "assembled_loaded_system": "NOT_VERIFIED;externalmodule/power/current/thermalqualificationrequired",
+    "powered_demo": "SPICE/genericmodelonlyincompanionreport;notphysicalpowerproof"
+  },
+  "sources": [
+    {
+      "id": "ESP32-S3-v2.2",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "local_reference": "/tmp/pcb-electrical-primary/esp32-s3.pdf",
+      "retrieval": "HTTP200thisaudit",
+      "scope": "5.4VIH,VIL,VOH;5.2supply",
+      "cached_pdf_sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    },
+    {
+      "id": "ESP32-WROOM-v1.8",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "local_reference": "/workspace/.kicad_library_cache/datasheets/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "retrieval": "existingOEMcache",
+      "scope": "OctalPSRAMGPIO35/36/37reserved;electricaltable6-3",
+      "cached_pdf_sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    {
+      "id": "D50B-OEM",
+      "url": "https://www.meanwell.com/Upload/PDF/D-50/D-50-SPEC.PDF",
+      "local_reference": "/tmp/pcb-electrical-primary/d50b.pdf",
+      "retrieval": "HTTP200thisaudit",
+      "scope": "2011-06-17currentrange,regulation,overload",
+      "cached_pdf_sha256": "9ef1212d6f4a76de38dbf111c4456ebcb58723fa8af75973e6070889f862c9b7"
+    },
+    {
+      "id": "JSCJ-S9014-reference",
+      "url": "https://www.jscj-elec.com/gallery/file/S9014%20TO-92%20V1.1.pdf",
+      "local_reference": "/tmp/S9014_JSCJ_V1.1.pdf",
+      "retrieval": "existingOEMPDF",
+      "scope": "Referenceonly,notsame-manufacturerproof;EBC,100mA/5mAsaturationtest",
+      "cached_pdf_sha256": "cdb09b55ace74095d93c6d07773396af070268a2ff890dac34a7f9ef3ef32b52"
+    },
+    {
+      "id": "YD-OEM",
+      "url": "https://github.com/vcc-gnd/YD-ESP32-S3",
+      "local_reference": "/workspace/.kicad_library_cache/vcc-gnd/YD-ESP32-S3/YD-ESP32-S3-SCH-V1.4.pdf",
+      "retrieval": "existingOEMcache",
+      "scope": "V1.4document;physicalV1.5differencesnotfullyaudited",
+      "cached_pdf_sha256": "ec1844f0e7d736b7ccca556e6cec6f1876f5ee7d661b249d0f780e4124790609"
+    },
+    {
+      "id": "K1-SKU-reference",
+      "url": "https://www.handsontec.com/dataspecs/module/30A-RelayMod.pdf",
+      "local_reference": "/tmp/pcb-electrical-primary/k1-reference.pdf",
+      "retrieval": "HTTP200thisaudit",
+      "scope": "Vendor-authoredmanualforSKU-MDU1071;high/lowjumpersettingonly;notguaranteeuserunknownmodule",
+      "cached_pdf_sha256": "f543c2fc5a7fa5f0235b9a594e6c665c103326381c46d234ed75b1899e4b9fef"
+    },
+    {
+      "id": "GW-G-reference",
+      "url": "https://www.goodwork.com.tw/Upload/202407/product_2024070514172302.pdf",
+      "local_reference": "/tmp/GW_1N5408G_current.pdf",
+      "retrieval": "existingOEMcache",
+      "scope": "G-versionreferenceNOTsubstitutedforGW627non-Guserpart",
+      "cached_pdf_sha256": "4228783de68515fe8ea47d613774076060c2d0ab927071fb8115609005eb6f1a"
+    },
+    {
+      "id": "ST-chip-reference",
+      "url": "https://www.st.com/resource/en/datasheet/vl53l0x.pdf",
+      "retrieval": "freshrequesttimeout/HTTP2failure",
+      "scope": "No fresh moduleVINclaimmade;barechipdocumentnotmoduleguarantee"
+    }
+  ],
+  "revision_observation": {
+    "revision": "R2",
+    "R5": "15k",
+    "R4": "10k",
+    "PCB_schematic_design_contract_R5_observed_corrected": true,
+    "final_BOM_native_checks_owned_by_primary_agent": true,
+    "source_sha256_observed_now": {
+      "esp32s3_24v_carrier.kicad_pcb": "b4e69c951efbf6d9c805aee8fbcd1c6babb11b8299aa4ad1ba772ccd3f40a94b",
+      "esp32s3_24v_carrier.kicad_sch": "191eea77a4a996762c76f73b77eeee5020ad4963b604cbf14b7fe3241953b275",
+      "design_contract.json": "a8c47b1cc1f13e1a2c99257f625db4093a2459dfc023b074e5c9765c140fc531"
+    }
+  },
+  "tof_vin_followup": {
+    "source": "user conversation confirmation",
+    "VIN_V": {
+      "ToF1": 3.3,
+      "ToF2": 3.3
+    },
+    "JP2": "1-2",
+    "JP3": "1-2",
+    "I2C_XSHUT_measured": false
+  },
+  "final_manufacturing_evidence": "../../fabrication/prototype_r2_2026-10-31_final/reports/release_audit.json"
+}

@@ -1,0 +1,19 @@
+q2_gain200_load500
+V5 v5 0 5
+VGPIO gpio 0 0
+R1 gpio base 1500
+R2 base 0 47000
+R3 v5 collector 4700
+Rmodule v5 collector 500
+Vcs collector c 0
+Q2 c base 0 QGEN
+.model QGEN NPN(IS=1e-14 BF=200 VAF=80 IKF=0.05 ISE=1e-13 NE=1.5 BR=3 CJE=10p CJC=4p TF=0.6n TR=80n)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+dc VGPIO 0 3.3 0.01
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/raw/q2_gain200_load500.dat v(base) v(collector) i(Vcs)
+quit
+.endc
+.end

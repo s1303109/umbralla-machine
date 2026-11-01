@@ -1,0 +1,27 @@
+Note: can't find the initialization file spinit.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: dht_r45000_c500
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+supply                                     3.3
+bus                                 0.00073317
+ctrl                                         1
+vc#branch                                    0
+vdd#branch                         -7.3317e-05
+
+
+No. of Data Rows : 8400
+
+The file "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/charts/ngspice_dht_r45000_c500.svg" has the Scalable Vector Graphics format.
+ngspice-42 done

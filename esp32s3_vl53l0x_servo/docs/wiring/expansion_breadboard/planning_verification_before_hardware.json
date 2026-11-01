@@ -1,0 +1,68 @@
+{
+  "status": "BREADBOARD_PIN_PLAN_AND_COMPILED_DEMO_READY_HARDWARE_NOT_TESTED",
+  "date": "2026-10-31",
+  "timezone": "Asia/Taipei",
+  "checks": {
+    "current_gpio1_and_42_no_carrier_net": true,
+    "gpio1_legacy_pwm_conflict_documented": true,
+    "isolated_demo_no_ledc_calls": true,
+    "demo_build_and_synthetic_decoder_tests": "PASS",
+    "existing_pcb_schematic_contract_firmware_and_fab_zip_unchanged": true,
+    "future_gpio5_hc_removal_condition_documented": true,
+    "physical_measurements": "NOT_RUN",
+    "local_markdown_links": "PASS"
+  },
+  "sources": [
+    {
+      "title": "Aosong DHT11 original datasheet (Adafruit hosted)",
+      "url": "https://cdn-shop.adafruit.com/datasheets/DHT11-chinese.pdf",
+      "retrieved_sha256": "2bf1a5eff6ebfc16e296eaf5d276cdc8a19439b436d1c6c8642aaf647aadc3df"
+    },
+    {
+      "title": "ESP32-S3 datasheet",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "retrieved_sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    },
+    {
+      "title": "ST VL53L0X datasheet (Pololu hosted)",
+      "url": "https://www.pololu.com/file/0J1187/VL53L0X.pdf",
+      "retrieved_sha256": "442686690c305410c3aef18399038ba2e1233d691a1554714fbf6073d2bbc3fe"
+    },
+    {
+      "title": "ST AN4846 (Pololu hosted)",
+      "url": "https://www.pololu.com/file/0J1239/VL53L0X-AN4846.pdf",
+      "retrieved_sha256": "5283f88de9cecd3cd43ad78d83a64899c7d882bcdfc128f78f88a7339ad5b765"
+    },
+    {
+      "title": "ESP-IDF v5.5 ADC oneshot",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32s3/api-reference/peripherals/adc_oneshot.html",
+      "retrieved_sha256": "e420eede9602c61575bb252f2972eb59daff8bb526990fe19abd32beb91127bc"
+    }
+  ],
+  "protected_existing_sources_sha256": {
+    "main/main.c": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": "50e548739b0020443dbd3307931f3e265823997092cdeda372abc30ac1ff7099",
+    "pcb/24v_motor_carrier/design_contract.json": "c26197a5ff71c05d7ef8792e5bdcda96e60d6b1923bad074924f2e4163e780c5",
+    "pcb/24v_motor_carrier/fabrication/prototype_r2_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": "d569c772b5388361ad2c222b362f364cf1097b6f1efaeaba1fdf1e62254a78ea"
+  },
+  "files": {
+    "docs/wiring/expansion_breadboard/README.md": {
+      "sha256": "8e934b9b2b6515e7757f2676b09d20018a15087998cfec7a289d020b93988929",
+      "bytes": 11142
+    },
+    "docs/wiring/expansion_breadboard/pin_plan.json": {
+      "sha256": "972d888b330f0b6c68e656928852f13ba2aef4a4616b58fcbc1d0e456bb6a648",
+      "bytes": 3725
+    },
+    "docs/wiring/expansion_breadboard/test_record.csv": {
+      "sha256": "84bb7680853203f0bdffb0e93d126b86e2dabe4dee0f867ff280871ccb8e40bc",
+      "bytes": 340
+    },
+    "examples/expansion_breadboard/reports/verification.json": {
+      "sha256": "85f5ad726a80df396e4923e2a3496d1e09d17bb15c6d1bb33804d21232759713",
+      "bytes": 2855
+    }
+  }
+}

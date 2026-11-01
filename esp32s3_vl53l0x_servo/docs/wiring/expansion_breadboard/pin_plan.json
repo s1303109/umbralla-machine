@@ -1,0 +1,172 @@
+{
+  "date": "2026-10-31",
+  "timezone": "Asia/Taipei",
+  "status": "REAL_BREADBOARD_TESTS_AND_INTEGRATED_RUNTIME_PASSED_R3_PCB_COMPLETED",
+  "hardware_tested": true,
+  "firmware_flashed": true,
+  "pcb_expansion_implemented": true,
+  "confirmed_by_user": {
+    "dht_module": "DHT11; blue PCB with VCC/DAT/GND from latest photo",
+    "final_tof_count": 3,
+    "existing_tof_supply_v": 3.3,
+    "future_tof3": "same type as existing ToF with XSHUT",
+    "pcb_after_breadboard_test": true,
+    "external_modules_via_female_headers": true,
+    "lcd_visual_and_live_values": true
+  },
+  "breadboard_now": [
+    {
+      "module": "DHT11",
+      "supply": "3V3",
+      "pins": {
+        "VCC": "3V3",
+        "DAT": "GPIO42",
+        "GND": "GND"
+      },
+      "gpio": 42,
+      "a1_module_pad": "J2.6"
+    },
+    {
+      "module": "Funduino Water Sensor",
+      "identity": "appearance and silkscreen; exact schematic/manufacturer not established",
+      "supply": "3V3; physically tested with independent demo and integrated application",
+      "pins": {
+        "S": "GPIO1",
+        "+": "3V3",
+        "-": "GND"
+      },
+      "gpio": 1,
+      "adc_unit": 1,
+      "adc_channel": 0,
+      "a1_module_pad": "J2.4",
+      "legacy_conflict": "Historical R2 main drove GPIO1 servo PWM. R3 integrated firmware removed PWM and uses GPIO1 ADC1_CH0. Disconnect water S before restoring any old R2 firmware."
+    }
+  ],
+  "independent_demo": "examples/expansion_breadboard",
+  "future_tof": {
+    "implemented": false,
+    "model_assumption": "VL53L0X; actual new breakout still to be checked",
+    "controller0": {
+      "sda": 8,
+      "scl": 9,
+      "sensors": [
+        {
+          "name": "ToF1",
+          "xshut": 10,
+          "boot_address_7bit": "0x29",
+          "runtime_address_7bit": "0x30"
+        },
+        {
+          "name": "ToF3",
+          "xshut": 5,
+          "boot_address_7bit": "0x29",
+          "runtime_address_7bit": "0x31"
+        }
+      ]
+    },
+    "controller1": {
+      "sda": 11,
+      "scl": 12,
+      "sensors": [
+        {
+          "name": "ToF2",
+          "xshut": null,
+          "runtime_address_7bit": "0x29"
+        }
+      ]
+    },
+    "gpio5_condition": "Only reuse after removing HC-SR04. Never share TRIG and XSHUT simultaneously.",
+    "xshut_mode": "open-drain low/release; verify safe existing module pull-up, never assume it",
+    "readdress_every_boot": true,
+    "do_not_reuse_hc_socket": "J5 is5V/TRIG/ECHO/GND; use reserved J12 only after HC removal and future firmware change. J5/J12 share GPIO5 and are mutually exclusive.",
+    "hardware_socket_reserved": true,
+    "software_implemented": false,
+    "physical_module_tested": false,
+    "current_firmware_tof1_address_7bit": "0x29 on I2C0; planned0x30 only after user requests HC replacement",
+    "current_firmware_hc_retained": true
+  },
+  "pcb_physical_power_test": false,
+  "motor_or_mains_load_tested": false,
+  "r3_external_sockets": [
+    {
+      "reference": "J10",
+      "purpose": "DHT11",
+      "pitch_mm": 2.54,
+      "positions": 3,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "drill_mm": 1.1,
+      "pins": {
+        "1": "3V3",
+        "2": "DHT_DAT_GPIO42",
+        "3": "GND"
+      },
+      "state": "active input; external cable to blue VCC/DAT/GND module"
+    },
+    {
+      "reference": "J11",
+      "purpose": "Water Sensor",
+      "pitch_mm": 2.54,
+      "positions": 3,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "drill_mm": 1.1,
+      "pins": {
+        "1": "WATER_S_GPIO1_ADC1_CH0",
+        "2": "3V3",
+        "3": "GND"
+      },
+      "state": "active diagnostic input; module S/+/- cable"
+    },
+    {
+      "reference": "J12",
+      "purpose": "Future ToF3",
+      "pitch_mm": 2.54,
+      "positions": 6,
+      "pad_mm": [
+        2,
+        2
+      ],
+      "drill_mm": 1.1,
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SCL_GPIO9",
+        "4": "SDA_GPIO8",
+        "5": "INT_NC",
+        "6": "XSHUT_GPIO5_HC_EXCLUSIVE"
+      },
+      "state": "leave empty; future untested reservation; HC retained"
+    }
+  ],
+  "historical_pre_expansion_sources_sha256": {
+    "main/main.c": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": "50e548739b0020443dbd3307931f3e265823997092cdeda372abc30ac1ff7099",
+    "pcb/24v_motor_carrier/design_contract.json": "c26197a5ff71c05d7ef8792e5bdcda96e60d6b1923bad074924f2e4163e780c5",
+    "pcb/24v_motor_carrier/fabrication/prototype_r2_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": "d569c772b5388361ad2c222b362f364cf1097b6f1efaeaba1fdf1e62254a78ea"
+  },
+  "historical_pre_expansion_sources_note": "Snapshot taken before physical test and R3 changes. These hashes do not assert the current files are unchanged.",
+  "firmware_current": {
+    "app_sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+    "source_comparison": "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/source_comparison.json",
+    "flashed": true,
+    "gpio1_pwm_removed": true,
+    "dht_gpio42_water_adc1_ch0_enabled": true,
+    "dht_water_monitor_only": true,
+    "original_hc_tof_relay_lcd_logic_retained": true,
+    "future_tof3_software_enabled": false
+  },
+  "evidence": {
+    "independent_hardware_tests": "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/hardware_test_result.json",
+    "integrated_runtime": "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/integrated_runtime_result.json",
+    "native_cad_validation": "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/native_cad_validation.json",
+    "fabrication_directory": "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final",
+    "historical_planning_verification": "docs/wiring/expansion_breadboard/planning_verification_before_hardware.json"
+  }
+}

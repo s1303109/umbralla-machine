@@ -1,0 +1,126 @@
+{
+  "delta_mm": [
+    22,
+    21.5
+  ],
+  "method": "Compare exact objects by stable UUID; confirm shift on all top-level Edge.Cuts lines, tracks, vias, footprint origins and unchanged local pad definitions; compare refilled polygon unions by symmetric-difference area after translating old union.",
+  "segment": {
+    "old_count": 336,
+    "new_count": 336,
+    "same_UUID_set": true,
+    "nontranslation_coordinates": []
+  },
+  "via": {
+    "old_count": 51,
+    "new_count": 51,
+    "same_UUID_set": true,
+    "nontranslation_coordinates": []
+  },
+  "gr_line": {
+    "old_count": 8,
+    "new_count": 8,
+    "same_UUID_set": true,
+    "nontranslation_coordinates": []
+  },
+  "old_fill_polygons": 7,
+  "new_fill_polygons": 7,
+  "stored_filled_copper_symmetric_difference_area_mm2": 1.712601093361552,
+  "same_stored_filled_copper_geometry_within_1e_6_mm2": false,
+  "translated_old_fill_area_mm2": 4876.825124137497,
+  "new_fill_area_mm2": 4876.126699251629,
+  "new_fill_added_area_mm2": 0.5070881037526628,
+  "new_fill_removed_area_mm2": 1.2055129896088768,
+  "fill_boundary_Hausdorff_mm": 0.1141765784886499,
+  "top_symmetric_difference_regions": [
+    {
+      "area_mm2": 0.015021852637317064,
+      "bbox_mm": [
+        93.3166675,
+        70.26857447205255,
+        94.169051,
+        71.15005099999999
+      ]
+    },
+    {
+      "area_mm2": 0.015021850178410947,
+      "bbox_mm": [
+        161.8966675,
+        67.72857520055562,
+        162.749051,
+        68.610051
+      ]
+    },
+    {
+      "area_mm2": 0.015021850178402036,
+      "bbox_mm": [
+        166.9766675,
+        123.60857520055568,
+        167.829051,
+        124.490051
+      ]
+    },
+    {
+      "area_mm2": 0.014408182799158203,
+      "bbox_mm": [
+        119.04378,
+        104.55857520055558,
+        119.528226,
+        105.399226
+      ]
+    },
+    {
+      "area_mm2": 0.014284541046751835,
+      "bbox_mm": [
+        121.25666749999999,
+        104.91478,
+        122.068227,
+        105.399226
+      ]
+    },
+    {
+      "area_mm2": 0.014284416334058046,
+      "bbox_mm": [
+        119.04378,
+        79.51477961216914,
+        119.528227,
+        79.999226
+      ]
+    },
+    {
+      "area_mm2": 0.012985156077000681,
+      "bbox_mm": [
+        166.618708,
+        59.779708,
+        167.710511,
+        60.871511
+      ]
+    },
+    {
+      "area_mm2": 0.012985156076999627,
+      "bbox_mm": [
+        131.058708,
+        59.779708,
+        132.150511,
+        60.871511
+      ]
+    },
+    {
+      "area_mm2": 0.012984107078500083,
+      "bbox_mm": [
+        116.432951,
+        60.393934,
+        116.910511,
+        60.871511
+      ]
+    },
+    {
+      "area_mm2": 0.008546705352044973,
+      "bbox_mm": [
+        152.754789,
+        75.4272062634127,
+        153.33212,
+        76.09142588599474
+      ]
+    }
+  ]
+}

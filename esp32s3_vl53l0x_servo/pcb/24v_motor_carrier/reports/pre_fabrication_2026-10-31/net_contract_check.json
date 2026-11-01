@@ -1,0 +1,12 @@
+{
+  "pcb_sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+  "schematic_sha256": "9a53a18fed91bd4afc41ce14341363d08113e9cb90574ed4e13f8acbafaa6afb",
+  "schematic_same_as_previous_ERC_evidence": true,
+  "reused_ERC_evidence": "/tmp/pcb-geometry-20261031/erc-current.json",
+  "erc_violations": 0,
+  "native_erc_version": "8.0.9",
+  "native_erc_rerun_on_new_snapshot": false,
+  "pcb_pad_net_mismatches": [],
+  "functional_nets": 33,
+  "native_KiCad10_DRC": "not_available"
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "Independent DC arithmetic only; no actual hardware measurements",
+  "R4_ohm": 10000,
+  "R5_ohm": 15000,
+  "resistor_tolerance": 0.05,
+  "assumed_ECHO_high_range_V": [
+    4.75,
+    5.25
+  ],
+  "assumed_3V3_domain_range_V": [
+    3.2,
+    3.4
+  ],
+  "nominal_GPIO6_at_5V_ECHO_V": 3.0,
+  "worstcase_GPIO6_high_min_V": 2.734848484848485,
+  "worstcase_GPIO6_high_max_V": 3.2747524752475248,
+  "maximum_VIH_min_V": 2.55,
+  "minimum_VDD_plus0p3_V": 3.5,
+  "conditional_VIH_margin_V": 0.18484848484848504,
+  "conditional_upper_margin_V": 0.22524752475247523,
+  "minimum_required_ECHO_VOH_for_VDD3p4_V": 4.428947368421052,
+  "R3_worstcase_pullup_sink_at5p25_mA": 1.1758118701007838,
+  "Q2_base_current_at_loaded_GPIO2p64_VBE1_R1hi_R2lo_mA": 1.018873424696493,
+  "Q2_base_current_at_loaded_GPIO2p56_VBE1_R1hi_R2lo_mA": 0.9680797739028423,
+  "old20k_GPIO6_high_at5p25_R4lo_R5hi_V": 3.6147540983606556,
+  "resistor_power_scenarios_W_not_measured": {
+    "R1_at3p4_VBE0p55_R1lo": 0.005699999999999999,
+    "R2_atVBE1_R2lo": 2.2396416573348266e-05,
+    "R3_at5p25_collector0_R3lo": 0.0061730123180291155,
+    "R4_ECHO5p25_R4hi_R5lo": 0.0004724517906336088,
+    "R5_ECHO5p25_R4lo_R5lo": 0.0006963157894736842
+  },
+  "limits": "Loaded GPIO VOH and VBE inputs are explicit scenarios, not guaranteed by S9014/ESP high-impedance specifications. Actual K1/K2/PSU/header/ADC/module/diode models and measurements remain missing."
+}

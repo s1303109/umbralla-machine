@@ -1,0 +1,56 @@
+[
+  {
+    "ref": "A1",
+    "layers": [
+      "F.Cu",
+      "B.Cu"
+    ],
+    "keepout_rules": [
+      [
+        "tracks",
+        "not_allowed"
+      ],
+      [
+        "vias",
+        "not_allowed"
+      ],
+      [
+        "pads",
+        "not_allowed"
+      ],
+      [
+        "copperpour",
+        "not_allowed"
+      ],
+      [
+        "footprints",
+        "allowed"
+      ]
+    ],
+    "polygon_mm": [
+      [
+        181.184,
+        83.865
+      ],
+      [
+        181.184,
+        101.865
+      ],
+      [
+        174.944,
+        101.865
+      ],
+      [
+        174.944,
+        83.865
+      ]
+    ],
+    "copper_intrusions": [],
+    "closest_copper_mm": [
+      0.8904999999999746,
+      "zone0.4",
+      "B.Cu",
+      "GND"
+    ]
+  }
+]

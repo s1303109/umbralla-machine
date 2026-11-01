@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<rect width="297" height="210" fill="white"/>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#19334a} .tiny{font-size:1.7px} .small{font-size:2.4px} .normal{font-size:3px}</style>
+<text x="15.0000" y="15.0000" font-size="5" fill="#19334a">PCB DIMENSION CHECK / 1:1 / TOP VIEW</text>
+<text x="15.0000" y="23.0000" font-size="3.2" fill="#a23e20">DRAFT - PHYSICAL PART FIT AND NATIVE KiCad 10 DRC STILL PENDING</text>
+<text x="15.0000" y="29.0000" font-size="2.8" fill="#19334a">Print A4 landscape at Actual size / 100%. Disable Fit / Shrink. Check the 100 mm ruler.</text>
+<text x="15.0000" y="35.0000" font-size="2.1" fill="#19334a">CAD source SHA-256: 2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6</text>
+<text x="15.0000" y="41.0000" font-size="2.6" fill="#a23e20">CURRENT PCB: J1/J8/J9 pitch 5.08 mm. Requested 2.54 mm female-header change is NOT applied.</text>
+<polygon points="25.0000,57.0000 116.4400,57.0000 116.4400,82.4000 112.6300,82.4000 112.6300,105.2600 116.4400,105.2600 116.4400,133.2000 25.0000,133.2000" fill="#f8fbf8" stroke="#1f6c50" stroke-width="0.2"/>
+<rect x="38.9700" y="111.6100" width="5.0800" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="38.9700" y="110.9600" font-size="2.05" fill="#19334a">JP1</text>
+<rect x="39.3400" y="111.9800" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="40.2400" cy="112.8800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="42.7800" cy="112.8800" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="42.7800" cy="112.8800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="26.1900" y="129.3100" width="2.7000" height="2.7000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="26.1900" y="128.6600" font-size="2.05" fill="#19334a">H2</text>
+<ellipse cx="27.5400" cy="130.6600" rx="1.3500" ry="1.3500" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="27.5400" cy="130.6600" r="1.3500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="51.6700" y="123.0400" width="15.2400" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="51.6700" y="122.3900" font-size="2.05" fill="#19334a">J3</text>
+<rect x="52.0400" y="123.4100" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="52.9400" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="55.4800" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="55.4800" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="58.0200" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="58.0200" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="60.5600" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="60.5600" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="63.1000" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="63.1000" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="65.6400" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="65.6400" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="26.1900" y="58.1900" width="2.7000" height="2.7000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="26.1900" y="57.5400" font-size="2.05" fill="#19334a">H1</text>
+<ellipse cx="27.5400" cy="59.5400" rx="1.3500" ry="1.3500" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="27.5400" cy="59.5400" r="1.3500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="43.1100" y="59.4800" width="9.5000" height="5.2000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="43.1100" y="58.8300" font-size="2.05" fill="#19334a">D1</text>
+<ellipse cx="55.4800" cy="62.0800" rx="1.5000" ry="1.5000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="55.4800" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="38.7400" y="60.5800" width="3.0000" height="3.0000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="40.2400" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="69.4500" y="123.0400" width="10.1600" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="69.4500" y="122.3900" font-size="2.05" fill="#19334a">J4</text>
+<rect x="69.8200" y="123.4100" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="70.7200" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="73.2600" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="73.2600" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="75.8000" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="75.8000" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="78.3400" cy="124.3100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="78.3400" cy="124.3100" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="31.3500" y="68.4300" width="2.5400" height="7.6200" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="31.3500" y="67.7800" font-size="2.05" fill="#19334a">J6</text>
+<rect x="31.7200" y="68.8000" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="32.6200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="32.6200" cy="72.2400" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="32.6200" cy="72.2400" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="32.6200" cy="74.7800" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="32.6200" cy="74.7800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="102.4700" y="124.3100" width="7.6200" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="102.4700" y="123.6600" font-size="2.05" fill="#19334a">J7</text>
+<rect x="102.8400" y="124.6800" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="103.7400" cy="125.5800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="106.2800" cy="125.5800" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="106.2800" cy="125.5800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="108.8200" cy="125.5800" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="108.8200" cy="125.5800" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="112.5500" y="129.3100" width="2.7000" height="2.7000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="112.5500" y="128.6600" font-size="2.05" fill="#19334a">H3</text>
+<ellipse cx="113.9000" cy="130.6600" rx="1.3500" ry="1.3500" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="113.9000" cy="130.6600" r="1.3500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="92.3100" y="68.4300" width="10.1600" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="92.3100" y="67.7800" font-size="2.05" fill="#19334a">J5</text>
+<rect x="92.6800" y="68.8000" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="93.5800" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="96.1200" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="96.1200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="98.6600" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="98.6600" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="44.0500" y="68.4300" width="40.6400" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="44.0500" y="67.7800" font-size="2.05" fill="#19334a">J2</text>
+<rect x="44.4200" y="68.8000" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="45.3200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="47.8600" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="47.8600" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="50.4000" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="50.4000" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="52.9400" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="52.9400" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="55.4800" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="55.4800" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="58.0200" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="58.0200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="60.5600" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="60.5600" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="63.1000" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="63.1000" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="65.6400" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="65.6400" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="68.1800" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="68.1800" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="70.7200" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="70.7200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="73.2600" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="73.2600" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="75.8000" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="75.8000" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="78.3400" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="78.3400" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="80.8800" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="80.8800" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="83.4200" cy="69.7000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="83.4200" cy="69.7000" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="102.8600" y="74.9000" width="4.3000" height="2.3000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="102.8600" y="74.2500" font-size="2.05" fill="#19334a">R4</text>
+<ellipse cx="108.8200" cy="76.0500" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="108.8200" cy="76.0500" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="76.0500" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="76.0500" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="56.1200" y="79.8600" width="57.1500" height="27.9400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="56.1200" y="79.2100" font-size="2.05" fill="#19334a">A1</text>
+<rect x="110.4600" y="80.2300" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="111.3600" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="108.8200" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="108.8200" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="106.2800" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="106.2800" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="103.7400" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="103.7400" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="98.6600" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="98.6600" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="96.1200" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="96.1200" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="93.5800" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="93.5800" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="91.0400" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="91.0400" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="88.5000" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="88.5000" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="85.9600" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="85.9600" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="83.4200" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="83.4200" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="80.8800" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="80.8800" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="78.3400" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="78.3400" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="75.8000" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="75.8000" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="73.2600" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="73.2600" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="70.7200" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="70.7200" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="68.1800" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="68.1800" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="65.6400" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="65.6400" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="63.1000" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="63.1000" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="60.5600" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="60.5600" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="58.0200" cy="81.1300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="58.0200" cy="81.1300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="110.4600" y="105.6300" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="111.3600" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="108.8200" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="108.8200" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="106.2800" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="106.2800" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="103.7400" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="103.7400" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="98.6600" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="98.6600" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="96.1200" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="96.1200" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="93.5800" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="93.5800" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="91.0400" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="91.0400" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="88.5000" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="88.5000" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="85.9600" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="85.9600" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="83.4200" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="83.4200" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="80.8800" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="80.8800" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="78.3400" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="78.3400" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="75.8000" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="75.8000" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="73.2600" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="73.2600" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="70.7200" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="70.7200" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="68.1800" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="68.1800" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="65.6400" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="65.6400" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="63.1000" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="63.1000" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="60.5600" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="60.5600" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="58.0200" cy="106.5300" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="58.0200" cy="106.5300" r="0.5500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="100.1900" y="114.1500" width="7.1000" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="100.1900" y="113.5000" font-size="2.05" fill="#19334a">Q2</text>
+<ellipse cx="103.7400" cy="115.4200" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="103.7400" cy="115.4200" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="106.2800" cy="115.4200" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="106.2800" cy="115.4200" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="115.4200" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="115.4200" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="78.3400" y="58.0800" width="10.1600" height="8.0000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="78.3400" y="57.4300" font-size="2.05" fill="#19334a">J8</text>
+<rect x="79.4800" y="60.6800" width="2.8000" height="2.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="80.8800" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="85.9600" cy="62.0800" rx="1.4000" ry="1.4000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="85.9600" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="92.7000" y="74.9000" width="4.3000" height="2.3000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="92.7000" y="74.2500" font-size="2.05" fill="#19334a">R5</text>
+<ellipse cx="98.6600" cy="76.0500" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="98.6600" cy="76.0500" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="91.0400" cy="76.0500" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="91.0400" cy="76.0500" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="95.2400" y="119.3500" width="4.3000" height="2.3000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="95.2400" y="118.7000" font-size="2.05" fill="#19334a">R2</text>
+<ellipse cx="93.5800" cy="120.5000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="93.5800" cy="120.5000" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="120.5000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="120.5000" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="95.2400" y="110.4600" width="4.3000" height="2.3000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="95.2400" y="109.8100" font-size="2.05" fill="#19334a">R1</text>
+<ellipse cx="93.5800" cy="111.6100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="93.5800" cy="111.6100" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="101.2000" cy="111.6100" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="101.2000" cy="111.6100" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="51.6700" y="115.4200" width="7.6200" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="51.6700" y="114.7700" font-size="2.05" fill="#19334a">JP2</text>
+<rect x="52.0400" y="115.7900" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="52.9400" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="55.4800" cy="116.6900" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="55.4800" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="58.0200" cy="116.6900" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="58.0200" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="98.6600" y="58.0800" width="15.2400" height="8.0000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="98.6600" y="57.4300" font-size="2.05" fill="#19334a">J1</text>
+<rect x="99.8000" y="60.6800" width="2.8000" height="2.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="101.2000" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="106.2800" cy="62.0800" rx="1.4000" ry="1.4000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="106.2800" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="111.3600" cy="62.0800" rx="1.4000" ry="1.4000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="111.3600" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="63.1000" y="58.0800" width="10.1600" height="8.0000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="63.1000" y="57.4300" font-size="2.05" fill="#19334a">J9</text>
+<rect x="64.2400" y="60.6800" width="2.8000" height="2.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="65.6400" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="70.7200" cy="62.0800" rx="1.4000" ry="1.4000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="70.7200" cy="62.0800" r="0.6500" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="105.4000" y="119.3500" width="4.3000" height="2.3000" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="105.4000" y="118.7000" font-size="2.05" fill="#19334a">R3</text>
+<ellipse cx="103.7400" cy="120.5000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="103.7400" cy="120.5000" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="111.3600" cy="120.5000" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="111.3600" cy="120.5000" r="0.4000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="69.4500" y="115.4200" width="7.6200" height="2.5400" stroke="#58738a" fill="none" stroke-width="0.15"/>
+<text x="69.4500" y="114.7700" font-size="2.05" fill="#19334a">JP3</text>
+<rect x="69.8200" y="115.7900" width="1.8000" height="1.8000" stroke="#ab7c1b" fill="#f3d58a" stroke-width="0.1"/>
+<circle cx="70.7200" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="73.2600" cy="116.6900" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="73.2600" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<ellipse cx="75.8000" cy="116.6900" rx="0.9000" ry="0.9000" fill="#f3d58a" stroke="#ab7c1b" stroke-width=".1"/>
+<circle cx="75.8000" cy="116.6900" r="0.5000" fill="white" stroke="#333" stroke-width=".08"/>
+<rect x="113.2700" y="84.8300" width="6.2400" height="18.0000" stroke="#a34584" fill="#faeaf5" stroke-width="0.15" stroke-dasharray="1 .6"/>
+<text x="113.4700" y="83.8300" font-size="2.3" fill="#a34584">ANT</text>
+<path d="M55.1200,93.8300 L42.1200,93.8300" stroke="#4d6699" stroke-width="0.4" fill="none"/>
+<text x="28.1200" y="91.8300" font-size="2.5" fill="#19334a">USB access</text>
+<path d="M25.0000,50.0000 L116.4400,50.0000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<path d="M25.0000,48.0000 L25.0000,56.0000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<path d="M116.4400,48.0000 L116.4400,56.0000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<text x="61.0000" y="48.5000" font-size="3" fill="#19334a">91.44 mm</text>
+<path d="M17.0000,57.0000 L17.0000,133.2000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<path d="M15.0000,57.0000 L24.0000,57.0000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<path d="M15.0000,133.2000 L24.0000,133.2000" stroke="#264961" stroke-width="0.18" fill="none"/>
+<text x="6.0000" y="96.0000" font-size="2.7" fill="#19334a">76.20</text>
+<text x="6.0000" y="100.0000" font-size="2.5" fill="#19334a">mm</text>
+<text x="25.0000" y="144.0000" font-size="2.4" fill="#19334a">Body boxes are CAD placeholders. Header housings, lead forming, screws and cable plugs need physical checks.</text>
+<text x="25.0000" y="150.0000" font-size="2.7" fill="#19334a">3 x NPTH 2.70 mm; board thickness 1.60 mm. Antenna overhang is intentional.</text>
+<text x="25.0000" y="157.0000" font-size="2.8" fill="#19334a">100 mm scale - measure this after printing:</text>
+<path d="M25.0000,165.0000 L125.0000,165.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<path d="M25.0000,162.0000 L25.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="24.0000" y="172.0000" font-size="2.2" fill="#19334a">0</text>
+<path d="M35.0000,163.0000 L35.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="34.0000" y="172.0000" font-size="2.2" fill="#19334a">10</text>
+<path d="M45.0000,163.0000 L45.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="44.0000" y="172.0000" font-size="2.2" fill="#19334a">20</text>
+<path d="M55.0000,163.0000 L55.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="54.0000" y="172.0000" font-size="2.2" fill="#19334a">30</text>
+<path d="M65.0000,163.0000 L65.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="64.0000" y="172.0000" font-size="2.2" fill="#19334a">40</text>
+<path d="M75.0000,162.0000 L75.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="74.0000" y="172.0000" font-size="2.2" fill="#19334a">50</text>
+<path d="M85.0000,163.0000 L85.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="84.0000" y="172.0000" font-size="2.2" fill="#19334a">60</text>
+<path d="M95.0000,163.0000 L95.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="94.0000" y="172.0000" font-size="2.2" fill="#19334a">70</text>
+<path d="M105.0000,163.0000 L105.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="104.0000" y="172.0000" font-size="2.2" fill="#19334a">80</text>
+<path d="M115.0000,163.0000 L115.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="114.0000" y="172.0000" font-size="2.2" fill="#19334a">90</text>
+<path d="M125.0000,162.0000 L125.0000,168.0000" stroke="#111" stroke-width="0.2" fill="none"/>
+<text x="124.0000" y="172.0000" font-size="2.2" fill="#19334a">100</text>
+<text x="160.0000" y="53.0000" font-size="3.5" fill="#19334a">CURRENT CAD DIMENSIONS (mm)</text>
+<text x="160.0000" y="61.0000" font-size="2.55" fill="#19334a">A1: 2 x 22; pitch 2.54; row spacing 25.40</text>
+<text x="160.0000" y="67.0000" font-size="2.55" fill="#19334a">A1 finished holes 1.10; pads 1.80</text>
+<text x="160.0000" y="73.0000" font-size="2.55" fill="#19334a">J2-J7 / JP1-JP3: pitch 2.54; holes 1.00</text>
+<text x="160.0000" y="79.0000" font-size="2.55" fill="#19334a">J1/J8/J9: pitch 5.08; holes 1.30</text>
+<text x="160.0000" y="85.0000" font-size="2.55" fill="#19334a">R1-R5: lead pitch 7.62; holes 0.80</text>
+<text x="160.0000" y="91.0000" font-size="2.55" fill="#19334a">Q2: adjacent pitch 2.54; holes 1.00</text>
+<text x="160.0000" y="97.0000" font-size="2.55" fill="#19334a">D1: lead pitch 15.24; holes 1.30</text>
+<text x="160.0000" y="103.0000" font-size="2.55" fill="#19334a">D1: verify GW 1N5408 lead fit + tolerance</text>
+<text x="160.0000" y="109.0000" font-size="2.55" fill="#19334a">Q2: S9014 C331 pin order + lead forming</text>
+<text x="160.0000" y="115.0000" font-size="2.55" fill="#19334a">Female headers: 2.54 pitch confirmed by user</text>
+<text x="160.0000" y="121.0000" font-size="2.55" fill="#19334a">Power headers: current rating / tails pending</text>
+<text x="160.0000" y="127.0000" font-size="2.55" fill="#19334a">K2/J7 cable: match VCC, GND and IN by label</text>
+<text x="160.0000" y="133.0000" font-size="2.55" fill="#19334a">No native KiCad 10 DRC pass is asserted</text>
+<text x="160.0000" y="139.0000" font-size="2.55" fill="#19334a">Mechanical drawing only; not a fabrication file</text>
+<text x="15.0000" y="191.0000" font-size="2.6" fill="#19334a">Revision: 2026-10-31 Asia/Taipei. Existing PCB, schematic and firmware unchanged.</text>
+</svg>

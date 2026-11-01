@@ -1,0 +1,23 @@
+q2_pulse
+V5 v5 0 5
+VGPIO gpio 0 PULSE(0 3.3 1m 100n 100n 3m 8m)
+R1 gpio base 1.5k
+R2 base 0 47k
+R3 v5 collector 4.7k
+Rmodule v5 collector 1k
+Vcs collector c 0
+Q2 c base 0 QGEN
+.model QGEN NPN(IS=1e-14 BF=60 VAF=80 IKF=0.05 ISE=1e-13 NE=1.5 BR=3 CJE=10p CJC=4p TF=0.6n TR=80n)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 1u 8m
+set hcopydevtype=svg
+set color0=white
+set color1=black
+hardcopy /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/charts/ngspice_q2_pulse.svg v(gpio) v(collector)
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/raw/q2_pulse.dat v(gpio) v(collector) i(Vcs)
+quit
+.endc
+.end

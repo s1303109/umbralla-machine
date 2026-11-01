@@ -1,0 +1,24 @@
+﻿Reference,Value,Footprint,X_mm,Y_mm,Rotation_deg,Pin_count,Drill_mm,Pad_mm,Fab_X_mm,Fab_Y_mm,Fab_width_mm,Fab_depth_mm,Note
+A1,YD-ESP32-S3 N16R8 SOCKET,CarrierDraft:YD-ESP32-S3_2x22_P2.54mm_Row25.40mm,173.034,92.865,-90.0,44,1.1,"[1.8, 1.8]",117.794,78.895,57.15,27.94,CAD geometry only; physical part dimensions pending
+D1,1N5408,CarrierDraft:D_DO201_P15.24,101.914,61.115,0.0,2,1.3,"[3.0, 3.0]",104.784,58.515,9.5,5.2,CAD geometry only; physical part dimensions pending
+H1,M2.5 clearance - verify case,CarrierDraft:MountingHole_2.7_GENERIC,89.214,58.575,0.0,1,2.7,"[2.7, 2.7]",87.864,57.225,2.7,2.7,CAD geometry only; physical part dimensions pending
+H2,M2.5 clearance - verify case,CarrierDraft:MountingHole_2.7_GENERIC,89.214,129.695,0.0,1,2.7,"[2.7, 2.7]",87.864,128.345,2.7,2.7,CAD geometry only; physical part dimensions pending
+H3,M2.5 clearance - verify case,CarrierDraft:MountingHole_2.7_GENERIC,175.574,129.695,0.0,1,2.7,"[2.7, 2.7]",174.224,128.345,2.7,2.7,CAD geometry only; physical part dimensions pending
+J1,DC input terminal,CarrierDraft:Terminal_1x3_P5.08_GENERIC,162.874,61.115,0.0,3,1.3,"[2.8, 2.8]",160.334,57.115,15.24,8.0,CAD geometry only; physical part dimensions pending
+J2,LCD cable header 1x16,CarrierDraft:Header_1x16_P2.54,106.994,68.735,0.0,16,1.0,"[1.8, 1.8]",105.724,67.465,40.64,2.54,CAD geometry only; physical part dimensions pending
+J3,ToF1 six-wire cable header,CarrierDraft:Header_1x6_P2.54,114.614,123.345,0.0,6,1.0,"[1.8, 1.8]",113.344,122.075,15.24,2.54,CAD geometry only; physical part dimensions pending
+J4,ToF2 four-wire cable header,CarrierDraft:Header_1x4_P2.54,132.394,123.345,0.0,4,1.0,"[1.8, 1.8]",131.124,122.075,10.16,2.54,CAD geometry only; physical part dimensions pending
+J5,HC-SR04 four-wire cable header,CarrierDraft:Header_1x4_P2.54,155.254,68.735,0.0,4,1.0,"[1.8, 1.8]",153.984,67.465,10.16,2.54,CAD geometry only; physical part dimensions pending
+J6,K1 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,94.294,68.735,-90.0,3,1.0,"[1.8, 1.8]",93.024,67.465,2.54,7.62,CAD geometry only; physical part dimensions pending
+J7,K2 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,165.414,124.615,0.0,3,1.0,"[1.8, 1.8]",164.144,123.345,7.62,2.54,CAD geometry only; physical part dimensions pending
+J8,K2 external relay DC contact cable terminal,CarrierDraft:Terminal_1x2_P5.08_GENERIC,142.554,61.115,0.0,2,1.3,"[2.8, 2.8]",140.014,57.115,10.16,8.0,CAD geometry only; physical part dimensions pending
+J9,24V motor cable terminal,CarrierDraft:Terminal_1x2_P5.08_GENERIC,127.314,61.115,0.0,2,1.3,"[2.8, 2.8]",124.774,57.115,10.16,8.0,CAD geometry only; physical part dimensions pending
+JP1,removable external-5V supply link,CarrierDraft:Header_1x2_P2.54,101.914,111.915,0.0,2,1.0,"[1.8, 1.8]",100.644,110.645,5.08,2.54,CAD geometry only; physical part dimensions pending
+JP2,ToF1 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,114.614,115.725,0.0,3,1.0,"[1.8, 1.8]",113.344,114.455,7.62,2.54,CAD geometry only; physical part dimensions pending
+JP3,ToF2 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,132.394,115.725,0.0,3,1.0,"[1.8, 1.8]",131.124,114.455,7.62,2.54,CAD geometry only; physical part dimensions pending
+Q2,NPN E/B/C VERIFY PART,CarrierDraft:NPN_EBC_Wire_Form_VERIFY,165.414,114.455,0.0,3,1.0,"[1.8, 1.8]",161.864,113.185,7.1,2.54,CAD geometry only; physical part dimensions pending
+R1,1.5k,CarrierDraft:R_Axial_P7.62,155.254,110.645,0.0,2,0.8,"[1.8, 1.8]",156.914,109.495,4.3,2.3,CAD geometry only; physical part dimensions pending
+R2,47k,CarrierDraft:R_Axial_P7.62,155.254,119.535,0.0,2,0.8,"[1.8, 1.8]",156.914,118.385,4.3,2.3,CAD geometry only; physical part dimensions pending
+R3,4.7k,CarrierDraft:R_Axial_P7.62,165.414,119.535,0.0,2,0.8,"[1.8, 1.8]",167.074,118.385,4.3,2.3,CAD geometry only; physical part dimensions pending
+R4,10k,CarrierDraft:R_Axial_P7.62,170.494,75.085,180.0,2,0.8,"[1.8, 1.8]",164.534,73.935,4.3,2.3,CAD geometry only; physical part dimensions pending
+R5,20k,CarrierDraft:R_Axial_P7.62,160.334,75.085,180.0,2,0.8,"[1.8, 1.8]",154.374,73.935,4.3,2.3,CAD geometry only; physical part dimensions pending

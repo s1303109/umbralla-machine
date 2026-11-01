@@ -1,0 +1,313 @@
+{
+  "status": "passed",
+  "scope": "Appearance completeness and portable asset validation; not manufacturing/electrical validation",
+  "blender_version": "4.5.15 LTS",
+  "input_blend": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/esp32s3_complete_assembly.blend",
+  "started_unix_time": 1793432048.3753304,
+  "errors": [],
+  "input_blend_sha256_before": "07f7ea80842be878b8a573be10cd0f47305c8d32625d013c6bf6560da1656a79",
+  "carrier": {
+    "root_exists": true,
+    "required_reference_count": 23,
+    "reference_groups_found": {
+      "A1": true,
+      "J1": true,
+      "J2": true,
+      "J3": true,
+      "J4": true,
+      "J5": true,
+      "J6": true,
+      "J7": true,
+      "J8": true,
+      "J9": true,
+      "JP1": true,
+      "JP2": true,
+      "JP3": true,
+      "Q2": true,
+      "R1": true,
+      "R2": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "D1": true,
+      "H1": true,
+      "H2": true,
+      "H3": true
+    },
+    "reference_groups_found_count": 23,
+    "esp32_male_pin_count": 44,
+    "source_pcb_sha256_in_scene": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+    "current_source_pcb_sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+    "source_matches_current": true,
+    "requested_2p54_power_headers_only_in_visualization": true
+  },
+  "external_device_collections": {
+    "count": 9,
+    "names": [
+      "External_BLOWER110",
+      "External_D50B",
+      "External_HC_SR04",
+      "External_K1",
+      "External_K2",
+      "External_LCD",
+      "External_MOTOR24",
+      "External_TOF1",
+      "External_TOF2"
+    ],
+    "expected": 9
+  },
+  "resources": {
+    "images": [
+      {
+        "name": "esp32.jpg",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../esp32.jpg",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "menu-gpio7-off-preview.png",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../docs/lcd/menu-gpio7-off-preview.png",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "pin of lcd.jpg",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../pin of lcd.jpg",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "RELAY SMALL 05VDC.jpg",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../RELAY SMALL 05VDC.jpg",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "relay.png",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../relay.png",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "TOF.jpg",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../TOF.jpg",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "transformer ammp.jpg",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../transformer ammp.jpg",
+        "external_file_exists": true,
+        "self_contained": true
+      },
+      {
+        "name": "wind.png",
+        "source": "FILE",
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../wind.png",
+        "external_file_exists": true,
+        "self_contained": true
+      }
+    ],
+    "fonts": [
+      {
+        "name": "Bfont Regular",
+        "builtin": true,
+        "packed": false,
+        "filepath": "<builtin>",
+        "external_file_exists": false,
+        "self_contained": true
+      },
+      {
+        "name": "Noto Sans CJK JP Regular",
+        "builtin": false,
+        "packed": true,
+        "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/../../../../../usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+        "external_file_exists": true,
+        "self_contained": true
+      }
+    ],
+    "unpacked_image_or_font": [],
+    "linked_libraries": [],
+    "missing_external_assets": [],
+    "all_images_and_fonts_self_contained": true,
+    "no_missing_external_assets": true
+  },
+  "visible_geometry_objects": 1709,
+  "excluded_geometry_objects": [
+    {
+      "name": "Studio_floor",
+      "reason": "oversized_studio_floor"
+    },
+    {
+      "name": "Detail_J1",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J1",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J2",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J2",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J5",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J5",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J6",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J6",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J3",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J3",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J4",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J4",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J7",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J7",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J8",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J8",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_J9",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Leader_J9",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_Header",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_Foot",
+      "reason": "hidden_collection"
+    },
+    {
+      "name": "Detail_Caption",
+      "reason": "hidden_collection"
+    }
+  ],
+  "checks": {
+    "carrier_root": true,
+    "all_23_component_groups": true,
+    "44_esp32_male_pins": true,
+    "9_external_device_collections": true,
+    "source_hash_matches_current": true,
+    "all_images_and_fonts_packed": true,
+    "no_missing_external_assets": true,
+    "visible_geometry_present": true
+  },
+  "export": {
+    "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/esp32s3_complete_assembly.glb",
+    "scene_unit": "metres",
+    "explicit_mm_to_m_factor": 0.001,
+    "converted_objects": 1709,
+    "source_geometry_type_counts": {
+      "MESH": 1531,
+      "FONT": 119,
+      "CURVE": 59
+    },
+    "world_bbox_m": [
+      [
+        -0.3815000057220459,
+        -0.2490074634552002,
+        -0.004000000189989805
+      ],
+      [
+        0.33800002932548523,
+        0.2783529460430145,
+        0.21900302171707153
+      ]
+    ],
+    "source_scene_was_not_saved": true,
+    "operator_options": {
+      "filepath": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/visualization3d/esp32s3_complete_assembly.glb",
+      "export_format": "GLB",
+      "use_selection": true,
+      "export_yup": true,
+      "export_apply": true,
+      "export_animations": false,
+      "export_skins": false,
+      "export_morph": false,
+      "export_lights": false,
+      "export_cameras": false,
+      "export_materials": "EXPORT",
+      "export_image_format": "AUTO",
+      "export_extras": true,
+      "export_texcoords": true,
+      "export_normals": true,
+      "export_draco_mesh_compression_enable": false
+    },
+    "glb": {
+      "version": 2,
+      "bytes": 15785768,
+      "sha256": "6b6fd4ba11729e1b2408454c52d03bfe4ac5e4f944adde7e3506a24b769996b7",
+      "nodes": 1710,
+      "meshes": 1710,
+      "materials": 52,
+      "images": 1,
+      "converted_source_types_in_node_extras": {
+        "MESH": 1531,
+        "FONT": 119,
+        "CURVE": 59
+      },
+      "external_buffer_uris": [],
+      "external_image_uris": []
+    }
+  },
+  "input_blend_sha256_after": "07f7ea80842be878b8a573be10cd0f47305c8d32625d013c6bf6560da1656a79",
+  "input_blend_not_modified": true,
+  "finished_unix_time": 1793432058.8999066,
+  "elapsed_seconds": 10.524576187133789
+}

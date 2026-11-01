@@ -1,0 +1,14 @@
+water_r10000
+VSENSOR sig 0 0
+Rsource sig adc 10000
+Rleak adc 0 1G
+Bidealcode idealcode 0 V=4095*max(0,min(1,v(adc)/3.1))
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+dc VSENSOR 0 3.6 0.01
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/raw/water_r10000.dat v(adc) v(idealcode)
+quit
+.endc
+.end

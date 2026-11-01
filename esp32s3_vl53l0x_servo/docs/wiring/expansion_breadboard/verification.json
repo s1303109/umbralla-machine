@@ -1,0 +1,141 @@
+{
+  "status": "REAL_BREADBOARD_INPUT_TESTS_AND_INTEGRATED_RUNTIME_PASSED_R3_PCB_COMPLETED",
+  "date": "2026-10-31",
+  "timezone": "Asia/Taipei",
+  "scope": "Actual original breadboard/perfboard input tests and integrated firmware runtime; R3 native CAD expansion complete. New manufactured PCB, third ToF and loads not physically validated.",
+  "checks": {
+    "independent_demo_actually_flashed": true,
+    "physical_input_tests": "PASS_FOUR_USER_CONFIRMED_PHASES",
+    "dht_independent_valid_count": 68,
+    "dht_independent_errors": 0,
+    "water_phase_raw": {
+      "dry": {
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "half_immersed": {
+        "min": 1769,
+        "max": 1966,
+        "median": 1894
+      },
+      "deeper_immersed": {
+        "min": 1991,
+        "max": 2051,
+        "median": 2026
+      },
+      "wiped_dry_return": {
+        "min": 0,
+        "max": 0,
+        "median": 0
+      }
+    },
+    "formal_firmware_actually_flashed": true,
+    "formal_firmware_app_sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+    "integrated_three_distance_valid_cycles": 251,
+    "integrated_dht_valid_count": 16,
+    "integrated_water_valid_count": 16,
+    "integrated_errors": [],
+    "lcd_visual_and_live_values_confirmed_by_user": true,
+    "gpio1_legacy_pwm_removed_in_current_formal_firmware": true,
+    "gpio1_adc1_ch0_and_gpio42_dht_integrated": true,
+    "dht_water_diagnostic_only_original_control_and_lcd_retained": true,
+    "hc_sr04_retained": true,
+    "r3_j10_j11_j12_native_cad_implemented": true,
+    "j12_future_tof3_currently_empty_hc_gpio5_exclusive_documented": true,
+    "future_tof3_software_enabled": false,
+    "new_physical_pcb_power_test": "NOT_PERFORMED",
+    "motor_relay_or_mains_load_test": "NOT_PERFORMED",
+    "liquid_height_or_percent_calibration": "NOT_PERFORMED",
+    "historical_planning_verification_preserved": true,
+    "historical_example_readme_and_verification_hashes_preserved": true,
+    "local_markdown_links": "PASS",
+    "checked_local_links": 19
+  },
+  "evidence": {
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/hardware_test_result.json": {
+      "sha256": "b17bf3268c8b3634b79fa6a531b3f182b4f1fc87e355210719df276a9685fadc",
+      "bytes": 6973
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/hardware_test.md": {
+      "sha256": "087c11581c78715c79fb7330cb279a8b3e4b824a22b02926261bd85f10f21036",
+      "bytes": 1452
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/integrated_runtime_result.json": {
+      "sha256": "2ffed8fffc9632d577857628c9531c90986c4d6f0a83cb76801d3a9794947bd9",
+      "bytes": 2066
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/native_cad_validation.json": {
+      "sha256": "8a923b54d2ebedd61cdfa482317248ee5c9640948aa8d8c2c661788db5cf8f82",
+      "bytes": 7651
+    },
+    "pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/firmware/source_comparison.json": {
+      "sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+      "bytes": 2772
+    }
+  },
+  "fabrication_directory": "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final",
+  "historical_planning_verification": {
+    "path": "docs/wiring/expansion_breadboard/planning_verification_before_hardware.json",
+    "sha256": "f66682097287879704679e417aa7ef091ab02e4153785ce4ea1a6cdf03a928da",
+    "scope": "Original planning/build-only snapshot, before real serial tests and R3 changes. Its protected source hashes and NOT_RUN statuses are historical."
+  },
+  "sources": [
+    {
+      "title": "Aosong DHT11 original datasheet (Adafruit hosted)",
+      "url": "https://cdn-shop.adafruit.com/datasheets/DHT11-chinese.pdf",
+      "retrieved_sha256": "2bf1a5eff6ebfc16e296eaf5d276cdc8a19439b436d1c6c8642aaf647aadc3df"
+    },
+    {
+      "title": "ESP32-S3 datasheet",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "retrieved_sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    },
+    {
+      "title": "ST VL53L0X datasheet (Pololu hosted)",
+      "url": "https://www.pololu.com/file/0J1187/VL53L0X.pdf",
+      "retrieved_sha256": "442686690c305410c3aef18399038ba2e1233d691a1554714fbf6073d2bbc3fe"
+    },
+    {
+      "title": "ST AN4846 (Pololu hosted)",
+      "url": "https://www.pololu.com/file/0J1239/VL53L0X-AN4846.pdf",
+      "retrieved_sha256": "5283f88de9cecd3cd43ad78d83a64899c7d882bcdfc128f78f88a7339ad5b765"
+    },
+    {
+      "title": "ESP-IDF v5.5 ADC oneshot",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32s3/api-reference/peripherals/adc_oneshot.html",
+      "retrieved_sha256": "e420eede9602c61575bb252f2972eb59daff8bb526990fe19abd32beb91127bc"
+    }
+  ],
+  "sources_note": "Primary-source documents and retrieval hashes retained from the original planning verification; current runtime claims derive from local real-hardware evidence above.",
+  "files": {
+    "docs/wiring/expansion_breadboard/README.md": {
+      "sha256": "76168edc79292e478eb917a8ce84de3508e802c2160b4961fc4aa4a4f88ff697",
+      "bytes": 9738
+    },
+    "docs/wiring/expansion_breadboard/pin_plan.json": {
+      "sha256": "9b54c876ccb1b7759b1eae7d8644d872d06981351a06f6690cb9918d75a09fcf",
+      "bytes": 6067
+    },
+    "docs/wiring/expansion_breadboard/test_record.csv": {
+      "sha256": "0faa52dca148af15eba277def3face92b5247cfe678d63af592b4e9a3874575a",
+      "bytes": 862
+    },
+    "docs/wiring/expansion_breadboard/planning_verification_before_hardware.json": {
+      "sha256": "f66682097287879704679e417aa7ef091ab02e4153785ce4ea1a6cdf03a928da",
+      "bytes": 3245
+    },
+    "examples/expansion_breadboard/hardware_tests_README.md": {
+      "sha256": "a739a43b10278a50541373a2a118b12611d79528e974426fd77088de6ddb420d",
+      "bytes": 2306
+    },
+    "examples/expansion_breadboard/README.md": {
+      "sha256": "7e6d29372252862f9cbd77f2597fc06c83be922e2d3599694d8e74002bf87ad9",
+      "bytes": 3098
+    },
+    "examples/expansion_breadboard/reports/verification.json": {
+      "sha256": "85f5ad726a80df396e4923e2a3496d1e09d17bb15c6d1bb33804d21232759713",
+      "bytes": 2855
+    }
+  }
+}

@@ -1,0 +1,368 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+I (24) boot: ESP-IDF v5.5.1 2nd stage bootloader
+I (25) boot: compile time Oct 31 2026 10:54:17
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (28) boot: efuse block revision: v1.3
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00800000
+I (76) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=137788h (1275784) map
+I (311) esp_image: segment 1: paddr=001477b0 vaddr=3fc95000 size=033e0h ( 13280) load
+I (314) esp_image: segment 2: paddr=0014ab98 vaddr=40374000 size=05480h ( 21632) load
+I (320) esp_image: segment 3: paddr=00150020 vaddr=42000020 size=3c594h (247188) map
+I (366) esp_image: segment 4: paddr=0018c5bc vaddr=40379480 size=0babch ( 47804) load
+I (377) esp_image: segment 5: paddr=00198080 vaddr=50000000 size=00020h (    32) load
+I (384) boot: Loaded app from partition at offset 0x10000
+I (384) boot: Disabling RNG early entropy source...
+I (395) octal_psram: vendor id    : 0x0d (AP)
+I (395) octal_psram: dev id       : 0x02 (generation 3)
+I (395) octal_psram: density      : 0x03 (64 Mbit)
+I (397) octal_psram: good-die     : 0x01 (Pass)
+I (401) octal_psram: Latency      : 0x01 (Fixed)
+I (406) octal_psram: VCC          : 0x01 (3V)
+I (410) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (415) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (420) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (424) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (429) octal_psram: DriveStrength: 0x00 (1/1)
+I (434) MSPI Timing: PSRAM timing tuning index: 5
+I (438) esp_psram: Found 8MB PSRAM device
+I (442) esp_psram: Speed: 80MHz
+I (445) cpu_start: Multicore app
+I (880) esp_psram: SPI SRAM memory test OK
+I (889) cpu_start: Pro cpu start user code
+I (889) cpu_start: cpu freq: 160000000 Hz
+I (889) app_init: Application information:
+I (889) app_init: Project name:     esp32s3_vl53l0x_servo
+I (894) app_init: App version:      6e9bb70-dirty
+I (899) app_init: Compile time:     Oct 31 2026 10:54:11
+I (904) app_init: ELF file SHA256:  2723c7bf9...
+I (908) app_init: ESP-IDF:          v5.5.1
+I (912) efuse_init: Min chip rev:     v0.0
+I (916) efuse_init: Max chip rev:     v0.99 
+I (920) efuse_init: Chip rev:         v0.2
+I (924) heap_init: Initializing. RAM available for dynamic allocation:
+I (930) heap_init: At 3FC994E0 len 00050230 (320 KiB): RAM
+I (935) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (940) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (945) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (951) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (958) spi_flash: detected chip: generic
+I (961) spi_flash: flash io: dio
+I (964) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (970) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (977) main_task: Started on CPU0
+I (987) main_task: Calling app_main()
+I (987) TOF_BLOWER_LCD: Relay ready: GPIO7, high-level trigger, initial state OFF
+I (987) TOF_BLOWER_LCD: Motor relay ready: GPIO2, active-high NPN drive, K2 LOW trigger, initial state OFF
+I (997) EXPANSION_SENSORS: Diagnostics: DHT11 GPIO42; water GPIO1 ADC1_CH0; no servo PWM
+I (1007) EXPANSION_SENSORS: Existing HC-SR04/ToF/LCD and relay conditions retained; diagnostics do not control loads
+I (1797) LCD_DISPLAY: ILI9486 dashboard ready: 480x320, rotated 180 degrees; LVGL 8.4.0; core 1
+I (1797) LCD_DISPLAY: LVGL draw buffers: 2 x 38400 bytes, 40 rows, internal DRAM; free internal: 275688; PSRAM: 8386196
+I (1807) TOF_BLOWER_LCD: HC-SR04 ready: TRIG GPIO5, ECHO GPIO6
+I (1827) TOF_BLOWER_LCD: TOF 1 detected at I2C address 0x29
+I (1977) TOF_BLOWER_LCD: TOF 2 detected at I2C address 0x29
+I (2367) TOF_BLOWER_LCD: TOF thresholds: both less than 101 mm
+I (2367) TOF_BLOWER_LCD: HC-SR04 threshold: less than 65 mm
+I (2367) TOF_BLOWER_LCD: Start requires all three sensors for 3 consecutive cycles
+I (2377) TOF_BLOWER_LCD: Stop is immediate when any sensor clears or becomes invalid
+I (2467) TOF_BLOWER_LCD: TOF1=84 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (2597) TOF_BLOWER_LCD: TOF1=73 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (2727) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (2857) TOF_BLOWER_LCD: TOF1=74 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (2987) TOF_BLOWER_LCD: TOF1=71 mm TOF2=69 mm HC=99 mm | Relay=OFF
+I (3027) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (3027) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (3117) TOF_BLOWER_LCD: TOF1=57 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (3247) TOF_BLOWER_LCD: TOF1=67 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (3377) TOF_BLOWER_LCD: TOF1=71 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (3507) TOF_BLOWER_LCD: TOF1=81 mm TOF2=69 mm HC=101 mm | Relay=OFF
+I (3637) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (3767) TOF_BLOWER_LCD: TOF1=62 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (3897) TOF_BLOWER_LCD: TOF1=73 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (4027) TOF_BLOWER_LCD: TOF1=83 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (4157) TOF_BLOWER_LCD: TOF1=75 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (4287) TOF_BLOWER_LCD: TOF1=69 mm TOF2=63 mm HC=100 mm | Relay=OFF
+I (4417) TOF_BLOWER_LCD: TOF1=67 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (4547) TOF_BLOWER_LCD: TOF1=93 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (4677) TOF_BLOWER_LCD: TOF1=65 mm TOF2=67 mm HC=101 mm | Relay=OFF
+I (4807) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=95 mm | Relay=OFF
+I (4937) TOF_BLOWER_LCD: TOF1=63 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (5057) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (5057) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (5067) TOF_BLOWER_LCD: TOF1=81 mm TOF2=66 mm HC=101 mm | Relay=OFF
+I (5197) TOF_BLOWER_LCD: TOF1=63 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (5327) TOF_BLOWER_LCD: TOF1=79 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (5457) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (5587) TOF_BLOWER_LCD: TOF1=75 mm TOF2=71 mm HC=109 mm | Relay=OFF
+I (5717) TOF_BLOWER_LCD: TOF1=74 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (5847) TOF_BLOWER_LCD: TOF1=67 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (5977) TOF_BLOWER_LCD: TOF1=72 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (6107) TOF_BLOWER_LCD: TOF1=70 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (6237) TOF_BLOWER_LCD: TOF1=67 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (6367) TOF_BLOWER_LCD: TOF1=69 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (6497) TOF_BLOWER_LCD: TOF1=80 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (6627) TOF_BLOWER_LCD: TOF1=79 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (6757) TOF_BLOWER_LCD: TOF1=79 mm TOF2=69 mm HC=104 mm | Relay=OFF
+I (6887) TOF_BLOWER_LCD: TOF1=76 mm TOF2=62 mm HC=109 mm | Relay=OFF
+I (7017) TOF_BLOWER_LCD: TOF1=65 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (7087) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (7087) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (7147) TOF_BLOWER_LCD: TOF1=72 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (7277) TOF_BLOWER_LCD: TOF1=77 mm TOF2=64 mm HC=109 mm | Relay=OFF
+I (7407) TOF_BLOWER_LCD: TOF1=68 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (7537) TOF_BLOWER_LCD: TOF1=68 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (7667) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (7797) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (7927) TOF_BLOWER_LCD: TOF1=64 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (8057) TOF_BLOWER_LCD: TOF1=75 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (8187) TOF_BLOWER_LCD: TOF1=69 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (8317) TOF_BLOWER_LCD: TOF1=65 mm TOF2=73 mm HC=109 mm | Relay=OFF
+I (8447) TOF_BLOWER_LCD: TOF1=71 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (8577) TOF_BLOWER_LCD: TOF1=73 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (8707) TOF_BLOWER_LCD: TOF1=68 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (8837) TOF_BLOWER_LCD: TOF1=68 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (8967) TOF_BLOWER_LCD: TOF1=65 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (9097) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (9117) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (9117) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (9227) TOF_BLOWER_LCD: TOF1=71 mm TOF2=65 mm HC=108 mm | Relay=OFF
+I (9357) TOF_BLOWER_LCD: TOF1=74 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (9487) TOF_BLOWER_LCD: TOF1=71 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (9617) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (9747) TOF_BLOWER_LCD: TOF1=85 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (9877) TOF_BLOWER_LCD: TOF1=83 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (10007) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=108 mm | Relay=OFF
+I (10137) TOF_BLOWER_LCD: TOF1=70 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (10267) TOF_BLOWER_LCD: TOF1=77 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (10397) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (10527) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (10657) TOF_BLOWER_LCD: TOF1=64 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (10787) TOF_BLOWER_LCD: TOF1=71 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (10917) TOF_BLOWER_LCD: TOF1=81 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (11047) TOF_BLOWER_LCD: TOF1=77 mm TOF2=66 mm HC=108 mm | Relay=OFF
+I (11147) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (11147) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (11177) TOF_BLOWER_LCD: TOF1=70 mm TOF2=71 mm HC=98 mm | Relay=OFF
+I (11307) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (11437) TOF_BLOWER_LCD: TOF1=77 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (11567) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (11697) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (11827) TOF_BLOWER_LCD: TOF1=71 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (11957) TOF_BLOWER_LCD: TOF1=67 mm TOF2=64 mm HC=100 mm | Relay=OFF
+I (12087) TOF_BLOWER_LCD: TOF1=77 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (12217) TOF_BLOWER_LCD: TOF1=71 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (12347) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (12477) TOF_BLOWER_LCD: TOF1=72 mm TOF2=67 mm HC=103 mm | Relay=OFF
+I (12607) TOF_BLOWER_LCD: TOF1=77 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (12737) TOF_BLOWER_LCD: TOF1=70 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (12867) TOF_BLOWER_LCD: TOF1=78 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (12997) TOF_BLOWER_LCD: TOF1=65 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (13127) TOF_BLOWER_LCD: TOF1=81 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (13177) EXPANSION_SENSORS: WATER: raw_mean=2/4095 range=0..45 calibrated=1 mV
+I (13177) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (13257) TOF_BLOWER_LCD: TOF1=78 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (13387) TOF_BLOWER_LCD: TOF1=74 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (13517) TOF_BLOWER_LCD: TOF1=77 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (13647) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (13777) TOF_BLOWER_LCD: TOF1=74 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (13907) TOF_BLOWER_LCD: TOF1=80 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (14037) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (14167) TOF_BLOWER_LCD: TOF1=79 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (14297) TOF_BLOWER_LCD: TOF1=75 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (14427) TOF_BLOWER_LCD: TOF1=67 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (14557) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (14687) TOF_BLOWER_LCD: TOF1=67 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (14817) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (14947) TOF_BLOWER_LCD: TOF1=78 mm TOF2=68 mm HC=96 mm | Relay=OFF
+I (15077) TOF_BLOWER_LCD: TOF1=73 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (15207) TOF_BLOWER_LCD: TOF1=85 mm TOF2=71 mm HC=101 mm | Relay=OFF
+I (15207) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (15207) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (15337) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (15467) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=104 mm | Relay=OFF
+I (15597) TOF_BLOWER_LCD: TOF1=72 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (15727) TOF_BLOWER_LCD: TOF1=72 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (15857) TOF_BLOWER_LCD: TOF1=65 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (15987) TOF_BLOWER_LCD: TOF1=74 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (16117) TOF_BLOWER_LCD: TOF1=72 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (16247) TOF_BLOWER_LCD: TOF1=74 mm TOF2=68 mm HC=104 mm | Relay=OFF
+I (16377) TOF_BLOWER_LCD: TOF1=79 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (16507) TOF_BLOWER_LCD: TOF1=70 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (16637) TOF_BLOWER_LCD: TOF1=62 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (16767) TOF_BLOWER_LCD: TOF1=69 mm TOF2=71 mm HC=100 mm | Relay=OFF
+I (16897) TOF_BLOWER_LCD: TOF1=68 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (17027) TOF_BLOWER_LCD: TOF1=73 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (17157) TOF_BLOWER_LCD: TOF1=77 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (17237) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (17237) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (17287) TOF_BLOWER_LCD: TOF1=73 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (17417) TOF_BLOWER_LCD: TOF1=82 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (17547) TOF_BLOWER_LCD: TOF1=80 mm TOF2=65 mm HC=108 mm | Relay=OFF
+I (17677) TOF_BLOWER_LCD: TOF1=77 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (17807) TOF_BLOWER_LCD: TOF1=76 mm TOF2=70 mm HC=104 mm | Relay=OFF
+I (17937) TOF_BLOWER_LCD: TOF1=80 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (18067) TOF_BLOWER_LCD: TOF1=79 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (18197) TOF_BLOWER_LCD: TOF1=75 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (18327) TOF_BLOWER_LCD: TOF1=59 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (18457) TOF_BLOWER_LCD: TOF1=70 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (18587) TOF_BLOWER_LCD: TOF1=64 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (18717) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (18847) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (18977) TOF_BLOWER_LCD: TOF1=71 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (19107) TOF_BLOWER_LCD: TOF1=85 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (19237) TOF_BLOWER_LCD: TOF1=71 mm TOF2=70 mm HC=108 mm | Relay=OFF
+I (19267) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (19267) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (19367) TOF_BLOWER_LCD: TOF1=91 mm TOF2=67 mm HC=108 mm | Relay=OFF
+I (19497) TOF_BLOWER_LCD: TOF1=70 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (19627) TOF_BLOWER_LCD: TOF1=74 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (19757) TOF_BLOWER_LCD: TOF1=71 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (19887) TOF_BLOWER_LCD: TOF1=81 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (20017) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (20147) TOF_BLOWER_LCD: TOF1=76 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (20277) TOF_BLOWER_LCD: TOF1=80 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (20407) TOF_BLOWER_LCD: TOF1=69 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (20537) TOF_BLOWER_LCD: TOF1=63 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (20667) TOF_BLOWER_LCD: TOF1=77 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (20797) TOF_BLOWER_LCD: TOF1=72 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (20927) TOF_BLOWER_LCD: TOF1=66 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (21057) TOF_BLOWER_LCD: TOF1=73 mm TOF2=70 mm HC=100 mm | Relay=OFF
+I (21187) TOF_BLOWER_LCD: TOF1=71 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (21297) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (21297) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (21317) TOF_BLOWER_LCD: TOF1=65 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (21447) TOF_BLOWER_LCD: TOF1=61 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (21577) TOF_BLOWER_LCD: TOF1=65 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (21707) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (21837) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (21967) TOF_BLOWER_LCD: TOF1=70 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (22097) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (22227) TOF_BLOWER_LCD: TOF1=68 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (22357) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (22487) TOF_BLOWER_LCD: TOF1=73 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (22617) TOF_BLOWER_LCD: TOF1=74 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (22747) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (22877) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (23007) TOF_BLOWER_LCD: TOF1=75 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (23137) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (23267) TOF_BLOWER_LCD: TOF1=63 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (23327) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (23327) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (23397) TOF_BLOWER_LCD: TOF1=76 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (23527) TOF_BLOWER_LCD: TOF1=62 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (23657) TOF_BLOWER_LCD: TOF1=68 mm TOF2=64 mm HC=100 mm | Relay=OFF
+I (23787) TOF_BLOWER_LCD: TOF1=77 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (23917) TOF_BLOWER_LCD: TOF1=64 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (24047) TOF_BLOWER_LCD: TOF1=74 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (24177) TOF_BLOWER_LCD: TOF1=69 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (24307) TOF_BLOWER_LCD: TOF1=76 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (24437) TOF_BLOWER_LCD: TOF1=71 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (24567) TOF_BLOWER_LCD: TOF1=81 mm TOF2=70 mm HC=100 mm | Relay=OFF
+I (24697) TOF_BLOWER_LCD: TOF1=85 mm TOF2=70 mm HC=100 mm | Relay=OFF
+I (24827) TOF_BLOWER_LCD: TOF1=65 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (24957) TOF_BLOWER_LCD: TOF1=81 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (25087) TOF_BLOWER_LCD: TOF1=78 mm TOF2=70 mm HC=100 mm | Relay=OFF
+I (25217) TOF_BLOWER_LCD: TOF1=70 mm TOF2=64 mm HC=100 mm | Relay=OFF
+I (25347) TOF_BLOWER_LCD: TOF1=79 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (25357) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (25357) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (25477) TOF_BLOWER_LCD: TOF1=64 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (25607) TOF_BLOWER_LCD: TOF1=73 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (25737) TOF_BLOWER_LCD: TOF1=71 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (25867) TOF_BLOWER_LCD: TOF1=65 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (25997) TOF_BLOWER_LCD: TOF1=80 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (26127) TOF_BLOWER_LCD: TOF1=69 mm TOF2=66 mm HC=101 mm | Relay=OFF
+I (26257) TOF_BLOWER_LCD: TOF1=68 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (26387) TOF_BLOWER_LCD: TOF1=56 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (26517) TOF_BLOWER_LCD: TOF1=68 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (26647) TOF_BLOWER_LCD: TOF1=66 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (26777) TOF_BLOWER_LCD: TOF1=55 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (26907) TOF_BLOWER_LCD: TOF1=67 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (27037) TOF_BLOWER_LCD: TOF1=68 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (27167) TOF_BLOWER_LCD: TOF1=69 mm TOF2=71 mm HC=109 mm | Relay=OFF
+I (27297) TOF_BLOWER_LCD: TOF1=75 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (27387) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (27387) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (27427) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (27557) TOF_BLOWER_LCD: TOF1=81 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (27687) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (27817) TOF_BLOWER_LCD: TOF1=64 mm TOF2=70 mm HC=109 mm | Relay=OFF
+I (27947) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (28077) TOF_BLOWER_LCD: TOF1=73 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (28207) TOF_BLOWER_LCD: TOF1=64 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (28337) TOF_BLOWER_LCD: TOF1=74 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (28467) TOF_BLOWER_LCD: TOF1=66 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (28597) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (28727) TOF_BLOWER_LCD: TOF1=69 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (28857) TOF_BLOWER_LCD: TOF1=75 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (28987) TOF_BLOWER_LCD: TOF1=74 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (29117) TOF_BLOWER_LCD: TOF1=75 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (29247) TOF_BLOWER_LCD: TOF1=75 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (29377) TOF_BLOWER_LCD: TOF1=78 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (29417) EXPANSION_SENSORS: WATER: raw_mean=1/4095 range=0..29 calibrated=0 mV
+I (29417) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (29507) TOF_BLOWER_LCD: TOF1=68 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (29637) TOF_BLOWER_LCD: TOF1=70 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (29767) TOF_BLOWER_LCD: TOF1=64 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (29897) TOF_BLOWER_LCD: TOF1=66 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (30027) TOF_BLOWER_LCD: TOF1=70 mm TOF2=71 mm HC=109 mm | Relay=OFF
+I (30157) TOF_BLOWER_LCD: TOF1=77 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (30287) TOF_BLOWER_LCD: TOF1=65 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (30417) TOF_BLOWER_LCD: TOF1=70 mm TOF2=70 mm HC=109 mm | Relay=OFF
+I (30547) TOF_BLOWER_LCD: TOF1=68 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (30677) TOF_BLOWER_LCD: TOF1=70 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (30807) TOF_BLOWER_LCD: TOF1=74 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (30937) TOF_BLOWER_LCD: TOF1=73 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (31067) TOF_BLOWER_LCD: TOF1=84 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (31197) TOF_BLOWER_LCD: TOF1=73 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (31327) TOF_BLOWER_LCD: TOF1=80 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (31447) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (31447) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (31457) TOF_BLOWER_LCD: TOF1=76 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (31587) TOF_BLOWER_LCD: TOF1=72 mm TOF2=68 mm HC=100 mm | Relay=OFF
+I (31717) TOF_BLOWER_LCD: TOF1=67 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (31847) TOF_BLOWER_LCD: TOF1=65 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (31977) TOF_BLOWER_LCD: TOF1=77 mm TOF2=67 mm HC=95 mm | Relay=OFF
+I (32107) TOF_BLOWER_LCD: TOF1=67 mm TOF2=65 mm HC=109 mm | Relay=OFF
+I (32237) TOF_BLOWER_LCD: TOF1=76 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (32367) TOF_BLOWER_LCD: TOF1=77 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (32497) TOF_BLOWER_LCD: TOF1=75 mm TOF2=71 mm HC=100 mm | Relay=OFF
+I (32627) TOF_BLOWER_LCD: TOF1=78 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (32757) TOF_BLOWER_LCD: TOF1=70 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (32887) TOF_BLOWER_LCD: TOF1=76 mm TOF2=67 mm HC=99 mm | Relay=OFF
+I (33017) TOF_BLOWER_LCD: TOF1=74 mm TOF2=70 mm HC=100 mm | Relay=OFF
+I (33147) TOF_BLOWER_LCD: TOF1=72 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (33277) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=101 mm | Relay=OFF
+I (33407) TOF_BLOWER_LCD: TOF1=69 mm TOF2=67 mm HC=109 mm | Relay=OFF
+I (33477) EXPANSION_SENSORS: WATER: raw_mean=0/4095 range=0..0 calibrated=0 mV
+I (33477) EXPANSION_SENSORS: DHT11 VALID: temperature=27.6 C humidity=79.0 %RH
+I (33537) TOF_BLOWER_LCD: TOF1=71 mm TOF2=64 mm HC=109 mm | Relay=OFF
+I (33667) TOF_BLOWER_LCD: TOF1=73 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (33797) TOF_BLOWER_LCD: TOF1=79 mm TOF2=67 mm HC=100 mm | Relay=OFF
+I (33927) TOF_BLOWER_LCD: TOF1=67 mm TOF2=68 mm HC=109 mm | Relay=OFF
+I (34057) TOF_BLOWER_LCD: TOF1=73 mm TOF2=69 mm HC=109 mm | Relay=OFF
+I (34187) TOF_BLOWER_LCD: TOF1=79 mm TOF2=66 mm HC=109 mm | Relay=OFF
+I (34317) TOF_BLOWER_LCD: TOF1=76 mm TOF2=64 mm HC=100 mm | Relay=OFF
+I (34447) TOF_BLOWER_LCD: TOF1=74 mm TOF2=65 mm HC=100 mm | Relay=OFF
+I (34577) TOF_BLOWER_LCD: TOF1=81 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (34707) TOF_BLOWER_LCD: TOF1=70 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I (34837) TOF_BLOWER_LCD: TOF1=78 mm TOF2=69 mm HC=100 mm | Relay=OFF
+I (34967) TOF_BLOWER_LCD: TOF1=71 mm TOF2=66 mm HC=100 mm | Relay=OFF
+I

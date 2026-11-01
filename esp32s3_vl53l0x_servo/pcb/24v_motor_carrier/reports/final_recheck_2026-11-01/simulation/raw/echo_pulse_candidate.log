@@ -1,0 +1,25 @@
+Note: can't find the initialization file spinit.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: echo_pulse_candidate
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+echo                                         0
+gpio                                         0
+vecho#branch                                 0
+
+
+No. of Data Rows : 6049
+
+The file "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/charts/ngspice_echo_pulse_candidate.svg" has the Scalable Vector Graphics format.
+ngspice-42 done

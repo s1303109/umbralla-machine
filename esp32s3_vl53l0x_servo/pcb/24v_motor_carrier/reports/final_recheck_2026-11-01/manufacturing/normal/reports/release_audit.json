@@ -1,0 +1,307 @@
+{
+  "status": "passed_for_bare_pcb_prototype_only",
+  "scope": "Bare-PCB prototype manufacturing data only; not functionally tested",
+  "commands": [
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "version"
+      ],
+      "returncode": 0,
+      "log": "version.log"
+    },
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/reports/erc.json",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_sch"
+      ],
+      "returncode": 0,
+      "log": "erc.log"
+    },
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "sch",
+        "export",
+        "netlist",
+        "--format",
+        "kicadxml",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/reports/netlist.xml",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_sch"
+      ],
+      "returncode": 0,
+      "log": "netlist.log"
+    },
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "pcb",
+        "drc",
+        "--refill-zones",
+        "--save-board",
+        "--schematic-parity",
+        "--all-track-errors",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/reports/drc.json",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_pcb"
+      ],
+      "returncode": 0,
+      "log": "drc.log"
+    },
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "pcb",
+        "export",
+        "gerbers",
+        "--layers",
+        "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+        "--subtract-soldermask",
+        "--check-zones",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/gerber_drill/",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_pcb"
+      ],
+      "returncode": 0,
+      "log": "gerbers.log"
+    },
+    {
+      "command": [
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/kicad-cli",
+        "pcb",
+        "export",
+        "drill",
+        "--format",
+        "excellon",
+        "--excellon-units",
+        "mm",
+        "--excellon-zeros-format",
+        "decimal",
+        "--excellon-separate-th",
+        "--generate-map",
+        "--map-format",
+        "pdf",
+        "--generate-report",
+        "--report-path",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/reports/drill_report.txt",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/gerber_drill/",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/source_snapshot/esp32s3_24v_carrier.kicad_pcb"
+      ],
+      "returncode": 0,
+      "log": "drill.log"
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "checks": {
+    "refill_preserved_copper_tracks_pads_holes_outline": true,
+    "seven_required_gerber_layers": true,
+    "outline_single_closed_loop_matches_pcb": true,
+    "copper_coordinate_extents_within_board": true,
+    "all_drill_coordinates_diameters_and_plating_match_pcb": true,
+    "separate_pth_npth_no_npth_in_plated_file": true,
+    "working_source_unchanged_during_release": true
+  },
+  "input_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+    "esp32s3_24v_carrier.kicad_sch": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+    "esp32s3_24v_carrier.kicad_pro": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+    "fp-lib-table": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+    "sym-lib-table": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+    "CarrierDraft.kicad_sym": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7",
+    "CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
+    "CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+    "CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+    "CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+    "CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+    "CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+    "CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+    "CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+    "CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd",
+    "CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445",
+    "CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d",
+    "CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+    "CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+    "CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+    "CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+    "CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+  },
+  "kicad_cli_version": "10.0.8",
+  "configured_drc_exclusions": [],
+  "configured_erc_exclusions": [],
+  "configured_ignored_drc_rules": [
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch",
+    "missing_courtyard",
+    "npth_inside_courtyard",
+    "pth_inside_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries"
+  ],
+  "configured_ignored_erc_rules": [
+    "footprint_filter",
+    "four_way_junction",
+    "simulation_model_issue",
+    "single_global_label"
+  ],
+  "erc_counts": {},
+  "drc_counts": {},
+  "unconnected_count": 0,
+  "schematic_parity_count": 0,
+  "filled_source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "gerbers": {
+    "F.Cu": {
+      "bbox_mm": [
+        94.294,
+        -125.631,
+        173.034,
+        -57.813
+      ],
+      "coordinate_records": 613,
+      "flashes": 179,
+      "bytes": 22210,
+      "file": "esp32s3_24v_carrier-F_Cu.gtl"
+    },
+    "B.Cu": {
+      "bbox_mm": [
+        86.9245,
+        -131.9845,
+        177.8635,
+        -56.2855
+      ],
+      "coordinate_records": 7630,
+      "flashes": 179,
+      "bytes": 201272,
+      "file": "esp32s3_24v_carrier-B_Cu.gbl"
+    },
+    "F.Mask": {
+      "bbox_mm": [
+        89.214,
+        -129.695,
+        175.574,
+        -58.575
+      ],
+      "coordinate_records": 125,
+      "flashes": 125,
+      "bytes": 4507,
+      "file": "esp32s3_24v_carrier-F_Mask.gts"
+    },
+    "B.Mask": {
+      "bbox_mm": [
+        89.214,
+        -129.695,
+        175.574,
+        -58.575
+      ],
+      "coordinate_records": 125,
+      "flashes": 125,
+      "bytes": 4507,
+      "file": "esp32s3_24v_carrier-B_Mask.gbs"
+    },
+    "F.Silkscreen": {
+      "bbox_mm": [
+        89.214,
+        -130.149819,
+        175.574,
+        -57.809818
+      ],
+      "coordinate_records": 3129,
+      "flashes": 125,
+      "bytes": 81453,
+      "file": "esp32s3_24v_carrier-F_Silkscreen.gto"
+    },
+    "B.Silkscreen": {
+      "bbox_mm": [
+        89.214,
+        -129.695,
+        175.574,
+        -58.575
+      ],
+      "coordinate_records": 125,
+      "flashes": 125,
+      "bytes": 4517,
+      "file": "esp32s3_24v_carrier-B_Silkscreen.gbo"
+    },
+    "Edge.Cuts": {
+      "bbox_mm": [
+        86.674,
+        -132.235,
+        178.114,
+        -56.035
+      ],
+      "coordinate_records": 16,
+      "flashes": 0,
+      "bytes": 940,
+      "file": "esp32s3_24v_carrier-Edge_Cuts.gm1"
+    }
+  },
+  "drill_coordinate_precision_mm": 0.001,
+  "maximum_source_quantization_mm": 9.999999974752427e-07,
+  "drill_files": [
+    {
+      "file": "esp32s3_24v_carrier-NPTH.drl",
+      "tools_mm": {
+        "1": 2.7
+      },
+      "hit_count": 3
+    },
+    {
+      "file": "esp32s3_24v_carrier-PTH.drl",
+      "tools_mm": {
+        "1": 0.3,
+        "2": 0.8,
+        "3": 1.0,
+        "4": 1.1,
+        "5": 1.6
+      },
+      "hit_count": 179
+    }
+  ],
+  "drill_counts": {
+    "plated": 179,
+    "nonplated": 3,
+    "total": 182
+  },
+  "board": {
+    "size_mm": [
+      91.44,
+      76.2
+    ],
+    "layers": 2,
+    "thickness_mm": 1.6
+  },
+  "manufacturing_files": {
+    "gerber_drill/esp32s3_24v_carrier-B_Cu.gbl": "2f0c245c8a6ef1107c81715fb1640e844d64deedd7e82a50c28b1c28abd78350",
+    "gerber_drill/esp32s3_24v_carrier-B_Mask.gbs": "6db80a15e77b9332e0eac6bd1388e459f09ed955d7da224669418726f4a7fe7a",
+    "gerber_drill/esp32s3_24v_carrier-B_Silkscreen.gbo": "ed1495907f82722180b033c9f208e5214db140a91f957836de9c1c65cc99e891",
+    "gerber_drill/esp32s3_24v_carrier-Edge_Cuts.gm1": "93c54fd6af0e7481861e7702be3477c4dd3a23ab8b108f51fb5273e67b522cae",
+    "gerber_drill/esp32s3_24v_carrier-F_Cu.gtl": "f6a37ffc041fa774c43a73801f467867ef3c94c15ec6fb14a971008f17173f0c",
+    "gerber_drill/esp32s3_24v_carrier-F_Mask.gts": "484122e8cdae0aef5460dd1d9f0d9e737ec93d1a8622f584efb17ce0b2e76028",
+    "gerber_drill/esp32s3_24v_carrier-F_Silkscreen.gto": "56ce835159e49e0d1210ed6126016eb024fdbbcc696dec246b17bbb2c86ba98c",
+    "gerber_drill/esp32s3_24v_carrier-NPTH-drl_map.pdf": "6aec2b6cc8fff9f65bdabfbc09e4ac9cae91b20dfeb8f9daac5e8ae99d81e52c",
+    "gerber_drill/esp32s3_24v_carrier-NPTH.drl": "76d78ff12be31a90fc85099ae1f72fa34cf4e3edf16aa39f954a42edaef3737b",
+    "gerber_drill/esp32s3_24v_carrier-PTH-drl_map.pdf": "c5cb06aafbfd69ee0afa493db0f1bf8adfa6e3dee264936ed86e353864285803",
+    "gerber_drill/esp32s3_24v_carrier-PTH.drl": "2f239a18a31f3800f76b0c0e6ddc608344d629277bd8b02315a95b49cbc8ac74",
+    "gerber_drill/esp32s3_24v_carrier-job.gbrjob": "93d35865f3f9d399576c5f801a85a9cff1fb8688306a928bb5b89bfc42b500d9"
+  },
+  "archive": {
+    "file": "ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+    "bytes": 92938,
+    "sha256": "381431cba7da73dd189af9e14257f9ae62045ffc1a45a95c405c07f0fbc3a0d6",
+    "crc_check": "passed"
+  }
+}

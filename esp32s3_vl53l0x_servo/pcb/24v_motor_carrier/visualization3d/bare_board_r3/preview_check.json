@@ -1,0 +1,36 @@
+{
+  "status": "BLENDER_CYCLES_BARE_R3_RENDER_COMPLETE",
+  "preview": true,
+  "blender_version": "4.5.15 LTS",
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_archive_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+  "nominal_board_mm": [
+    91.44,
+    76.2,
+    1.6
+  ],
+  "source_geometry_meshes": 7,
+  "hole_counts": {
+    "component_PTH": 122,
+    "via_PTH": 57,
+    "NPTH": 3,
+    "total": 182
+  },
+  "wall_material_verification": {
+    "plated_hole_wall_groups": 179,
+    "NPTH_wall_groups": 3
+  },
+  "via_tent_membranes": 114,
+  "mounted_components": 0,
+  "external_equipment": 0,
+  "native_silk_faces": 14161,
+  "resolution_px": [
+    1440,
+    1080
+  ],
+  "samples": 32,
+  "elapsed_seconds": 23.1,
+  "render_file": "r3_bare_board_preview.png",
+  "render_sha256": "44103d558a1cf67328257ba5afd71cad1691865bd74446d6fc993276f26b5651",
+  "manufacturing_source_unchanged": true
+}

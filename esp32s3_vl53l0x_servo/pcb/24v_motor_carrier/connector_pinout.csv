@@ -1,7 +1,7 @@
 ﻿Reference,Pad,Signal,ModuleLabel,HardwareStatus
-J1,1,+5V_IN,+5V,project-defined pin order; terminal model/current rating pending
-J1,2,GND,COM,project-defined pin order; terminal model/current rating pending
-J1,3,+24V,+24V,project-defined pin order; terminal model/current rating pending
+J1,1,+5V_IN,+5V,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J1,2,GND,COM,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J1,3,+24V,+24V,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
 JP1,1,+5V_IN,,remove before USB-powered operation; no automatic power ORing is claimed
 JP1,2,+5V_ESP,,remove before USB-powered operation; no automatic power ORing is claimed
 J2,1,GND,,project-defined cable header; NOT native shield physical pin order; pin16 NC
@@ -30,12 +30,12 @@ J4,1,TOF2_VIN,VIN,logical interface order only; no XSHUT control configured
 J4,2,GND,GND,logical interface order only; no XSHUT control configured
 J4,3,TOF2_SCL,SCL,logical interface order only; no XSHUT control configured
 J4,4,TOF2_SDA,SDA,logical interface order only; no XSHUT control configured
-JP2,1,3V3,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
-JP2,2,TOF1_VIN,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
-JP2,3,+5V_ESP,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
-JP3,1,3V3,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
-JP3,2,TOF2_VIN,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
-JP3,3,+5V_ESP,,VIN and I2C pull-up levels unverified; choose rail only after actual module check
+JP2,1,3V3,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP2,2,TOF1_VIN,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP2,3,+5V_ESP,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP3,1,3V3,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP3,2,TOF2_VIN,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP3,3,+5V_ESP,,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
 J5,1,+5V_ESP,VCC,project-defined header; cable to actual silk labels
 J5,2,HC_TRIG,TRIG,project-defined header; cable to actual silk labels
 J5,3,HC_ECHO_5V,ECHO,project-defined header; cable to actual silk labels
@@ -46,7 +46,19 @@ J6,3,K1_IN_H,IN_H,no mains contact pads on carrier; actual relay module H trigge
 J7,1,+5V_ESP,VCC,actual IN sink current and VIH/VIL pending; intended Q2 collector total <=10mA
 J7,2,GND,GND,actual IN sink current and VIH/VIL pending; intended Q2 collector total <=10mA
 J7,3,K2_IN_L,IN_LOW,actual IN sink current and VIH/VIL pending; intended Q2 collector total <=10mA
-J8,1,+24V,TO_K2_COM,24V DC only; external NC unused; terminal and relay motor-current ratings pending
-J8,2,MOTOR_SW24,FROM_K2_NO,24V DC only; external NC unused; terminal and relay motor-current ratings pending
-J9,1,MOTOR_SW24,MOTOR+,"JGB37-555 24V/7rpm listing: 0.14A no load,0.65A rated,3A stall; not measured"
-J9,2,GND,MOTOR-,"JGB37-555 24V/7rpm listing: 0.14A no load,0.65A rated,3A stall; not measured"
+J8,1,+24V,TO_K2_COM,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J8,2,MOTOR_SW24,FROM_K2_NO,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J9,1,MOTOR_SW24,MOTOR+,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J9,2,GND,MOTOR-,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J10,1,3V3,VCC_3V3,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J10,2,DHT11_DAT,DAT_GPIO42,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J10,3,GND,GND,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J11,1,WATER_ADC,S_GPIO1_ADC1_CH0,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J11,2,3V3,+_3V3,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J11,3,GND,-_GND,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J12,1,3V3,VIN_3V3,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
+J12,2,GND,GND,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
+J12,3,TOF1_SCL,SCL_GPIO9,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
+J12,4,TOF1_SDA,SDA_GPIO8,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
+J12,5,NC,INT_NC,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
+J12,6,HC_TRIG,XSHUT_GPIO5_HC_EXCLUSIVE,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.

@@ -953,7 +953,7 @@
           )
         )
       )
-      (property "Footprint" "CarrierDraft:Terminal_1x3_P5.08_GENERIC"
+      (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY"
         (at 0 0 0)
         (effects
           (font
@@ -2269,7 +2269,7 @@
           )
         )
       )
-      (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+      (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
         (at 0 0 0)
         (effects
           (font
@@ -2352,7 +2352,7 @@
           )
         )
       )
-      (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+      (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
         (at 0 0 0)
         (effects
           (font
@@ -2832,6 +2832,363 @@
       )
       (symbol "MountingHole_1_1")
     )
+    (symbol "CarrierDraft:Connector_J10"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Value" "DHT11 EXT 3V3"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Connector_J10_0_1"
+        (rectangle
+          (start 0 5.08)
+          (end 15.24 -5.08)
+          (stroke
+            (width .254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Connector_J10_1_1"
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 5.08)
+          (name "VCC_3V3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0.0 0)
+          (length 5.08)
+          (name "DAT_GPIO42"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "CarrierDraft:Connector_J11"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 7.62 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Value" "WATER EXT 3V3"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Connector_J11_0_1"
+        (rectangle
+          (start 0 5.08)
+          (end 15.24 -5.08)
+          (stroke
+            (width .254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Connector_J11_1_1"
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 5.08)
+          (name "S_GPIO1_ADC1_CH0"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 0.0 0)
+          (length 5.08)
+          (name "+_3V3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 5.08)
+          (name "-_GND"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "CarrierDraft:Connector_J12"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 11.43 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Value" "TOF3 FUTURE / NOT WITH HC"
+        (at 0 8.89 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Footprint" "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Connector_J12_0_1"
+        (rectangle
+          (start 0 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width .254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Connector_J12_1_1"
+        (pin passive line
+          (at -5.08 6.35 0)
+          (length 5.08)
+          (name "VIN_3V3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 3.8099999999999996 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 1.2699999999999996 0)
+          (length 5.08)
+          (name "SCL_GPIO9"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -1.2700000000000005 0)
+          (length 5.08)
+          (name "SDA_GPIO8"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -3.8100000000000005 0)
+          (length 5.08)
+          (name "INT_NC"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -6.35 0)
+          (length 5.08)
+          (name "XSHUT_GPIO5_HC_EXCLUSIVE"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+      )
+    )
   )
   (wire
     (pts
@@ -3293,10 +3650,6 @@
     (at 120.65 88.9)
     (uuid 4352a39a-1d7f-56f0-a00a-f45e5b7b601a)
   )
-  (no_connect
-    (at 120.65 91.44)
-    (uuid 9e5e2f4b-7f1e-5903-adb1-655265120a05)
-  )
   (wire
     (pts
       (xy 120.65 93.98)
@@ -3318,10 +3671,6 @@
       (justify left)
     )
     (uuid d191035e-ab8e-59d5-8bfe-7acae7e24cc0)
-  )
-  (no_connect
-    (at 120.65 96.52000000000001)
-    (uuid 06e47b93-a679-5e5a-8485-682faa0203a3)
   )
   (wire
     (pts
@@ -3783,7 +4132,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x3_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY"
       (at 39.37 35.56 0)
       (effects
         (font
@@ -5320,7 +5669,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
       (at 250.19 35.56 0)
       (effects
         (font
@@ -5412,7 +5761,7 @@
         )
       )
     )
-    (property "Footprint" "CarrierDraft:Terminal_1x2_P5.08_GENERIC"
+    (property "Footprint" "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
       (at 299.72 35.56 0)
       (effects
         (font
@@ -5518,7 +5867,7 @@
         )
       )
     )
-    (property "Value" "NPN E/B/C VERIFY PART"
+    (property "Value" "S9014 C331 / EBC VERIFY"
       (at 90.17 182.88 0)
       (effects
         (font
@@ -5981,7 +6330,7 @@
         )
       )
     )
-    (property "Value" "20k"
+    (property "Value" "15k"
       (at 364.49 157.48 0)
       (effects
         (font
@@ -6231,7 +6580,7 @@
       )
     )
   )
-  (text "DRAFT - LOW VOLTAGE DC ONLY - NOT FOR FABRICATION"
+  (text "LOW-VOLTAGE PROTOTYPE R3 - DHT/WATER DEMO TESTED; FULL SYSTEM UNVERIFIED"
     (at 15 12 0)
     (effects
       (font
@@ -6251,7 +6600,7 @@
     )
     (uuid 512878c4-afaf-57f4-b3b9-f828034631fc)
   )
-  (text "A1: 2x22 YD socket; V1.5 pad audit and mechanical fit pending. GPIO1 and PSRAM-reserved GPIO35/36/37 NC."
+  (text "A1: GPIO1=WATER_ADC; GPIO42=DHT11_DAT. Use R3 ADC-compatible firmware; legacy servo PWM firmware is incompatible."
     (at 15 153 0)
     (effects
       (font
@@ -6261,7 +6610,7 @@
     )
     (uuid 533af713-a092-5ef3-9e67-a8b5b2e35756)
   )
-  (text "JP1: remove external 5V link for USB power. JP2/JP3: NO SHUNT until ToF VIN/pull-up voltage verified."
+  (text "JP1: remove external 5V link for USB. JP2/JP3: SHUNT 1-2 = 3V3 per user; verify I2C levels."
     (at 15 260 0)
     (effects
       (font
@@ -6290,5 +6639,477 @@
       (justify left)
     )
     (uuid 2721967a-5da7-575e-89c0-39fb996a901e)
+  )
+  (wire
+    (pts
+      (xy 120.65 91.44)
+      (xy 128.27 91.44)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid ab722f16-5bc3-5496-9943-3f67ec44531a)
+  )
+  (global_label "WATER_ADC"
+    (shape input)
+    (at 128.27 91.44 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify left)
+    )
+    (uuid 76be4e2f-370a-5f1f-af34-f566d9163968)
+  )
+  (wire
+    (pts
+      (xy 120.65 96.52)
+      (xy 128.27 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid e6603aef-d9e1-57ae-9aef-30175b10304c)
+  )
+  (global_label "DHT11_DAT"
+    (shape input)
+    (at 128.27 96.52 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify left)
+    )
+    (uuid 144c2608-e2f2-5232-a7fd-c9ffa95bc715)
+  )
+  (wire
+    (pts
+      (xy 190.5 193.04)
+      (xy 182.88 193.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a4e59158-e9ed-54cf-babe-b682bf97b6ba)
+  )
+  (global_label "3V3"
+    (shape input)
+    (at 182.88 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 43e18096-1dc2-5ec8-bbc8-2ad4cd77bca2)
+  )
+  (wire
+    (pts
+      (xy 190.5 195.58)
+      (xy 182.88 195.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 9ca6feb1-4eaa-55dc-afa0-c1ffa4ad9b21)
+  )
+  (global_label "DHT11_DAT"
+    (shape input)
+    (at 182.88 195.58 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid ad3ff28c-2d94-5694-8431-ca3ef83f5a55)
+  )
+  (wire
+    (pts
+      (xy 190.5 198.12)
+      (xy 182.88 198.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a1f9d040-88f0-5d4e-ac5d-1476f3ccf591)
+  )
+  (global_label "GND"
+    (shape input)
+    (at 182.88 198.12 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid ae830be2-b2d8-5708-b98a-23bc2d93aeea)
+  )
+  (symbol
+    (lib_id "CarrierDraft:Connector_J10")
+    (at 195.58 195.58 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid b87e3731-844d-55b4-ae36-a097e971aacb)
+    (property "Reference" "J10"
+      (at 195.58 185.42000000000002 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "DHT11 EXT 3V3"
+      (at 195.58 187.96 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+      (at 195.58 195.58 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid ad2a2c35-0e8e-53e4-af0d-926435de1c68)
+    )
+    (pin "2"
+      (uuid d628a789-60a1-58c7-b65f-cf97e232ab99)
+    )
+    (pin "3"
+      (uuid 563893bd-1478-5cf0-9675-55047fdce4d9)
+    )
+    (instances
+      (project "esp32s3_24v_carrier"
+        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
+          (reference "J10")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 190.5 227.33)
+      (xy 182.88 227.33)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 58b03eea-32ea-5193-964d-5c675d89674f)
+  )
+  (global_label "WATER_ADC"
+    (shape input)
+    (at 182.88 227.33 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 566c82b6-2211-5821-adaa-79c12666dad1)
+  )
+  (wire
+    (pts
+      (xy 190.5 229.87)
+      (xy 182.88 229.87)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 24257c37-f266-5246-b9cb-b1214fbafcd5)
+  )
+  (global_label "3V3"
+    (shape input)
+    (at 182.88 229.87 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 3f9ace1b-d90b-54b2-8a70-521fe3abae34)
+  )
+  (wire
+    (pts
+      (xy 190.5 232.41)
+      (xy 182.88 232.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 25fb8271-0a36-5394-8247-02bf071eddf0)
+  )
+  (global_label "GND"
+    (shape input)
+    (at 182.88 232.41 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 8bd93ae6-8055-55cf-8ea6-4f0147daac79)
+  )
+  (symbol
+    (lib_id "CarrierDraft:Connector_J11")
+    (at 195.58 229.87 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid a598c056-aa6d-5a5e-8e43-2f3495fdaea1)
+    (property "Reference" "J11"
+      (at 195.58 219.71 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "WATER EXT 3V3"
+      (at 195.58 222.25 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY"
+      (at 195.58 229.87 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid 80e08707-9a3c-5824-90be-d7380da0bc2a)
+    )
+    (pin "2"
+      (uuid c333d329-747d-5995-bc92-0c9e46ccde80)
+    )
+    (pin "3"
+      (uuid fe4bc018-f21e-5ecc-888c-1c718a0368a1)
+    )
+    (instances
+      (project "esp32s3_24v_carrier"
+        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
+          (reference "J11")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 260.35 189.23)
+      (xy 252.73 189.23)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 09bbce92-34b4-5cbe-8ef4-da4df57f5289)
+  )
+  (global_label "3V3"
+    (shape input)
+    (at 252.73 189.23 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 7d4c6f50-875e-558f-96de-19036dc8c9e9)
+  )
+  (wire
+    (pts
+      (xy 260.35 191.77)
+      (xy 252.73 191.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 09646cf2-f724-5f91-b9ab-2faf188ae8e2)
+  )
+  (global_label "GND"
+    (shape input)
+    (at 252.73 191.77 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 218b44de-237c-598c-9341-ede1b3a9419c)
+  )
+  (wire
+    (pts
+      (xy 260.35 194.31)
+      (xy 252.73 194.31)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0a90058b-1e71-5b9e-ad21-6a85330fd84c)
+  )
+  (global_label "TOF1_SCL"
+    (shape input)
+    (at 252.73 194.31 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid e597933d-2c16-51a7-8a21-10132df69568)
+  )
+  (wire
+    (pts
+      (xy 260.35 196.85)
+      (xy 252.73 196.85)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 033ef472-378f-5023-a14d-7e8d705bd7b7)
+  )
+  (global_label "TOF1_SDA"
+    (shape input)
+    (at 252.73 196.85 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid efc06ae0-9ce9-594f-8845-da28f31cb8e7)
+  )
+  (no_connect
+    (at 260.35 199.39)
+    (uuid fa59b4cb-b2f7-56bb-ab67-a626a31bc62f)
+  )
+  (wire
+    (pts
+      (xy 260.35 201.93)
+      (xy 252.73 201.93)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid c96aea4d-fa70-55ac-9029-235eace0aa56)
+  )
+  (global_label "HC_TRIG"
+    (shape input)
+    (at 252.73 201.93 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 2a42fe8d-e094-5223-9434-27c991269e49)
+  )
+  (symbol
+    (lib_id "CarrierDraft:Connector_J12")
+    (at 265.43 195.58 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid ba75b14d-3c77-5641-b80b-ca964f11444a)
+    (property "Reference" "J12"
+      (at 265.43 181.61 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "TOF3 FUTURE / NOT WITH HC"
+      (at 265.43 184.15 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY"
+      (at 265.43 195.58 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid 4265d218-3c60-590b-b2df-2b5dd45e7cc0)
+    )
+    (pin "2"
+      (uuid 0a3a32b4-b544-5f39-8402-4b6166b3b492)
+    )
+    (pin "3"
+      (uuid 31cb40a4-5c0d-53ab-83ad-b60844ea6767)
+    )
+    (pin "4"
+      (uuid 1088c96d-bf00-5ae0-867e-ce069808dc29)
+    )
+    (pin "5"
+      (uuid 1f144c74-f701-5a4e-b0fa-49b67ac6a4e5)
+    )
+    (pin "6"
+      (uuid 29980429-5978-5a6d-b76c-ef0708b92380)
+    )
+    (instances
+      (project "esp32s3_24v_carrier"
+        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
+          (reference "J12")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "R3: J10/J11=3V3 external DHT11/water sockets. Independent breadboard demo passed; bare PCB not energized."
+    (at 15 281 0)
+    (effects
+      (font
+        (size 1.1 1.1)
+      )
+      (justify left)
+    )
+    (uuid fe2a48b1-1b24-5211-952c-08e02387f971)
+  )
+  (text "J12 FUTURE ToF3: GPIO8/9 shared I2C, GPIO5 XSHUT. Connect J5 HC OR J12 ToF3, NEVER BOTH. HC remains current firmware."
+    (at 15 287 0)
+    (effects
+      (font
+        (size 1.1 1.1)
+      )
+      (justify left)
+    )
+    (uuid 35b814ae-0cc2-5daf-81cd-dca873004f2a)
   )
 )

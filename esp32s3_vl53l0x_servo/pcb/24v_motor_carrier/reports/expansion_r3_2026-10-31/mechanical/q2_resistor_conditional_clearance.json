@@ -1,0 +1,205 @@
+{
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "scope": "Conditional body-envelope review; not physical component identification or formed-lead approval",
+  "source_reference": "https://www.jscj-elec.com/gallery/file/S9014%20TO-92%20V1.1.pdf",
+  "Q2_user_marking": "S9014 C331; manufacturer remains unconfirmed",
+  "reference_body_max_dimensions_mm": {
+    "width_D": 4.7,
+    "depth_A": 3.7,
+    "height_E": 4.7
+  },
+  "reference_flat_face_to_lead_plane_A1_mm": [
+    1.1,
+    1.4
+  ],
+  "Q2_body_pose_assumptions": "Body horizontal midpoint follows the B lead/pad X center; lead-plane Y follows B pad. Two possible flat-face directions and reference A1 range are checked. Real lead forming may offset/tilt this pose and must be dry fitted.",
+  "Q2_legacy_F_Fab_bbox_mm": [
+    161.864,
+    113.185,
+    168.964,
+    115.725
+  ],
+  "legacy_F_Fab_warning": "7.1 x 2.54 mm is a generic formed-lead footprint drawing, not a correct physical TO-92 body envelope",
+  "reference_body_pose_xy_boxes_mm": {
+    "simplified_body_centered_on_B": [
+      163.064,
+      112.605,
+      167.76399999999998,
+      116.30499999999999
+    ],
+    "flat_face_minus_y_A1_range_union": [
+      163.064,
+      113.05499999999999,
+      167.76399999999998,
+      117.05499999999999
+    ],
+    "flat_face_plus_y_A1_range_union": [
+      163.064,
+      111.855,
+      167.76399999999998,
+      115.855
+    ],
+    "both_orientation_ranges_union": [
+      163.064,
+      111.855,
+      167.76399999999998,
+      117.05499999999999
+    ]
+  },
+  "resistor_body_envelopes_mm": [
+    6.8,
+    2.6
+  ],
+  "resistor_boxes_mm": {
+    "R1": [
+      155.664,
+      109.345,
+      162.464,
+      111.945
+    ],
+    "R3": [
+      165.823999,
+      118.235,
+      172.624,
+      120.835
+    ],
+    "R4": [
+      163.284,
+      73.785,
+      170.084,
+      76.384999
+    ],
+    "R5": [
+      153.124,
+      73.785,
+      159.924,
+      76.384999
+    ]
+  },
+  "volumetric_interpretation": "Disjoint XY body envelopes cannot intersect in 3D at any mounting heights. No actual mounting-height, pin-order, plastic tolerance, solder joint, or bent-lead clearance is established.",
+  "checks": [
+    {
+      "Q2_pose": "simplified_body_centered_on_B",
+      "resistor": "R1",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 0.891964,
+      "axis_separation_mm": [
+        0.6,
+        0.66
+      ]
+    },
+    {
+      "Q2_pose": "simplified_body_centered_on_B",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.93,
+      "axis_separation_mm": [
+        0,
+        1.93
+      ]
+    },
+    {
+      "Q2_pose": "simplified_body_centered_on_B",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.93,
+      "axis_separation_mm": [
+        0,
+        1.93
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_minus_y_A1_range_union",
+      "resistor": "R1",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.261784,
+      "axis_separation_mm": [
+        0.6,
+        1.11
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_minus_y_A1_range_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.18,
+      "axis_separation_mm": [
+        0,
+        1.18
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_minus_y_A1_range_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.18,
+      "axis_separation_mm": [
+        0,
+        1.18
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_plus_y_A1_range_union",
+      "resistor": "R1",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 0.6,
+      "axis_separation_mm": [
+        0.6,
+        0
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_plus_y_A1_range_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 2.38,
+      "axis_separation_mm": [
+        0,
+        2.38
+      ]
+    },
+    {
+      "Q2_pose": "flat_face_plus_y_A1_range_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 2.38,
+      "axis_separation_mm": [
+        0,
+        2.38
+      ]
+    },
+    {
+      "Q2_pose": "both_orientation_ranges_union",
+      "resistor": "R1",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 0.6,
+      "axis_separation_mm": [
+        0.6,
+        0
+      ]
+    },
+    {
+      "Q2_pose": "both_orientation_ranges_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.18,
+      "axis_separation_mm": [
+        0,
+        1.18
+      ]
+    },
+    {
+      "Q2_pose": "both_orientation_ranges_union",
+      "resistor": "R3",
+      "xy_body_envelope_overlap": false,
+      "minimum_xy_distance_mm": 1.18,
+      "axis_separation_mm": [
+        0,
+        1.18
+      ]
+    }
+  ],
+  "all_conditional_body_envelopes_nonoverlapping": true,
+  "minimum_conditional_body_gap_mm": 0.6,
+  "header_body_status": "Unknown brand housing and lead cross-section not measured. User confirmed 2.54mm pitch only; fit, tolerance and current rating remain conditional."
+}

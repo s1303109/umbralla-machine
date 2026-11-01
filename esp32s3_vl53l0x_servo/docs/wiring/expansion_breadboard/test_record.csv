@@ -1,0 +1,7 @@
+item,condition,sample_count,raw_min,raw_max,adc_mv_min,adc_mv_max,measured_signal_voltage_v,temperature_c,humidity_percent,result,notes
+DHT11,four_user_confirmed_conditions,68,,,,,,28.0..28.5,76.0..78.0,PASS,Checksum-valid actual serial readings; no module accuracy calibration
+water,dry,17,0,0,0,0,NOT_MEASURED,,,PASS,ADC calibrated voltage only; immersion depth not measured in mm
+water,half_immersed,17,1769,1966,1486,1649,NOT_MEASURED,,,PASS,ADC calibrated voltage only; immersion depth not measured in mm
+water,deeper_immersed,17,1991,2051,1669,1719,NOT_MEASURED,,,PASS,ADC calibrated voltage only; immersion depth not measured in mm
+water,wiped_dry_return,17,0,0,0,0,NOT_MEASURED,,,PASS,ADC calibrated voltage only; immersion depth not measured in mm
+power,3v3_rail_both_modules,,,,,,NOT_MEASURED,,,NOT_MEASURED,No DMM rail measurement was provided

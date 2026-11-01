@@ -1,0 +1,109 @@
+{
+  "checked_utc": "2026-11-01T09:42:56.025697+00:00",
+  "scope": "R3 bare-PCB fabrication data recheck only; not physically assembled or powered",
+  "native_version": "10.0.8",
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "source_schematic_sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+  "normal_native": {
+    "ERC_violations": 0,
+    "DRC_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "warnings": [],
+    "errors": []
+  },
+  "all_ignored_rules_enabled_native": {
+    "erc_violations": [],
+    "drc_violations": [],
+    "unconnected": [],
+    "schematic_parity": [],
+    "still_ignored_erc": [],
+    "still_ignored_drc": [],
+    "explicitly_enabled_rules": {
+      "drc": [
+        "footprint_filters_mismatch",
+        "footprint_type_mismatch",
+        "missing_courtyard",
+        "npth_inside_courtyard",
+        "pth_inside_courtyard",
+        "track_not_centered_on_via",
+        "tuning_profile_track_geometries"
+      ],
+      "erc": [
+        "footprint_filter",
+        "four_way_junction",
+        "simulation_model_issue",
+        "single_global_label"
+      ]
+    }
+  },
+  "hole_and_component_counts": {
+    "footprints": 26,
+    "pads": 125,
+    "via_holes": 57,
+    "component_plated_holes": 122,
+    "mounting_nonplated_holes": 3,
+    "total_holes": 182,
+    "filled_zone_polygons": 7,
+    "copper_shapes": 775
+  },
+  "total_xml_nets": 51,
+  "functional_nets": 35,
+  "explicit_NC_nets": 16,
+  "geometry_minima_mm": {
+    "track_width": 0.254,
+    "different_net_copper_clearance": 0.22706264,
+    "copper_to_edge": 0.2505,
+    "all_hole_gap": 0.777630735,
+    "component_pth_hole_gap": 1.44,
+    "mixed_via_component_hole_gap": 0.781060924,
+    "component_pth_annular": 0.35,
+    "via_annular": 0.19999999999999998,
+    "mask_bridge": 0.54
+  },
+  "manufacturer_geometry_threshold_checks": {
+    "track_minimum_0p10mm": true,
+    "different_net_copper_minimum_0p10mm": true,
+    "routed_copper_edge_minimum_0p20mm": true,
+    "component_pth_annular_recommended_0p25mm": true,
+    "component_pth_hole_gap_minimum_0p45mm": true,
+    "via_hole_gap_minimum_0p20mm": true,
+    "conservative_mixed_via_component_hole_gap_0p45mm": true,
+    "mask_bridge_1oz_all_colors_0p13mm": true
+  },
+  "silk_visible_text_count": 45,
+  "silk_height_mm": {
+    "1.0": 45
+  },
+  "silk_effective_stroke_mm": {
+    "0.15": 45
+  },
+  "historical_R3_pads_native_matches": 125,
+  "native_mechanical_differences": [],
+  "frozen_zip_sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
+  "export_comparison_evidence": "export_comparison.json",
+  "working_PRO_frozen_PRO_evidence": "project_settings_difference.json",
+  "source_baseline_count": 36,
+  "all_protected_originals_unchanged": true,
+  "conditional_items": [
+    "Actual unbranded header housing, lead cross-section, fit/tolerance, current rating",
+    "YD-ESP32-S3 V1.5 actual body/header/USB-cable dimensions",
+    "S9014 C331 manufacturer, pinout, lead forming and actual package dimensions",
+    "Assembly wiring, external modules and physical power-on behavior"
+  ],
+  "evidence_files": {
+    "normal/reports/release_audit.json": "d70a950480017c3d8e03f2911c255192ee432c1cb63e5e795fbb161204e3d9da",
+    "normal/reports/erc.json": "3fb36c70a3718e7608df955ae316e3dbcf872712cd6cd398bfdf6fe57676a348",
+    "normal/reports/drc.json": "42074d806b51bb27615d9c6eb4539b89c5720ba15d595484a950cb07902cd1e9",
+    "normal/reports/netlist.xml": "376f46020af345724224db7cf963a0a3d4c6eea1b3219deb4d66b2d3debe6dd7",
+    "strict_all_ignored_enabled/result.json": "5f434b1fbee62b9b4f2750b3183faff05f4b7595938608f34fb441618b69e187",
+    "strict_all_ignored_enabled/erc.json": "5d35d566303e317fdb19f827bca0239466dbe41eee9d1ffec4e747a49b6149fc",
+    "strict_all_ignored_enabled/drc.json": "9042c0bda97b066ddc5b0434dba0430fe92bfcb9c40afe5684bb6a71c73a1e9b",
+    "export_comparison.json": "c0331cd4b200522aeb9dd0a2538a3a7c17ca73b88dd143842a225d4880c23b66",
+    "project_settings_difference.json": "b524d1d628f025d0b2b2e3cabdf2dcf3f6b691bffd6947467c66d693076056e2",
+    "geometry_verification.json": "cd59f73c840d85aa957cc7dc514621cdd179277b863fcf2da12c6f8b15da8885",
+    "mechanical_summary.json": "19549f57bcf552c32763c4fd20035962417a329abdefecda886aa5bb1f1a6959",
+    "silkscreen_inventory.json": "7fb296927ac9b16ace37e5c7acd5095026e1a40a64597001ba2d8382c516519c",
+    "source_preservation.json": "0eb6875e0ecc3f0fbf081e6a17cad3995caddfac052deacf2d80d9dcfde5cb61"
+  }
+}

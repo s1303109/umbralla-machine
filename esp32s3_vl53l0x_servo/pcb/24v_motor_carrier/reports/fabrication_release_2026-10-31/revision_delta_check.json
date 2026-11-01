@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "same_footprint_reference_set": true,
+  "all_pad_net_assignments_unchanged": true,
+  "unchanged_component_positions_and_rotations": [
+    "A1",
+    "D1",
+    "H1",
+    "H2",
+    "H3",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "JP1",
+    "JP2",
+    "JP3",
+    "Q2",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "intentional_power_socket_anchor_changes": [
+    "J1",
+    "J8",
+    "J9"
+  ],
+  "same_all_track_and_via_UUIDs": true,
+  "same_track_nets_widths_layers": true,
+  "only_reconnected_track_geometry_count": 7,
+  "all_51_via_locations_and_drills_unchanged": true,
+  "non_power_socket_pad_locations_unchanged": true,
+  "only_J1_J8_J9_D1_drill_sizes_changed": true,
+  "all_via_diameters_checked_with_explicit_F_Cu_B_Cu_layer_arguments": true
+}

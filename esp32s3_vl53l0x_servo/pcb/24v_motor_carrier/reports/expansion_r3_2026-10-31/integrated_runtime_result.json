@@ -1,0 +1,48 @@
+{
+  "status": "INTEGRATED_FIRMWARE_FLASHED_AND_RUNTIME_INPUTS_PASSED_LCD_CONFIRMED_BY_USER",
+  "date": "2026-10-31",
+  "timezone": "Asia/Taipei",
+  "formal_firmware_flashed": true,
+  "app_sha256": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
+  "lcd_initialized_from_log": true,
+  "lcd_visual_and_live_values_confirmed_by_user": true,
+  "hc_sr04_retained": true,
+  "future_tof3_software_enabled": false,
+  "valid_three_distance_cycles": 251,
+  "distance_mm": {
+    "ToF1": {
+      "min": 55,
+      "max": 93
+    },
+    "ToF2": {
+      "min": 62,
+      "max": 73
+    },
+    "HC_SR04": {
+      "min": 95,
+      "max": 109
+    }
+  },
+  "relay_state_observed": [
+    "OFF"
+  ],
+  "dht_valid_count": 16,
+  "water_valid_count": 16,
+  "adc_water_dry_raw": {
+    "min": 0,
+    "max": 2,
+    "median": 0.0
+  },
+  "errors": [],
+  "physical_motor_relay_or_mains_load_tested": false,
+  "pcb_physical_power_test": false,
+  "capture_summary": "examples/expansion_breadboard/reports/hardware_2026-10-31/integrated_formal_dry/summary.json",
+  "capture_sha256": {
+    "examples/expansion_breadboard/reports/hardware_2026-10-31/integrated_formal_dry/measurements.csv": "e3373e3aac1e4bd4cc6f7be5bf1d57e495e03daefc35fb983617e9d45b8901ce",
+    "examples/expansion_breadboard/reports/hardware_2026-10-31/integrated_formal_dry/raw.bin": "6c16beb1c82d0a706f387ab00f5b599fdfc2c2e55f2174cb173083cc26e93b0f",
+    "examples/expansion_breadboard/reports/hardware_2026-10-31/integrated_formal_dry/serial.log": "cb0ee62e7af916562ebebc17c0244afddaecbe517dd19a7e54aac7627911a2a0",
+    "examples/expansion_breadboard/reports/hardware_2026-10-31/integrated_formal_dry/summary.json": "e0b29ab76b2277e69346702b48481909716cdbfbffabbc444875d42a97ef0c96"
+  },
+  "flash_log_sha256": "c2269cd6f8b1b9a87442c523693f3204b7b9b5e00e1541b94eccf76ed2ce28ec",
+  "scope": "Breadboard firmware bring-up with disconnected loads. Original two-ToF + HC logic preserved, DHT/water are diagnostic inputs. LCD visual recovery confirmed by user. No actuation/load or manufactured carrier validation."
+}

@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "images": [
+    {
+      "file": "01_overall_3d.png",
+      "pixels": [
+        2400,
+        1600
+      ],
+      "bytes": 3678933,
+      "sha256": "d90bb972d5960aca1da9224f06aee7beb1ab704fbbc566efb53491d7fb1b9828"
+    },
+    {
+      "file": "02_top_layout.png",
+      "pixels": [
+        2400,
+        1600
+      ],
+      "bytes": 3462353,
+      "sha256": "a3ff5eb66889a5de31ab338aced24a34b466145d7f26c3ec23fdeaab5385f0e9"
+    },
+    {
+      "file": "03_carrier_closeup.png",
+      "pixels": [
+        2100,
+        1800
+      ],
+      "bytes": 3365185,
+      "sha256": "9e4420d21468c55fd6b058b962849bd7d356db56674642bcdeaccc0808d00545"
+    },
+    {
+      "file": "04_esp32_exploded.png",
+      "pixels": [
+        2100,
+        1800
+      ],
+      "bytes": 3429048,
+      "sha256": "49820c827664375c01ec64654a07f46f3416d6480a7eeed13ed8b639f19d6956"
+    },
+    {
+      "file": "05_external_sensors.png",
+      "pixels": [
+        2400,
+        1600
+      ],
+      "bytes": 3065739,
+      "sha256": "8b13000569f6dfa8337c312a12837363b20ad615b971dddcb885b3775f446c43"
+    }
+  ],
+  "gallery_local_assets_present": true,
+  "blend_matches_model_validation": true,
+  "glb_matches_model_validation": true,
+  "archive": {
+    "file": "ESP32S3_3D_Assembly.zip",
+    "bytes": 45142704,
+    "members": 19,
+    "crc_check": "passed",
+    "sha256": "7632f3a001e41d9956f0e4b18471c4865f673b56d4a93f071532006ec730ab3e"
+  }
+}

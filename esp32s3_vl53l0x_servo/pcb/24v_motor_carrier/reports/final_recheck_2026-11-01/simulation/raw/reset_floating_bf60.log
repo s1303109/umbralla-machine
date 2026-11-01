@@ -1,0 +1,31 @@
+Note: can't find the initialization file spinit.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: reset_floating_bf60
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                         0
+vdd                                          0
+gpio                               1.43915e-25
+base                               1.43915e-25
+col                               -4.16957e-28
+c                                 -4.16957e-28
+vcs#branch                         5.05671e-31
+v3#branch                                    0
+v5#branch                         -5.05671e-31
+
+
+No. of Data Rows : 16017
+
+The file "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/simulation/charts/ngspice_reset_floating_bf60.svg" has the Scalable Vector Graphics format.
+ngspice-42 done

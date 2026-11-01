@@ -1,0 +1,39 @@
+{
+  "status": "READBACK_SAVED_BEFORE_EXPANSION_DEMO",
+  "port": "/dev/ttyACM0",
+  "usb_serial": "5A4B027686",
+  "chip_mac": "d8:3b:da:4a:b2:00",
+  "region": "0x00000000..0x0010ffff",
+  "restore_requires_water_S_disconnected": true,
+  "files": {
+    "factory-app-0x10000-1mb.bin": {
+      "bytes": 1048576,
+      "sha256": "510c59ad28244833923345860ed78b740584eb91484effd28e25d4d27992cabe"
+    },
+    "flash-before-demo-0x00000-0x10ffff.bin": {
+      "bytes": 1114112,
+      "sha256": "6542cde693abacb886cb1ef822eac62b9ea17e79666349351e9f43da054c80b4"
+    },
+    "partition-table-0x8000.bin": {
+      "bytes": 4096,
+      "sha256": "597f3a1bd0e54c833cea76f49728719f67a09d69995046f077727904d0267ef4"
+    },
+    "system-region-0x00000-0x0ffff.bin": {
+      "bytes": 65536,
+      "sha256": "03f46bdad3a71c772accaf566828b7a57399aa80edfe48d4002d3d083d909824"
+    },
+    "original-before-demo-entire-overwrite-region.bin": {
+      "bytes": 1675264,
+      "sha256": "31b0ed1768ec48706a00a1365ce6c9e554a236d65864200f2b9556cc33a26968"
+    },
+    "original-tail-preserved-before-formal.bin": {
+      "bytes": 561152,
+      "sha256": "69650d077830e6b7dbd430f8384c97bede77b8e4a97ad6d909a12a937c5d0455"
+    }
+  },
+  "extended_for_formal_image": {
+    "region_end_exclusive": "0x199000",
+    "restores_all_regions_overwritten_in_this_session": true,
+    "scope": "Original initial readback plus original untouched tail; other flash beyond this region is not overwritten."
+  }
+}

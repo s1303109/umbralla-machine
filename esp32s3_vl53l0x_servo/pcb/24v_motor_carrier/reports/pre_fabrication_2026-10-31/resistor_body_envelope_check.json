@@ -1,0 +1,43 @@
+{
+  "method": "Axis-aligned F.Fab boxes; resistor bodies replaced by example 6.8 x 2.6 mm envelope; not actual part measurement or native DRC",
+  "user_report": "ordinary 1/4 W axial resistors, body approximately 6 mm",
+  "reference_envelope_mm": [
+    6.8,
+    2.6
+  ],
+  "source": "https://yageogroup.com/content/datasheet/asset/file/YAGEO-CFR_DATASHEET",
+  "resistor_boxes_mm": {
+    "R1": [
+      155.664,
+      109.345,
+      162.464,
+      111.945
+    ],
+    "R2": [
+      155.664,
+      118.235,
+      162.464,
+      120.835
+    ],
+    "R3": [
+      165.82399999999998,
+      118.235,
+      172.624,
+      120.835
+    ],
+    "R4": [
+      163.284,
+      73.785,
+      170.084,
+      76.38499999999999
+    ],
+    "R5": [
+      153.124,
+      73.785,
+      159.924,
+      76.38499999999999
+    ]
+  },
+  "overlaps_with_current_fab_boxes": [],
+  "source_pcb_sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6"
+}

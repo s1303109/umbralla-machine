@@ -1,0 +1,3599 @@
+{
+  "board_source": "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb",
+  "sha256": "b4e97e4aea49a7aef7ae62000e6bb32724b6fed6aac25fb29fa3f93b09d7374a",
+  "mtime_utc": "2026-10-31T08:59:41.868598+00:00",
+  "format_version": "20260206",
+  "generator_version": "10.0",
+  "thickness_mm": 1.6,
+  "outline_bbox_mm": [
+    86.674,
+    56.035,
+    178.114,
+    132.235
+  ],
+  "outline_dimensions_mm": [
+    91.44,
+    76.2
+  ],
+  "outline_polygon_mm": [
+    [
+      86.674,
+      56.035
+    ],
+    [
+      178.114,
+      56.035
+    ],
+    [
+      178.114,
+      81.435
+    ],
+    [
+      174.304,
+      81.435
+    ],
+    [
+      174.304,
+      104.295
+    ],
+    [
+      178.114,
+      104.295
+    ],
+    [
+      178.114,
+      132.235
+    ],
+    [
+      86.674,
+      132.235
+    ]
+  ],
+  "outline_segments": [
+    {
+      "start": [
+        86.674,
+        56.035
+      ],
+      "end": [
+        178.114,
+        56.035
+      ]
+    },
+    {
+      "start": [
+        86.674,
+        132.235
+      ],
+      "end": [
+        86.674,
+        56.035
+      ]
+    },
+    {
+      "start": [
+        174.304,
+        81.435
+      ],
+      "end": [
+        174.304,
+        104.295
+      ]
+    },
+    {
+      "start": [
+        174.304,
+        104.295
+      ],
+      "end": [
+        178.114,
+        104.295
+      ]
+    },
+    {
+      "start": [
+        178.114,
+        56.035
+      ],
+      "end": [
+        178.114,
+        81.435
+      ]
+    },
+    {
+      "start": [
+        178.114,
+        81.435
+      ],
+      "end": [
+        174.304,
+        81.435
+      ]
+    },
+    {
+      "start": [
+        178.114,
+        104.295
+      ],
+      "end": [
+        178.114,
+        132.235
+      ]
+    },
+    {
+      "start": [
+        178.114,
+        132.235
+      ],
+      "end": [
+        86.674,
+        132.235
+      ]
+    }
+  ],
+  "components": [
+    {
+      "ref": "JP1",
+      "value": "removable external-5V supply link",
+      "footprint": "CarrierDraft:Header_1x2_P2.54",
+      "position_mm": [
+        101.914,
+        111.915
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          100.394,
+          110.395,
+          105.974,
+          113.435
+        ],
+        "F.Fab": [
+          100.644,
+          110.645,
+          105.724,
+          113.185
+        ]
+      },
+      "pads": [
+        {
+          "ref": "JP1",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            101.914,
+            111.915
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_IN",
+          "center_to_edge_mm": 15.24,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "JP1",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            104.454,
+            111.915
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 17.78,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "H2",
+      "value": "M2.5 clearance - verify case",
+      "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
+      "position_mm": [
+        89.214,
+        129.695
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          87.614,
+          128.095,
+          90.814,
+          131.295
+        ],
+        "F.Fab": [
+          87.864,
+          128.345,
+          90.564,
+          131.045
+        ]
+      },
+      "pads": [
+        {
+          "ref": "H2",
+          "pin": "",
+          "kind": "np_thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            89.214,
+            129.695
+          ],
+          "size_mm": [
+            2.7,
+            2.7
+          ],
+          "drill_mm": [
+            2.7
+          ],
+          "net": null,
+          "center_to_edge_mm": 2.54,
+          "center_inside_board": true
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J3",
+      "value": "ToF1 six-wire cable header",
+      "footprint": "CarrierDraft:Header_1x6_P2.54",
+      "position_mm": [
+        114.614,
+        123.345
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          113.094,
+          121.825,
+          128.834,
+          124.865
+        ],
+        "F.Fab": [
+          113.344,
+          122.075,
+          128.584,
+          124.615
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J3",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            114.614,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF1_VIN",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J3",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            117.154,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J3",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            119.694,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF1_SCL",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J3",
+          "pin": "4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            122.234,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF1_SDA",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J3",
+          "pin": "5",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            10.16,
+            0.0
+          ],
+          "position_mm": [
+            124.774,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "unconnected-(J3-GPIO1_NC-Pad5)",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J3",
+          "pin": "6",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            0.0
+          ],
+          "position_mm": [
+            127.314,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF1_XSHUT",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "H1",
+      "value": "M2.5 clearance - verify case",
+      "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
+      "position_mm": [
+        89.214,
+        58.575
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          87.614,
+          56.975,
+          90.814,
+          60.175
+        ],
+        "F.Fab": [
+          87.864,
+          57.225,
+          90.564,
+          59.925
+        ]
+      },
+      "pads": [
+        {
+          "ref": "H1",
+          "pin": "",
+          "kind": "np_thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            89.214,
+            58.575
+          ],
+          "size_mm": [
+            2.7,
+            2.7
+          ],
+          "drill_mm": [
+            2.7
+          ],
+          "net": null,
+          "center_to_edge_mm": 2.54,
+          "center_inside_board": true
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "D1",
+      "value": "1N5408",
+      "footprint": "CarrierDraft:D_DO201_P15.24",
+      "position_mm": [
+        101.914,
+        61.115
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          100.064,
+          58.065,
+          119.004,
+          64.165
+        ],
+        "F.Fab": [
+          104.784,
+          58.315,
+          114.284,
+          63.915
+        ]
+      },
+      "pads": [
+        {
+          "ref": "D1",
+          "pin": "A",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            15.24,
+            0.0
+          ],
+          "position_mm": [
+            117.154,
+            61.115
+          ],
+          "size_mm": [
+            3.2,
+            3.2
+          ],
+          "drill_mm": [
+            1.6
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.8
+        },
+        {
+          "ref": "D1",
+          "pin": "K",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            101.914,
+            61.115
+          ],
+          "size_mm": [
+            3.2,
+            3.2
+          ],
+          "drill_mm": [
+            1.6
+          ],
+          "net": "MOTOR_SW24",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.8
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J4",
+      "value": "ToF2 four-wire cable header",
+      "footprint": "CarrierDraft:Header_1x4_P2.54",
+      "position_mm": [
+        132.394,
+        123.345
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          130.874,
+          121.825,
+          141.534,
+          124.865
+        ],
+        "F.Fab": [
+          131.124,
+          122.075,
+          141.284,
+          124.615
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J4",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            132.394,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF2_VIN",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J4",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            134.934,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J4",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            137.474,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF2_SCL",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J4",
+          "pin": "4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            140.014,
+            123.345
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF2_SDA",
+          "center_to_edge_mm": 8.89,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J6",
+      "value": "K1 external relay CONTROL only",
+      "footprint": "CarrierDraft:Header_1x3_P2.54",
+      "position_mm": [
+        94.294,
+        68.735
+      ],
+      "rotation_deg": -90.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          92.774,
+          67.215,
+          95.814,
+          75.335
+        ],
+        "F.Fab": [
+          93.024,
+          67.465,
+          95.564,
+          75.085
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J6",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            94.294,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_IN",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J6",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            94.294,
+            71.275
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J6",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            94.294,
+            73.815
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "K1_IN_H",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J7",
+      "value": "K2 external relay CONTROL only",
+      "footprint": "CarrierDraft:Header_1x3_P2.54",
+      "position_mm": [
+        165.414,
+        124.615
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          163.894,
+          123.095,
+          172.014,
+          126.135
+        ],
+        "F.Fab": [
+          164.144,
+          123.345,
+          171.764,
+          125.885
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J7",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            165.414,
+            124.615
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J7",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            167.954,
+            124.615
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J7",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            170.494,
+            124.615
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "K2_IN_L",
+          "center_to_edge_mm": 7.62,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "H3",
+      "value": "M2.5 clearance - verify case",
+      "footprint": "CarrierDraft:MountingHole_2.7_GENERIC",
+      "position_mm": [
+        175.574,
+        129.695
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          173.974,
+          128.095,
+          177.174,
+          131.295
+        ],
+        "F.Fab": [
+          174.224,
+          128.345,
+          176.924,
+          131.045
+        ]
+      },
+      "pads": [
+        {
+          "ref": "H3",
+          "pin": "",
+          "kind": "np_thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            175.574,
+            129.695
+          ],
+          "size_mm": [
+            2.7,
+            2.7
+          ],
+          "drill_mm": [
+            2.7
+          ],
+          "net": null,
+          "center_to_edge_mm": 2.54,
+          "center_inside_board": true
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J5",
+      "value": "HC-SR04 four-wire cable header",
+      "footprint": "CarrierDraft:Header_1x4_P2.54",
+      "position_mm": [
+        155.254,
+        68.735
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          153.734,
+          67.215,
+          164.394,
+          70.255
+        ],
+        "F.Fab": [
+          153.984,
+          67.465,
+          164.144,
+          70.005
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J5",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            155.254,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J5",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            157.794,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "HC_TRIG",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J5",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            160.334,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "HC_ECHO_5V",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J5",
+          "pin": "4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            162.874,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J2",
+      "value": "LCD cable header 1x16",
+      "footprint": "CarrierDraft:Header_1x16_P2.54",
+      "position_mm": [
+        106.994,
+        68.735
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          105.474,
+          67.215,
+          146.614,
+          70.255
+        ],
+        "F.Fab": [
+          105.724,
+          67.465,
+          146.364,
+          70.005
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J2",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            106.994,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            109.534,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            112.074,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_RST",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            114.614,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_CS",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "5",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            10.16,
+            0.0
+          ],
+          "position_mm": [
+            117.154,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_RS",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "6",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            0.0
+          ],
+          "position_mm": [
+            119.694,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_WR",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "7",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            15.24,
+            0.0
+          ],
+          "position_mm": [
+            122.234,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_RD",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "8",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            17.78,
+            0.0
+          ],
+          "position_mm": [
+            124.774,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D0",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "9",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            20.32,
+            0.0
+          ],
+          "position_mm": [
+            127.314,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D1",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "10",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            22.86,
+            0.0
+          ],
+          "position_mm": [
+            129.854,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D2",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "11",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            25.4,
+            0.0
+          ],
+          "position_mm": [
+            132.394,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D3",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "12",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            27.94,
+            0.0
+          ],
+          "position_mm": [
+            134.934,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D4",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "13",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            30.48,
+            0.0
+          ],
+          "position_mm": [
+            137.474,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D5",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "14",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            33.02,
+            0.0
+          ],
+          "position_mm": [
+            140.014,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D6",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "15",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            35.56,
+            0.0
+          ],
+          "position_mm": [
+            142.554,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "LCD_D7",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "J2",
+          "pin": "16",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            38.1,
+            0.0
+          ],
+          "position_mm": [
+            145.094,
+            68.735
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "unconnected-(J2-NC-Pad16)",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "R4",
+      "value": "10k",
+      "footprint": "CarrierDraft:R_Axial_P7.62",
+      "position_mm": [
+        170.494,
+        75.085
+      ],
+      "rotation_deg": 180.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          161.674,
+          73.535,
+          171.694,
+          76.634999
+        ],
+        "F.Fab": [
+          163.284,
+          73.785,
+          170.084,
+          76.384999
+        ]
+      },
+      "pads": [
+        {
+          "ref": "R4",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            170.494,
+            75.085
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "HC_ECHO_5V",
+          "center_to_edge_mm": 7.405309,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        },
+        {
+          "ref": "R4",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            162.874,
+            75.085
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "HC_ECHO_DIV",
+          "center_to_edge_mm": 13.07545,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "A1",
+      "value": "YD-ESP32-S3 N16R8 SOCKET",
+      "footprint": "CarrierDraft:YD-ESP32-S3_2x22_P2.54mm_Row25.40mm",
+      "position_mm": [
+        173.034,
+        92.865
+      ],
+      "rotation_deg": -90.0,
+      "bounds_by_layer_mm": {
+        "Dwgs.User": [
+          117.544,
+          78.645,
+          181.184,
+          107.085
+        ],
+        "F.CrtYd": [
+          117.294,
+          78.395,
+          181.684,
+          107.335
+        ],
+        "F.Fab": [
+          117.794,
+          78.895,
+          174.944,
+          106.835
+        ]
+      },
+      "pads": [
+        {
+          "ref": "A1",
+          "pin": "J1.1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            -12.7,
+            0.0
+          ],
+          "position_mm": [
+            173.034,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 1.796051,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            2.54
+          ],
+          "position_mm": [
+            170.494,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 4.016093,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            5.08
+          ],
+          "position_mm": [
+            167.954,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-EN-PadJ1.3)",
+          "center_to_edge_mm": 6.475755,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            7.62
+          ],
+          "position_mm": [
+            165.414,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_RST",
+          "center_to_edge_mm": 8.980256,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.5",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            10.16
+          ],
+          "position_mm": [
+            162.874,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "HC_TRIG",
+          "center_to_edge_mm": 11.500339,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.6",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            12.7
+          ],
+          "position_mm": [
+            160.334,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "HC_ECHO_DIV",
+          "center_to_edge_mm": 14.027608,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.7",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            15.24
+          ],
+          "position_mm": [
+            157.794,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "K1_IN_H",
+          "center_to_edge_mm": 16.558774,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.8",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            17.78
+          ],
+          "position_mm": [
+            155.254,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D2",
+          "center_to_edge_mm": 19.092286,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.9",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            20.32
+          ],
+          "position_mm": [
+            152.714,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D3",
+          "center_to_edge_mm": 21.627321,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.10",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            22.86
+          ],
+          "position_mm": [
+            150.174,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D4",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.11",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            25.4
+          ],
+          "position_mm": [
+            147.634,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D5",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.12",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            27.94
+          ],
+          "position_mm": [
+            145.094,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF1_SDA",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.13",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            30.48
+          ],
+          "position_mm": [
+            142.554,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO3-PadJ1.13)",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.14",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            33.02
+          ],
+          "position_mm": [
+            140.014,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO46-PadJ1.14)",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.15",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            35.56
+          ],
+          "position_mm": [
+            137.474,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF1_SCL",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.16",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            38.1
+          ],
+          "position_mm": [
+            134.934,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF1_XSHUT",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.17",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            40.64
+          ],
+          "position_mm": [
+            132.394,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF2_SDA",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.18",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            43.18
+          ],
+          "position_mm": [
+            129.854,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "TOF2_SCL",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.19",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            45.72
+          ],
+          "position_mm": [
+            127.314,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D0",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.20",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            48.26
+          ],
+          "position_mm": [
+            124.774,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D1",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.21",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            50.8
+          ],
+          "position_mm": [
+            122.234,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J1.22",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -12.7,
+            53.34
+          ],
+          "position_mm": [
+            119.694,
+            80.165
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 24.13,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            12.7,
+            0.0
+          ],
+          "position_mm": [
+            173.034,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 1.796051,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            2.54
+          ],
+          "position_mm": [
+            170.494,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO43{slash}TX-PadJ2.2)",
+          "center_to_edge_mm": 4.016093,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            5.08
+          ],
+          "position_mm": [
+            167.954,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO44{slash}RX-PadJ2.3)",
+          "center_to_edge_mm": 6.475755,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.4",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            7.62
+          ],
+          "position_mm": [
+            165.414,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO1-PadJ2.4)",
+          "center_to_edge_mm": 8.980256,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.5",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            10.16
+          ],
+          "position_mm": [
+            162.874,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GPIO2_K2_DRIVE",
+          "center_to_edge_mm": 11.500339,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.6",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            12.7
+          ],
+          "position_mm": [
+            160.334,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO42-PadJ2.6)",
+          "center_to_edge_mm": 14.027608,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.7",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            15.24
+          ],
+          "position_mm": [
+            157.794,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_RD",
+          "center_to_edge_mm": 16.558774,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.8",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            17.78
+          ],
+          "position_mm": [
+            155.254,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_WR",
+          "center_to_edge_mm": 19.092286,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.9",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            20.32
+          ],
+          "position_mm": [
+            152.714,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_RS",
+          "center_to_edge_mm": 21.627321,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.10",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            22.86
+          ],
+          "position_mm": [
+            150.174,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_CS",
+          "center_to_edge_mm": 24.163398,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.11",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            25.4
+          ],
+          "position_mm": [
+            147.634,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO37{slash}RESERVED-PadJ2.11)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.12",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            27.94
+          ],
+          "position_mm": [
+            145.094,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO36{slash}RESERVED-PadJ2.12)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.13",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            30.48
+          ],
+          "position_mm": [
+            142.554,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO35{slash}RESERVED-PadJ2.13)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.14",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            33.02
+          ],
+          "position_mm": [
+            140.014,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO0-PadJ2.14)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.15",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            35.56
+          ],
+          "position_mm": [
+            137.474,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO45-PadJ2.15)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.16",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            38.1
+          ],
+          "position_mm": [
+            134.934,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO48{slash}RGB-PadJ2.16)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.17",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            40.64
+          ],
+          "position_mm": [
+            132.394,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D7",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.18",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            43.18
+          ],
+          "position_mm": [
+            129.854,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "LCD_D6",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.19",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            45.72
+          ],
+          "position_mm": [
+            127.314,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO20{slash}USB_D+-PadJ2.19)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.20",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            48.26
+          ],
+          "position_mm": [
+            124.774,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "unconnected-(A1-GPIO19{slash}USB_D--PadJ2.20)",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.21",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            50.8
+          ],
+          "position_mm": [
+            122.234,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        },
+        {
+          "ref": "A1",
+          "pin": "J2.22",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            12.7,
+            53.34
+          ],
+          "position_mm": [
+            119.694,
+            105.565
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 26.67,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.35
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "Q2",
+      "value": "S9014 C331 / EBC VERIFY",
+      "footprint": "CarrierDraft:NPN_EBC_Wire_Form_VERIFY",
+      "position_mm": [
+        165.414,
+        114.455
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          161.614,
+          112.935,
+          169.214,
+          115.975
+        ],
+        "F.Fab": [
+          161.864,
+          113.185,
+          168.964,
+          115.725
+        ]
+      },
+      "pads": [
+        {
+          "ref": "Q2",
+          "pin": "B",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            165.414,
+            114.455
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "Q2_BASE",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "Q2",
+          "pin": "C",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            167.954,
+            114.455
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "K2_IN_L",
+          "center_to_edge_mm": 10.16,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "Q2",
+          "pin": "E",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            -2.54,
+            0.0
+          ],
+          "position_mm": [
+            162.874,
+            114.455
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 15.24,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J8",
+      "value": "K2 external relay DC contact cable terminal",
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY",
+      "position_mm": [
+        143.824,
+        61.115
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          142.124,
+          59.415,
+          148.064,
+          62.815
+        ],
+        "F.Fab": [
+          142.554,
+          59.845,
+          147.634,
+          62.385
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J8",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            143.824,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "+24V",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J8",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            146.364,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "MOTOR_SW24",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "R5",
+      "value": "15k",
+      "footprint": "CarrierDraft:R_Axial_P7.62",
+      "position_mm": [
+        160.334,
+        75.085
+      ],
+      "rotation_deg": 180.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          151.514,
+          73.535,
+          161.534,
+          76.634999
+        ],
+        "F.Fab": [
+          153.124,
+          73.785,
+          159.924,
+          76.384999
+        ]
+      },
+      "pads": [
+        {
+          "ref": "R5",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            160.334,
+            75.085
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "HC_ECHO_DIV",
+          "center_to_edge_mm": 15.345468,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        },
+        {
+          "ref": "R5",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            152.714,
+            75.085
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 19.05,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "R2",
+      "value": "47k",
+      "footprint": "CarrierDraft:R_Axial_P7.62",
+      "position_mm": [
+        155.254,
+        119.535
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          154.054,
+          117.985,
+          164.073999,
+          121.085
+        ],
+        "F.Fab": [
+          155.664,
+          118.235,
+          162.464,
+          120.835
+        ]
+      },
+      "pads": [
+        {
+          "ref": "R2",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            155.254,
+            119.535
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "Q2_BASE",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        },
+        {
+          "ref": "R2",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            162.874,
+            119.535
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "R1",
+      "value": "1.5k",
+      "footprint": "CarrierDraft:R_Axial_P7.62",
+      "position_mm": [
+        155.254,
+        110.645
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          154.054,
+          109.095,
+          164.073999,
+          112.195
+        ],
+        "F.Fab": [
+          155.664,
+          109.345,
+          162.464,
+          111.945
+        ]
+      },
+      "pads": [
+        {
+          "ref": "R1",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            155.254,
+            110.645
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "GPIO2_K2_DRIVE",
+          "center_to_edge_mm": 20.080463,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        },
+        {
+          "ref": "R1",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            162.874,
+            110.645
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "Q2_BASE",
+          "center_to_edge_mm": 13.07545,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "JP2",
+      "value": "ToF1 VIN selection jumper",
+      "footprint": "CarrierDraft:Header_1x3_P2.54",
+      "position_mm": [
+        114.614,
+        115.725
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          113.094,
+          114.205,
+          121.214,
+          117.245
+        ],
+        "F.Fab": [
+          113.344,
+          114.455,
+          120.964,
+          116.995
+        ]
+      },
+      "pads": [
+        {
+          "ref": "JP2",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            114.614,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "JP2",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            117.154,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF1_VIN",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "JP2",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            119.694,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J1",
+      "value": "DC input terminal",
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY",
+      "position_mm": [
+        165.414,
+        61.115
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          163.714,
+          59.415,
+          172.194,
+          62.815
+        ],
+        "F.Fab": [
+          164.143999,
+          59.845,
+          171.764,
+          62.385
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J1",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            165.414,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "+5V_IN",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J1",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            167.954,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J1",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            170.494,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "+24V",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "J9",
+      "value": "24V motor cable terminal",
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY",
+      "position_mm": [
+        128.584,
+        61.115
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          126.884,
+          59.415,
+          132.823999,
+          62.815
+        ],
+        "F.Fab": [
+          127.314,
+          59.845,
+          132.394,
+          62.385
+        ]
+      },
+      "pads": [
+        {
+          "ref": "J9",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            128.584,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "MOTOR_SW24",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        },
+        {
+          "ref": "J9",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            131.124,
+            61.115
+          ],
+          "size_mm": [
+            2.0,
+            2.0
+          ],
+          "drill_mm": [
+            1.1
+          ],
+          "net": "GND",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.45
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "R3",
+      "value": "4.7k",
+      "footprint": "CarrierDraft:R_Axial_P7.62",
+      "position_mm": [
+        165.414,
+        119.535
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          164.214,
+          117.985,
+          174.233999,
+          121.085
+        ],
+        "F.Fab": [
+          165.823999,
+          118.235,
+          172.624,
+          120.835
+        ]
+      },
+      "pads": [
+        {
+          "ref": "R3",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            165.414,
+            119.535
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "+5V_IN",
+          "center_to_edge_mm": 12.7,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        },
+        {
+          "ref": "R3",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            7.62,
+            0.0
+          ],
+          "position_mm": [
+            173.034,
+            119.535
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            0.8
+          ],
+          "net": "K2_IN_L",
+          "center_to_edge_mm": 5.08,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.5
+        }
+      ],
+      "pad_vs_library_differences": []
+    },
+    {
+      "ref": "JP3",
+      "value": "ToF2 VIN selection jumper",
+      "footprint": "CarrierDraft:Header_1x3_P2.54",
+      "position_mm": [
+        132.394,
+        115.725
+      ],
+      "rotation_deg": 0.0,
+      "bounds_by_layer_mm": {
+        "F.CrtYd": [
+          130.874,
+          114.205,
+          138.994,
+          117.245
+        ],
+        "F.Fab": [
+          131.124,
+          114.455,
+          138.744,
+          116.995
+        ]
+      },
+      "pads": [
+        {
+          "ref": "JP3",
+          "pin": "1",
+          "kind": "thru_hole",
+          "shape": "rect",
+          "local_mm": [
+            0.0,
+            0.0
+          ],
+          "position_mm": [
+            132.394,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "3V3",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "JP3",
+          "pin": "2",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            2.54,
+            0.0
+          ],
+          "position_mm": [
+            134.934,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "TOF2_VIN",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        },
+        {
+          "ref": "JP3",
+          "pin": "3",
+          "kind": "thru_hole",
+          "shape": "circle",
+          "local_mm": [
+            5.08,
+            0.0
+          ],
+          "position_mm": [
+            137.474,
+            115.725
+          ],
+          "size_mm": [
+            1.8,
+            1.8
+          ],
+          "drill_mm": [
+            1.0
+          ],
+          "net": "+5V_ESP",
+          "center_to_edge_mm": 16.51,
+          "center_inside_board": true,
+          "annular_ring_nominal_mm": 0.4
+        }
+      ],
+      "pad_vs_library_differences": []
+    }
+  ],
+  "tracks_count": 336,
+  "vias_count": 51,
+  "zones_count": 1,
+  "track_width_counts": {
+    "0.508": 120,
+    "0.254": 205,
+    "2.032": 11
+  },
+  "via_size_drill_counts": {
+    "[0.7, 0.3]": 51
+  },
+  "pads_outside_board": [],
+  "courtyard_overlap_bbox": [],
+  "fab_overlap_bbox": []
+}

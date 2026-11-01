@@ -1,19 +1,55 @@
 {
-  "status": "DRAFT_NOT_FOR_FABRICATION",
+  "status": "R3_BARE_PCB_NATIVE_CHECKS_PASSED_BREADBOARD_INPUTS_VERIFIED_FULL_CARRIER_UNVERIFIED",
   "scope": "Independent low-voltage KiCad carrier; external ESP32 dev board, LCD, sensors and relays; no AC/L, AC/N, PE or mains contact copper on carrier",
   "schema_version": 1,
   "sources": {
     "main/main.c": {
-      "sha256": "8f360c462ad7e9d464772f240f070539cb5ad8756e91b32f79ed1bc587c55580",
-      "lines": "19-49,187-243,425-485"
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
     },
     "main/lcd_display.c": {
       "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
-      "lines": "19-41"
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
     },
     "esp32_symbol": "/workspace/My_Electronics_Library/Symbols/ESP32_Custom.kicad_sym",
     "esp32_footprint": "/workspace/My_Electronics_Library/Footprints/ESP32_Custom.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod",
-    "power_connections": "docs/wiring/power_connections.json (historical servo-return field not used)"
+    "power_connections": "docs/wiring/power_connections.json (historical servo-return field not used)",
+    "main/expansion_sensors.c": {
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "main/expansion_sensors.h": {
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "main/dht11_decode.c": {
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "main/dht11_decode.h": {
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "main/lcd_display.h": {
+      "sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "CMakeLists.txt": {
+      "sha256": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "sdkconfig": {
+      "sha256": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    },
+    "sdkconfig.defaults": {
+      "sha256": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf",
+      "verification": "R3 source_comparison: compile passed, HC/LCD control preserved; new inputs monitor only"
+    }
   },
   "esp32": {
     "symbol": "YD-ESP32-S3_Type-A_V1.5_N16R8",
@@ -225,8 +261,8 @@
         "pad": "J2.4",
         "name": "GPIO1",
         "gpio": 1,
-        "net": null,
-        "use": "servo signal left unconnected; current firmware still emits pulses",
+        "net": "WATER_ADC",
+        "use": "Water analog S, ADC1_CH0; R3 firmware removes legacy servo PWM",
         "library_pin_type": "bidirectional"
       },
       {
@@ -241,8 +277,8 @@
         "pad": "J2.6",
         "name": "GPIO42",
         "gpio": 42,
-        "net": null,
-        "use": "unused-no-connect",
+        "net": "DHT11_DAT",
+        "use": "DHT11 DAT; R3 monitoring task, not part of relay activation conditions",
         "library_pin_type": "bidirectional"
       },
       {
@@ -413,6 +449,7 @@
       "48": "J2.16"
     },
     "firmware_used_gpio": [
+      1,
       2,
       4,
       5,
@@ -434,6 +471,7 @@
       39,
       40,
       41,
+      42,
       47
     ],
     "reserved_gpio": [
@@ -441,7 +479,34 @@
       36,
       37
     ],
-    "servo_gpio_1": "NC on carrier; firmware unchanged"
+    "servo_gpio_1": "R3 uses WATER_ADC. Legacy R2 PWM firmware is incompatible while water S connected; use ADC-compatible R3 firmware or independent demo.",
+    "carrier_signal_gpio": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      38,
+      39,
+      40,
+      41,
+      42,
+      47
+    ],
+    "firmware_carrier_compatibility": "R3 GPIO1 ADC / GPIO42 DHT mapping and application build verified. Full-system physical test pending. Future ToF3 software deferred; HC remains active."
   },
   "components": {
     "A1": {
@@ -474,9 +539,9 @@
         "J2.1": "GND",
         "J2.2": null,
         "J2.3": null,
-        "J2.4": null,
+        "J2.4": "WATER_ADC",
         "J2.5": "GPIO2_K2_DRIVE",
-        "J2.6": null,
+        "J2.6": "DHT11_DAT",
         "J2.7": "LCD_RD",
         "J2.8": "LCD_WR",
         "J2.9": "LCD_RS",
@@ -508,7 +573,8 @@
         "2": "COM",
         "3": "+24V"
       },
-      "verification": "project-defined pin order; terminal model/current rating pending"
+      "verification": "2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified",
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Power_VERIFY"
     },
     "JP1": {
       "kind": "removable external-5V supply link",
@@ -583,8 +649,8 @@
         "2": "TOF1_VIN",
         "3": "+5V_ESP"
       },
-      "assembly_default": "OPEN / no shunt",
-      "verification": "VIN and I2C pull-up levels unverified; choose rail only after actual module check"
+      "assembly_default": "SHUNT 1-2: 3V3; both ToF VIN=3.3V confirmed by user 2026-10-31; verify I2C levels",
+      "verification": "Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured."
     },
     "JP3": {
       "kind": "ToF2 VIN selection jumper",
@@ -593,8 +659,8 @@
         "2": "TOF2_VIN",
         "3": "+5V_ESP"
       },
-      "assembly_default": "OPEN / no shunt",
-      "verification": "VIN and I2C pull-up levels unverified; choose rail only after actual module check"
+      "assembly_default": "SHUNT 1-2: 3V3; both ToF VIN=3.3V confirmed by user 2026-10-31; verify I2C levels",
+      "verification": "Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured."
     },
     "J5": {
       "kind": "HC-SR04 four-wire cable header",
@@ -650,7 +716,8 @@
         "1": "TO_K2_COM",
         "2": "FROM_K2_NO"
       },
-      "verification": "24V DC only; external NC unused; terminal and relay motor-current ratings pending"
+      "verification": "2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified",
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
     },
     "J9": {
       "kind": "24V motor cable terminal",
@@ -662,11 +729,12 @@
         "1": "MOTOR+",
         "2": "MOTOR-"
       },
-      "verification": "JGB37-555 24V/7rpm listing: 0.14A no load,0.65A rated,3A stall; not measured"
+      "verification": "2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified",
+      "footprint": "CarrierDraft:Socket_1x2_P2.54_Power_VERIFY"
     },
     "Q2": {
       "kind": "NPN interface",
-      "value": "S9014 / original 2N3904 / image CS9013 NOT interchangeable by assumed pin order",
+      "value": "S9014 C331 / EBC VERIFY",
       "pins": {
         "E": "GND",
         "B": "Q2_BASE",
@@ -708,11 +776,12 @@
     },
     "R5": {
       "kind": "resistor",
-      "value": "20k",
+      "value": "15k",
       "pins": {
         "1": "HC_ECHO_DIV",
         "2": "GND"
-      }
+      },
+      "verification": "0.25W axial, +/-5% or better; replaces previous 20k for ECHO input margin"
     },
     "D1": {
       "kind": "flyback diode candidate",
@@ -722,6 +791,60 @@
         "A": "GND"
       },
       "verification": "band K to switched motor+; pulse/thermal validation pending; 3A average rectifier rating does not alone prove suitability"
+    },
+    "J10": {
+      "kind": "DHT11 external 3V3 female socket",
+      "value": "DHT11 EXT 3V3",
+      "pins": {
+        "1": "3V3",
+        "2": "DHT11_DAT",
+        "3": "GND"
+      },
+      "pin_labels": {
+        "1": "VCC_3V3",
+        "2": "DAT_GPIO42",
+        "3": "GND"
+      },
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY",
+      "verification": "3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+    },
+    "J11": {
+      "kind": "Water sensor external 3V3 female socket",
+      "value": "WATER EXT 3V3",
+      "pins": {
+        "1": "WATER_ADC",
+        "2": "3V3",
+        "3": "GND"
+      },
+      "pin_labels": {
+        "1": "S_GPIO1_ADC1_CH0",
+        "2": "+_3V3",
+        "3": "-_GND"
+      },
+      "footprint": "CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY",
+      "verification": "3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+    },
+    "J12": {
+      "kind": "Future ToF3 external female socket; HC mutually exclusive",
+      "value": "TOF3 FUTURE / NOT WITH HC",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "TOF1_SCL",
+        "4": "TOF1_SDA",
+        "5": null,
+        "6": "HC_TRIG"
+      },
+      "pin_labels": {
+        "1": "VIN_3V3",
+        "2": "GND",
+        "3": "SCL_GPIO9",
+        "4": "SDA_GPIO8",
+        "5": "INT_NC",
+        "6": "XSHUT_GPIO5_HC_EXCLUSIVE"
+      },
+      "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
+      "verification": "Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04."
     }
   },
   "nets": {
@@ -740,6 +863,18 @@
       ],
       [
         "JP3",
+        "1"
+      ],
+      [
+        "J10",
+        "1"
+      ],
+      [
+        "J11",
+        "2"
+      ],
+      [
+        "J12",
         "1"
       ]
     ],
@@ -761,6 +896,10 @@
       [
         "J5",
         "2"
+      ],
+      [
+        "J12",
+        "6"
       ]
     ],
     "HC_ECHO_DIV": [
@@ -835,6 +974,10 @@
       [
         "J3",
         "4"
+      ],
+      [
+        "J12",
+        "4"
       ]
     ],
     "TOF1_SCL": [
@@ -844,6 +987,10 @@
       ],
       [
         "J3",
+        "3"
+      ],
+      [
+        "J12",
         "3"
       ]
     ],
@@ -991,6 +1138,28 @@
       [
         "D1",
         "A"
+      ],
+      [
+        "J10",
+        "3"
+      ],
+      [
+        "J11",
+        "3"
+      ],
+      [
+        "J12",
+        "2"
+      ]
+    ],
+    "WATER_ADC": [
+      [
+        "A1",
+        "J2.4"
+      ],
+      [
+        "J11",
+        "1"
       ]
     ],
     "GPIO2_K2_DRIVE": [
@@ -1001,6 +1170,16 @@
       [
         "R1",
         "1"
+      ]
+    ],
+    "DHT11_DAT": [
+      [
+        "A1",
+        "J2.6"
+      ],
+      [
+        "J10",
+        "2"
       ]
     ],
     "LCD_RD": [
@@ -1168,8 +1347,10 @@
     "K1": "GPIO7 HIGH activates external K1 H-trigger module",
     "K2": "GPIO2 HIGH drives Q2; collector pulls K2 IN LOW; low-trigger module activates",
     "enable": "ToF1<101mm and ToF2<101mm and HC<65mm, all valid for three consecutive cycles",
-    "disable": "Any inactive/invalid reading forces both off; servo-service errors can still force both off",
-    "tof_buses": "ToF1 I2C0, ToF2 I2C1; both address0x29; XSHUT configured only for ToF1"
+    "disable": "Inactive/invalid ToF1/ToF2/HC readings force both relays off; HC threshold and control retained in R3.",
+    "tof_buses": "ToF1 I2C0, ToF2 I2C1; both address0x29; XSHUT configured only for ToF1",
+    "expansion_monitoring": "DHT11 GPIO42 and water ADC1_CH0 GPIO1 run in a separate R3 diagnostic task; original ToF1/ToF2/HC relay conditions and LCD remain. Integrated firmware compiled, flashed and passed 35s input monitoring; LCD live display confirmed by user. No new automatic control logic.",
+    "future_tof3": "UNIMPLEMENTED reservation. After user requests HC replacement: share ToF1 bus0 GPIO8/9, separate XSHUT GPIO10/5, sequential boot readdress to0x30/0x31; ToF2 bus1 remains0x29."
   },
   "power_topology": {
     "direct_5v": [
@@ -1185,18 +1366,60 @@
     ],
     "common": "One DC GND net; motor return must use direct low-impedance path to J1 COM, not ESP32 thin return",
     "electrical_note": "+5V_IN and +5V_ESP intentionally connect only through removable JP1. Distinct net names preserve original physical branch description; they are same potential with shunt fitted.",
-    "supply_limit": "Existing D-50B 24V1A cannot be assumed to meet motor startup/stall demand; 5V6A does not add to24V capacity"
+    "supply_limit": "Existing D-50B 24V1A cannot be assumed to meet motor startup/stall demand; 5V6A does not add to24V capacity",
+    "new_3v3_branches": [
+      "J10 DHT11 VCC",
+      "J11 water +",
+      "J12 future ToF3 VIN (not physically tested)"
+    ]
   },
   "pending_before_fabrication": [
-    "YD V1.5 individual pin verification and sockets/hole/height",
-    "Actual connector part numbers, pitch/current ratings and cable mapping",
-    "LCD module input-voltage/logic-level and native physical pin order",
-    "ToF1/2 VIN and pull-up voltage; JP2/JP3 default OPEN",
-    "Q2 actual vendor,type and E/B/C physical pad order",
-    "K1 input compatibility and K2 IN current/threshold verification",
-    "24V supply startup capability and motor current measurement",
-    "K2 DC motor load rating; D1 pulse/thermal validation",
-    "Copper weight,track widths,terminal capacities and overcurrent protection",
-    "Actual module/mechanical clearance,RF antenna and USB access"
-  ]
+    "Actual socket-tail dimensions and board fit: print current 1:1 drawing and trial insert; 2.54mm pitch confirmed",
+    "User retained unknown-brand power sockets and mating cables: current/thermal ratings pending",
+    "ToF VIN=3.3V user-confirmed, JP2/JP3 1-2. Verify actual I2C pull-up / XSHUT levels",
+    "S9014 C331 manufacturer and physical E/B/C mapping / formed leads require verification",
+    "K1 3.3V input and reset-OFF behavior; HW307 K2 IN sink current / threshold require verification",
+    "USB-only mode: JP1 open, external5V/24V off, J7 K2 disconnected; R3 stays+5V_IN per user topology",
+    "D50B light-load cross regulation,24V1A motor startup and actual current measurement",
+    "K2 DC motor load rating, 1N5408 flyback transient/thermal, current path/contact/cable/fault protection",
+    "Bare-PCB first physical energization and final assembly/mechanical/RF clearance not performed",
+    "J12 future ToF3 is untested; HC J5 OR ToF3 J12 only, shared GPIO5. User must request future HC replacement and compile.",
+    "Added third-ToF 3V3 regulator capacity, actual I2C pull-up/XSHUT voltage, sensor addressing, optical interaction and physical module still need test.",
+    "R3 diagnostic firmware compiles, but full application and the new physical carrier still need bring-up. Legacy R2 GPIO1 PWM firmware is incompatible with water S attached."
+  ],
+  "fabrication_revision": {
+    "id": "R3",
+    "date": "2026-10-31",
+    "power_header_pitch_mm": 2.54,
+    "echo_divider_ohms": {
+      "R4": 10000,
+      "R5": 15000
+    },
+    "operating_5V_condition": [
+      4.75,
+      5.25
+    ],
+    "operating_3V3_condition": [
+      3.2,
+      3.4
+    ],
+    "electrical_assumptions_require_measurement": true,
+    "tof_VIN_user_confirmed_V": {
+      "ToF1": 3.3,
+      "ToF2": 3.3
+    },
+    "added_external_sockets": [
+      "J10",
+      "J11",
+      "J12"
+    ],
+    "existing_HC_preserved": true,
+    "future_ToF3_implemented": false,
+    "breadboard_hardware_gate": "reports/expansion_r3_2026-10-31/hardware_gate.json",
+    "production_firmware_integration": "DHT_WATER_MONITORING_BUILD_AND_BREADBOARD_RUNTIME_PASSED_HC_RETAINED_FUTURE_TOF3_DEFERRED",
+    "firmware_source_comparison_sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+    "native_cad_validation": "reports/expansion_r3_2026-10-31/native_cad_validation.json",
+    "integrated_runtime_evidence": "reports/expansion_r3_2026-10-31/integrated_runtime_result.json",
+    "manufactured_carrier_tested": false
+  }
 }

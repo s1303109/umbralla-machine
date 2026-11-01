@@ -1,0 +1,212 @@
+                    50W Dual Output Switching Power Supply                                                                                 D - 5 0 series
+                                                                                          Features :
+                                                                                          AC input selectable by switch
+                                                                                          Protections: Short circuit / Overload
+                                                                                          Cooling by free air convection
+                                                                                          100% full load burn-in test
+                                                                                          Fixed switching frequency at 24KHz
+                                                                                          1 year warranty
+
+
+
+
+SPECIFICATION
+MODEL                                    D-50A                                                               D-50B
+          OUTPUT NUMBER                  CH1                               CH2                               CH1                                 CH2
+          DC VOLTAGE                     5V                                12V                               5V                                  24V
+          RATED CURRENT                  6A                                2A                                6A                                  1A
+          CURRENT RANGE                  1 ~ 6A                            0.3 ~ 2A                          1 ~ 6A                              0.2 ~ 1A
+          RATED POWER                    54W                                                                 54W
+          RIPPLE & NOISE (max.) Note.2 50mVp-p                             100mVp-p                          50mVp-p                             100mVp-p
+OUTPUT
+          VOLTAGE ADJ. RANGE       CH1 : 4.75 ~ 5.5V                                                         CH1 : 4.75 ~ 5.5V
+          VOLTAGE TOLERANCE Note.3 2.0%                                    +5,-8%                             2.0%                                8.0%
+          LINE REGULATION                 0.5%                              1.0%                              0.5%                                1.0%
+          LOAD REGULATION                 0.5%                              5.0%                              0.5%                                8.0%
+          SETUP, RISE TIME               200ms, 100ms at full load
+          HOLD UP TIME (Typ.)            24ms at full load
+          VOLTAGE RANGE                  85 ~ 132VAC/170 ~ 264VAC selected by switch             240 ~ 370VDC
+          FREQUENCY RANGE                47 ~ 63Hz
+          EFFICIENCY(Typ.)                73%                                                                73%
+INPUT
+          AC CURRENT (Typ.)               1A/115VAC    0.52A/230VAC
+          INRUSH CURRENT (Typ.)           COLD START 17A/115VAC     33A/230VAC
+          LEAKAGE CURRENT                 <0.5mA / 240VAC
+                                         105 ~ 150% rated output power
+PROTECTION OVERLOAD
+                                         Protection type : Fold back current limiting, recovers automatically after fault condition is removed
+            WORKING TEMP.                -10 ~ +60 (Refer to "Derating Curve")
+            WORKING HUMIDITY             20 ~ 90% RH non-condensing
+ENVIRONMENT STORAGE TEMP., HUMIDITY      -20 ~ +85   , 10 ~ 95% RH
+          TEMP. COEFFICIENT                0.03%/ (0 ~ 50 ) on +5V output
+          VIBRATION                      10 ~ 500Hz, 2G 10min./1cycle, period for 60min. each along X, Y, Z axes
+         SAFETY STANDARDS                Design refer to UL1012
+SAFETY & WITHSTAND VOLTAGE               I/P-O/P:1.5KVAC I/P-FG:1.5KVAC O/P-FG:0.5KVAC
+EMC      ISOLATION RESISTANCE            I/P-O/P, I/P-FG, O/P-FG:100M Ohms / 500VDC / 25          / 70% RH
+         EMC EMISSION                    Design refer to FCC Part15 J Conduction
+          MTBF                           408.9K hrs min. MIL-HDBK-217F (25            )
+OTHERS    DIMENSION                      159*97*38mm (L*W*H)
+          PACKING                         0.53Kg; 24pcs/13.6Kg/0.75CUFT
+           1. All parameters NOT specially mentioned are measured at 230VAC input, rated load and 25 of ambient temperature.
+NOTE
+           2. Ripple & noise are measured at 20MHz of bandwidth by using a 12" twisted pair-wire terminated with a 0.1uf & 47uf parallel capacitor.
+           3. Tolerance : includes set up tolerance, line regulation and load regulation.
+
+
+
+
+                                                                                                                                                   File Name:D-50-SPEC 2011-06-17
+                                     50W Dual Output Switching Power Supply                                                                                                                             D - 5 0 series
+   Mechanical Specification                                                                                                                                                                         Case No. 901           Unit:mm
+
+                                                                          152.5
+
+
+
+
+                                                                                                                                                     7
+                                                                                                                                              3.5
+                                     1
+
+                                     2
+           9.5
+
+
+
+
+                                                                     65
+
+                                     3
+
+                                     4
+
+
+
+
+                                                                                                                                                     84.5
+                                                                                                                                                            97
+           8.2
+
+
+
+
+                                     5
+                                                3
+                                     6    2-M
+
+                                     7
+
+
+
+
+                 3.5
+                 4.5
+                              24                               78
+                                                                          159
+
+                        6.5                                                150
+            9
+
+
+
+
+                                                                                                                               9
+
+
+
+
+                                                                                                                                                                    Terminal Pin No. Assignment
+                                              18.5
+
+
+
+
+                                                                                                                                                                        Pin No.     Assignment     Pin No.       Assignment
+                                                                                                                                               3.5
+
+
+
+
+                                                                                                        3-
+                                                                                                                                                            38
+                               3.5
+
+
+
+
+                                                                                                                               18
+
+
+
+
+                                                                                                             M3
+                                                                                                                                                     28.5
+
+
+
+
+                                                                                                                                                                           1           AC/L           4        DC OUTPUT +V2
+                                                                                                                                                                           2           AC/N          5,6       DC OUTPUT COM
+                                                                                                                                                                           3           FG             7        DC OUTPUT +V1
+                              22                                          117
+
+
+   Block Diagram                                                                                                                                                                                                    fosc : 24KHz
+                                                                                                                                                                    RECTIFIERS
+                                                                                230                                                                                     &                                                 +V2
+                                                                                115                                                                                   FILTER
+
+                                                EMI                          RECTIFIERS                            POWER                                            RECTIFIERS                                            +V1
+                  I/P                          FILTER                             &                               SWITCHING                                             &
+                                                                                                                                                                                                                          COM
+                                                                               FILTER                                                                                 FILTER
+
+
+
+                  FG
+                                                                                                                                                                               DETECTION
+                                                                                              O.L.P.              CONTROL
+                                                                                                                                                                                CIRCUIT
+
+
+   Derating Curve                                                                                                                        Static Characteristics (B)
+
+
+                                                                                                                                         25   5.2                                                                                300
+                 100                                                                  D-50B                                                                                                                            +5V
+                                                                                                                                                                                                                                       OUTPUT RIPPLE (mVp-p)
+
+
+
+
+                                                                                                                                         24   5.0                                                                                250
+                                                                                                                    OUTPUT VOLTAGE (V)
+
+
+
+
+                  80                                                                                                                                                                                                  +24V
+                                                                                                                                         23   4.8                                                                                200
+
+                  60                                           D-50A                                                                     22   4.6                                                                                150
+LOAD (%)
+
+
+
+
+                                                                                                                                         21   4.4                                                                                100
+                  40
+                                                                                                                                         20   4.2                                                                                50
+                                                                                                                                                                                                                     +24V
+                  20
+                                                                                                                                         19   4.0                                                                                25
+                                                                                                                                                                                                                       +5V
+                   -10         0         10          20   30        40       50        60     (VERTICAL)                                                    60    85     90       95 100    105   110   115   120   125    132
+                   -10         0                                                              (HORIZONTAL)                                                  120   170    180      190 200   210   220   230   240   250    264
+
+                                     AMBIENT TEMPERATURE ( )                                                                                                             INPUT VOLTAGE (V) 60Hz
+
+
+
+                                                                                                                                                                                                              File Name:D-50-SPEC 2011-06-17
+

@@ -1,0 +1,770 @@
+{
+  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "prior_R3_snapshot_sha256": "38f887773e580c695fef656b0a64863bc642bc7cfa45b6d0fe7732ca9140569b",
+  "prior_R3_snapshot_source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+  "method": "Native KiCad 10 pcbnew coordinates, pad geometry and un-stroked rectangular F.Fab/F.CrtYd envelopes; old snapshot read-only",
+  "native_footprints": 26,
+  "native_pads": 125,
+  "matched_historical_pads": 125,
+  "differences": [],
+  "all_125_pad_centers_sizes_holes_and_nets_match": true,
+  "all_footprint_positions_and_F_Fab_F_CrtYd_bounds_match": true,
+  "A1": {
+    "rows": [
+      {
+        "row": "J1",
+        "positions_mm": [
+          [
+            173.034,
+            80.165
+          ],
+          [
+            170.494,
+            80.165
+          ],
+          [
+            167.954,
+            80.165
+          ],
+          [
+            165.414,
+            80.165
+          ],
+          [
+            162.874,
+            80.165
+          ],
+          [
+            160.334,
+            80.165
+          ],
+          [
+            157.794,
+            80.165
+          ],
+          [
+            155.254,
+            80.165
+          ],
+          [
+            152.714,
+            80.165
+          ],
+          [
+            150.174,
+            80.165
+          ],
+          [
+            147.634,
+            80.165
+          ],
+          [
+            145.094,
+            80.165
+          ],
+          [
+            142.554,
+            80.165
+          ],
+          [
+            140.014,
+            80.165
+          ],
+          [
+            137.474,
+            80.165
+          ],
+          [
+            134.934,
+            80.165
+          ],
+          [
+            132.394,
+            80.165
+          ],
+          [
+            129.854,
+            80.165
+          ],
+          [
+            127.314,
+            80.165
+          ],
+          [
+            124.774,
+            80.165
+          ],
+          [
+            122.234,
+            80.165
+          ],
+          [
+            119.694,
+            80.165
+          ]
+        ],
+        "pin_count": 22,
+        "pitch_mm": [
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54
+        ],
+        "all_pitch_2p54mm": true
+      },
+      {
+        "row": "J2",
+        "positions_mm": [
+          [
+            173.034,
+            105.565
+          ],
+          [
+            170.494,
+            105.565
+          ],
+          [
+            167.954,
+            105.565
+          ],
+          [
+            165.414,
+            105.565
+          ],
+          [
+            162.874,
+            105.565
+          ],
+          [
+            160.334,
+            105.565
+          ],
+          [
+            157.794,
+            105.565
+          ],
+          [
+            155.254,
+            105.565
+          ],
+          [
+            152.714,
+            105.565
+          ],
+          [
+            150.174,
+            105.565
+          ],
+          [
+            147.634,
+            105.565
+          ],
+          [
+            145.094,
+            105.565
+          ],
+          [
+            142.554,
+            105.565
+          ],
+          [
+            140.014,
+            105.565
+          ],
+          [
+            137.474,
+            105.565
+          ],
+          [
+            134.934,
+            105.565
+          ],
+          [
+            132.394,
+            105.565
+          ],
+          [
+            129.854,
+            105.565
+          ],
+          [
+            127.314,
+            105.565
+          ],
+          [
+            124.774,
+            105.565
+          ],
+          [
+            122.234,
+            105.565
+          ],
+          [
+            119.694,
+            105.565
+          ]
+        ],
+        "pin_count": 22,
+        "pitch_mm": [
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54,
+          2.54
+        ],
+        "all_pitch_2p54mm": true
+      }
+    ],
+    "row_center_distances_mm": [
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4,
+      25.4
+    ],
+    "all_row_spacing_25p40mm": true,
+    "body_F_Fab_bbox_mm": [
+      117.794,
+      78.895,
+      174.944,
+      106.835
+    ],
+    "actual_board_version_dimensions_status": "YD-ESP32-S3 V1.5 body/header dimensions remain unmeasured; 22+22 holes at 2.54 mm pitch / 25.40 mm rows are verified CAD geometry only"
+  },
+  "connectors": {
+    "J1": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "J2": {
+      "pin_count": 16,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J3": {
+      "pin_count": 6,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J4": {
+      "pin_count": 4,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J5": {
+      "pin_count": 4,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J6": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J7": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "J8": {
+      "pin_count": 2,
+      "pitch_mm": [
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "J9": {
+      "pin_count": 2,
+      "pitch_mm": [
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "J10": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "J11": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "J12": {
+      "pin_count": 6,
+      "pitch_mm": [
+        2.54,
+        2.54,
+        2.54,
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.1
+      ]
+    },
+    "JP1": {
+      "pin_count": 2,
+      "pitch_mm": [
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "JP2": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    },
+    "JP3": {
+      "pin_count": 3,
+      "pitch_mm": [
+        2.54,
+        2.54
+      ],
+      "all_pitch_2p54mm": true,
+      "drill_mm": [
+        1.0
+      ]
+    }
+  },
+  "axial_components": {
+    "R1": {
+      "pitch_mm": 7.62,
+      "drill_mm": [
+        0.8
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        155.664,
+        109.345,
+        162.464,
+        111.945
+      ]
+    },
+    "R2": {
+      "pitch_mm": 7.62,
+      "drill_mm": [
+        0.8
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        155.664,
+        118.235,
+        162.464,
+        120.835
+      ]
+    },
+    "R3": {
+      "pitch_mm": 7.62,
+      "drill_mm": [
+        0.8
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        165.823999,
+        118.235,
+        172.624,
+        120.835
+      ]
+    },
+    "R4": {
+      "pitch_mm": 7.62,
+      "drill_mm": [
+        0.8
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        163.284,
+        73.785,
+        170.084,
+        76.384999
+      ]
+    },
+    "R5": {
+      "pitch_mm": 7.62,
+      "drill_mm": [
+        0.8
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        153.124,
+        73.785,
+        159.924,
+        76.384999
+      ]
+    },
+    "D1": {
+      "pitch_mm": 15.24,
+      "drill_mm": [
+        1.6
+      ],
+      "expected_pitch_matches": true,
+      "F_Fab_body_bbox_mm": [
+        104.784,
+        58.315,
+        114.284,
+        63.915
+      ]
+    }
+  },
+  "profile": {
+    "single_closed_loop": true,
+    "edge_count": 8,
+    "vertices_mm": [
+      [
+        86.674,
+        56.035
+      ],
+      [
+        178.114,
+        56.035
+      ],
+      [
+        178.114,
+        81.435
+      ],
+      [
+        174.304,
+        81.435
+      ],
+      [
+        174.304,
+        104.295
+      ],
+      [
+        178.114,
+        104.295
+      ],
+      [
+        178.114,
+        132.235
+      ],
+      [
+        86.674,
+        132.235
+      ],
+      [
+        86.674,
+        56.035
+      ]
+    ],
+    "bounds_mm": [
+      86.674,
+      56.035,
+      178.114,
+      132.235
+    ],
+    "area_mm2": 6880.631400000002,
+    "size_mm": [
+      91.44,
+      76.20000000000002
+    ],
+    "notch_mm": [
+      3.81,
+      22.86
+    ]
+  },
+  "minimum_hole_to_profile_edge_mm": 1.189999999999992,
+  "hole_counts": {
+    "footprints": 26,
+    "pads": 125,
+    "via_holes": 57,
+    "component_plated_holes": 122,
+    "mounting_nonplated_holes": 3,
+    "total_holes": 182,
+    "filled_zone_polygons": 7,
+    "copper_shapes": 775
+  },
+  "F_Fab_bbox_overlaps": [],
+  "F_CrtYd_bbox_overlaps": [],
+  "F_Fab_envelope_outside_pcb_profile": [
+    {
+      "ref": "A1",
+      "outside_profile_area_mm2": 14.630399999999687,
+      "bbox_mm": [
+        117.794,
+        78.895,
+        174.944,
+        106.835
+      ]
+    }
+  ],
+  "A1_notch_condition": "A1 generic body envelope protrudes 0.640 mm into the right USB-access notch; intended module overhang, not missing PCB outline. Actual connector/cable clearance and enclosure remain conditional.",
+  "conditional_Q2": {
+    "actual_marking": "S9014 C331; manufacturer/pinout/lead-form/body dimensions unverified",
+    "reference": "JSCJ S9014 TO-92 V1.1 conditional dimensions only, not identification of the actual part",
+    "reference_body_max_xyz_mm": [
+      4.7,
+      3.7,
+      4.7
+    ],
+    "lead_plane_A1_range_mm": [
+      1.1,
+      1.4
+    ],
+    "pose_boxes_mm": {
+      "centered": [
+        163.064,
+        112.605,
+        167.76399999999998,
+        116.30499999999999
+      ],
+      "flat_face_minus_y_A1_range_union": [
+        163.064,
+        113.05499999999999,
+        167.76399999999998,
+        117.055
+      ],
+      "flat_face_plus_y_A1_range_union": [
+        163.064,
+        111.85499999999999,
+        167.76399999999998,
+        115.855
+      ],
+      "both_flat_face_ranges_union": [
+        163.064,
+        111.85499999999999,
+        167.76399999999998,
+        117.055
+      ]
+    },
+    "resistor_body_boxes_mm": {
+      "R1": [
+        155.664,
+        109.345,
+        162.464,
+        111.945
+      ],
+      "R2": [
+        155.664,
+        118.235,
+        162.464,
+        120.835
+      ],
+      "R3": [
+        165.823999,
+        118.235,
+        172.624,
+        120.835
+      ]
+    },
+    "checks": [
+      {
+        "pose": "centered",
+        "resistor": "R1",
+        "gap_mm": 0.891964,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "centered",
+        "resistor": "R2",
+        "gap_mm": 2.021114,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "centered",
+        "resistor": "R3",
+        "gap_mm": 1.93,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_minus_y_A1_range_union",
+        "resistor": "R1",
+        "gap_mm": 1.261784,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_minus_y_A1_range_union",
+        "resistor": "R2",
+        "gap_mm": 1.323782,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_minus_y_A1_range_union",
+        "resistor": "R3",
+        "gap_mm": 1.18,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_plus_y_A1_range_union",
+        "resistor": "R1",
+        "gap_mm": 0.6,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_plus_y_A1_range_union",
+        "resistor": "R2",
+        "gap_mm": 2.454465,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "flat_face_plus_y_A1_range_union",
+        "resistor": "R3",
+        "gap_mm": 2.38,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "both_flat_face_ranges_union",
+        "resistor": "R1",
+        "gap_mm": 0.6,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "both_flat_face_ranges_union",
+        "resistor": "R2",
+        "gap_mm": 1.323782,
+        "xy_body_overlap": false
+      },
+      {
+        "pose": "both_flat_face_ranges_union",
+        "resistor": "R3",
+        "gap_mm": 1.18,
+        "xy_body_overlap": false
+      }
+    ],
+    "all_reference_body_envelopes_nonoverlapping": true,
+    "minimum_conditional_xy_body_gap_mm": 0.6,
+    "scope": "Disjoint XY bodies cannot collide at any height for the assumed pose; no assertion for actual lead forming, pin order, solder joints, mounting height or manufacturer dimensions"
+  },
+  "conditional_unbranded_headers": "User confirmed 2.54 mm pitch. Housing width/height, lead cross-section, hole insertion clearance and current rating remain unverified; pitch compliance does not establish actual fit.",
+  "not_physically_assembled_or_functionally_powered": true
+}

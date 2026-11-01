@@ -1,0 +1,146 @@
+[
+  {
+    "effective_pullup_ohm": 2200,
+    "assumed_bus_capacitance_pf": 50,
+    "ngspice_30_to_70_percent_rise_ns": 93.22620650988101,
+    "independent_RC_formula_rise_ns": 93.20276464259241,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": true,
+    "maximum_C_for_300ns_at_this_R_pf": 160.93943197415842,
+    "approximate_static_pullup_current_when_low_mA": 1.493212669683258
+  },
+  {
+    "effective_pullup_ohm": 2200,
+    "assumed_bus_capacitance_pf": 100,
+    "ngspice_30_to_70_percent_rise_ns": 186.41722583552212,
+    "independent_RC_formula_rise_ns": 186.40552928518483,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": true,
+    "maximum_C_for_300ns_at_this_R_pf": 160.93943197415842,
+    "approximate_static_pullup_current_when_low_mA": 1.493212669683258
+  },
+  {
+    "effective_pullup_ohm": 2200,
+    "assumed_bus_capacitance_pf": 200,
+    "ngspice_30_to_70_percent_rise_ns": 372.8176433337899,
+    "independent_RC_formula_rise_ns": 372.81105857036965,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 160.93943197415842,
+    "approximate_static_pullup_current_when_low_mA": 1.493212669683258
+  },
+  {
+    "effective_pullup_ohm": 2200,
+    "assumed_bus_capacitance_pf": 400,
+    "ngspice_30_to_70_percent_rise_ns": 745.6035590009628,
+    "independent_RC_formula_rise_ns": 745.6221171407393,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 160.93943197415842,
+    "approximate_static_pullup_current_when_low_mA": 1.493212669683258
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 50,
+    "ngspice_30_to_70_percent_rise_ns": 199.06951866268608,
+    "independent_RC_formula_rise_ns": 199.11499719099285,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": true,
+    "maximum_C_for_300ns_at_this_R_pf": 75.33335113684012,
+    "approximate_static_pullup_current_when_low_mA": 0.7006369426751592
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 100,
+    "ngspice_30_to_70_percent_rise_ns": 398.2138307918149,
+    "independent_RC_formula_rise_ns": 398.2299943819857,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 75.33335113684012,
+    "approximate_static_pullup_current_when_low_mA": 0.7006369426751592
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 200,
+    "ngspice_30_to_70_percent_rise_ns": 796.4567810735673,
+    "independent_RC_formula_rise_ns": 796.4599887639714,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 75.33335113684012,
+    "approximate_static_pullup_current_when_low_mA": 0.7006369426751592
+  },
+  {
+    "effective_pullup_ohm": 4700,
+    "assumed_bus_capacitance_pf": 400,
+    "ngspice_30_to_70_percent_rise_ns": 1592.9130545850508,
+    "independent_RC_formula_rise_ns": 1592.9199775279428,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 75.33335113684012,
+    "approximate_static_pullup_current_when_low_mA": 0.7006369426751592
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 50,
+    "ngspice_30_to_70_percent_rise_ns": 423.6576344609046,
+    "independent_RC_formula_rise_ns": 423.6489301936018,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 35.40667503431486,
+    "approximate_static_pullup_current_when_low_mA": 0.32967032967032966
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 100,
+    "ngspice_30_to_70_percent_rise_ns": 847.2838337965609,
+    "independent_RC_formula_rise_ns": 847.2978603872036,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 35.40667503431486,
+    "approximate_static_pullup_current_when_low_mA": 0.32967032967032966
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 200,
+    "ngspice_30_to_70_percent_rise_ns": 1694.5864891723688,
+    "independent_RC_formula_rise_ns": 1694.5957207744073,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 35.40667503431486,
+    "approximate_static_pullup_current_when_low_mA": 0.32967032967032966
+  },
+  {
+    "effective_pullup_ohm": 10000,
+    "assumed_bus_capacitance_pf": 400,
+    "ngspice_30_to_70_percent_rise_ns": 3389.1893949029536,
+    "independent_RC_formula_rise_ns": 3389.1914415488145,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 35.40667503431486,
+    "approximate_static_pullup_current_when_low_mA": 0.32967032967032966
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 50,
+    "ngspice_30_to_70_percent_rise_ns": 1906.4133486284352,
+    "independent_RC_formula_rise_ns": 1906.4201858712086,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 7.868150007625524,
+    "approximate_static_pullup_current_when_low_mA": 0.07331704065763163
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 100,
+    "ngspice_30_to_70_percent_rise_ns": 3812.841088919231,
+    "independent_RC_formula_rise_ns": 3812.840371742417,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 7.868150007625524,
+    "approximate_static_pullup_current_when_low_mA": 0.07331704065763163
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 200,
+    "ngspice_30_to_70_percent_rise_ns": 7625.680285633136,
+    "independent_RC_formula_rise_ns": 7625.680743484834,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 7.868150007625524,
+    "approximate_static_pullup_current_when_low_mA": 0.07331704065763163
+  },
+  {
+    "effective_pullup_ohm": 45000,
+    "assumed_bus_capacitance_pf": 400,
+    "ngspice_30_to_70_percent_rise_ns": 15251.361619789188,
+    "independent_RC_formula_rise_ns": 15251.361486969668,
+    "meets_Fast_mode_300ns_rise_limit_under_assumptions": false,
+    "maximum_C_for_300ns_at_this_R_pf": 7.868150007625524,
+    "approximate_static_pullup_current_when_low_mA": 0.07331704065763163
+  }
+]

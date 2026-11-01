@@ -1,0 +1,389 @@
+{
+  "method": "Static Shapely geometry from current KiCad10 S-expressions; NOT native KiCad DRC. Arc approximation with 64 segments per quadrant, <=0.0001mm geometric error on <=3mm diameter circles. Includes stored filled zones; does not refill, test native connectivity/parity, or infer physical component dimensions.",
+  "source_sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+  "copper_items": 665,
+  "holes": 164,
+  "board_valid": true,
+  "copper_outside_board": [],
+  "min_copper_edge_clearance_mm": 0.2505,
+  "closest_copper_to_edge": [
+    {
+      "clearance_mm": 0.2505,
+      "id": "zone0.0",
+      "net": "GND",
+      "layer": "B.Cu"
+    },
+    {
+      "clearance_mm": 0.2505,
+      "id": "zone0.4",
+      "net": "GND",
+      "layer": "B.Cu"
+    },
+    {
+      "clearance_mm": 0.523259,
+      "id": "A1.J2.1",
+      "net": "GND",
+      "layer": "F.Cu"
+    },
+    {
+      "clearance_mm": 0.523259,
+      "id": "A1.J2.1",
+      "net": "GND",
+      "layer": "B.Cu"
+    },
+    {
+      "clearance_mm": 0.523259,
+      "id": "A1.J1.1",
+      "net": "3V3",
+      "layer": "F.Cu"
+    },
+    {
+      "clearance_mm": 0.523259,
+      "id": "A1.J1.1",
+      "net": "3V3",
+      "layer": "B.Cu"
+    },
+    {
+      "clearance_mm": 0.762,
+      "id": "track0",
+      "net": "+24V",
+      "layer": "F.Cu"
+    },
+    {
+      "clearance_mm": 0.762,
+      "id": "track1",
+      "net": "+24V",
+      "layer": "F.Cu"
+    },
+    {
+      "clearance_mm": 0.762,
+      "id": "track2",
+      "net": "+24V",
+      "layer": "F.Cu"
+    },
+    {
+      "clearance_mm": 1.542051,
+      "id": "track129",
+      "net": "GND",
+      "layer": "B.Cu"
+    }
+  ],
+  "different_net_clearances_below_0p205mm": [],
+  "minimum_different_net_clearance": {
+    "clearance_mm": 0.231062,
+    "layer": "B.Cu",
+    "net1": "GND",
+    "net2": "LCD_WR"
+  },
+  "different_net_clearances_below_0p199mm": [],
+  "min_hole_to_hole_mm": 0.781061,
+  "closest_holes": [
+    [
+      0.7810610633844501,
+      "via37",
+      "A1.J1.22"
+    ],
+    [
+      0.7810619206658295,
+      "via17",
+      "A1.J1.7"
+    ],
+    [
+      0.7810627779475311,
+      "via37",
+      "A1.J1.21"
+    ],
+    [
+      0.8239999999999981,
+      "via0",
+      "A1.J2.22"
+    ],
+    [
+      0.9064415149997315,
+      "via47",
+      "A1.J2.18"
+    ],
+    [
+      0.9310618731571118,
+      "via16",
+      "R5.1"
+    ],
+    [
+      0.9310618731571263,
+      "via39",
+      "R2.2"
+    ],
+    [
+      1.0038880736883546,
+      "via2",
+      "A1.J2.21"
+    ],
+    [
+      1.0779999999999887,
+      "via5",
+      "A1.J1.8"
+    ],
+    [
+      1.09605051710727,
+      "via10",
+      "A1.J1.17"
+    ]
+  ],
+  "min_hole_to_edge_mm": 1.19,
+  "static_copper_continuity": [
+    {
+      "net": "+24V",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "+5V_ESP",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "+5V_IN",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "3V3",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "GND",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "GPIO2_K2_DRIVE",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "HC_ECHO_5V",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "HC_ECHO_DIV",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "HC_TRIG",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "K1_IN_H",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "K2_IN_L",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_CS",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D0",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D1",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D2",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D3",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D4",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D5",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D6",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_D7",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_RD",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_RS",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_RST",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "LCD_WR",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "MOTOR_SW24",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "Q2_BASE",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF1_SCL",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF1_SDA",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF1_VIN",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF1_XSHUT",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF2_SCL",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF2_SDA",
+      "connected_copper_groups": 1,
+      "group_items": null
+    },
+    {
+      "net": "TOF2_VIN",
+      "connected_copper_groups": 1,
+      "group_items": null
+    }
+  ],
+  "mounting_hole_head_disk_copper": [
+    {
+      "ref": "H2",
+      "radius_mm": 1.6,
+      "hits": []
+    },
+    {
+      "ref": "H2",
+      "radius_mm": 2.35,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 9.198161
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "radius_mm": 3.0,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 16.438802
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "radius_mm": 1.6,
+      "hits": []
+    },
+    {
+      "ref": "H1",
+      "radius_mm": 2.35,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 9.198161
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "radius_mm": 3.0,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 16.438802
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "radius_mm": 1.6,
+      "hits": []
+    },
+    {
+      "ref": "H3",
+      "radius_mm": 2.35,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 9.198161
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "radius_mm": 3.0,
+      "hits": [
+        {
+          "id": "zone0.0",
+          "layer": "B.Cu",
+          "net": "GND",
+          "area_mm2": 16.438802
+        }
+      ]
+    }
+  ]
+}

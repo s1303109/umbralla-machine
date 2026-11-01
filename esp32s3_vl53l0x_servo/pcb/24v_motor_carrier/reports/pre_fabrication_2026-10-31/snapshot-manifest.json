@@ -1,0 +1,82 @@
+{
+  "esp32s3_24v_carrier.kicad_pro": {
+    "sha256": "b2c32aa45e3461cc5cfc611e0789ce5419e49ec5b151f23ca532e7a3d3ddf2ae",
+    "mtime_utc": "2026-10-31T06:49:52.739562+00:00"
+  },
+  "esp32s3_24v_carrier.kicad_sch": {
+    "sha256": "9a53a18fed91bd4afc41ce14341363d08113e9cb90574ed4e13f8acbafaa6afb",
+    "mtime_utc": "2026-10-30T17:33:01.583849+00:00"
+  },
+  "sym-lib-table": {
+    "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+    "mtime_utc": "2026-10-30T17:33:01.565815+00:00"
+  },
+  "esp32s3_24v_carrier.kicad_pcb": {
+    "sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+    "mtime_utc": "2026-10-31T06:49:50.275892+00:00"
+  },
+  "design_contract.json": {
+    "sha256": "857008cf92ce9f0839a171a6a098dd3b568f525a6a56ab665c8bad27b14f26d0",
+    "mtime_utc": "2026-10-30T17:22:54.642718+00:00"
+  },
+  "component_layout.json": {
+    "sha256": "1e0d4a8b06b5b3c8a0654fa61b5c7f44447bf798f7569e369cb5f688b287b1ca",
+    "mtime_utc": "2026-10-30T17:33:02.422075+00:00"
+  },
+  "CarrierDraft.kicad_sym": {
+    "sha256": "f36b349050245d38a64ed47c3155359b37b4bee4dfe608cd8124c6f731d0baab",
+    "mtime_utc": "2026-10-30T17:33:01.563311+00:00"
+  },
+  "fp-lib-table": {
+    "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+    "mtime_utc": "2026-10-30T17:33:01.568822+00:00"
+  },
+  "CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+    "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+    "mtime_utc": "2026-10-30T17:33:01.535750+00:00"
+  },
+  "CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+    "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0",
+    "mtime_utc": "2026-10-30T17:39:38.058952+00:00"
+  },
+  "CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+    "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+    "mtime_utc": "2026-10-30T17:33:01.556293+00:00"
+  },
+  "CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+    "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+    "mtime_utc": "2026-10-30T17:33:01.525725+00:00"
+  },
+  "CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+    "sha256": "78f6c6a6c17b7d0ec52e8cb0e2d77c83de784fbe34093030269d18d3d96a597a",
+    "mtime_utc": "2026-10-30T17:33:01.554289+00:00"
+  },
+  "CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+    "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+    "mtime_utc": "2026-10-30T17:33:01.532244+00:00"
+  },
+  "CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+    "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+    "mtime_utc": "2026-10-30T17:39:38.084519+00:00"
+  },
+  "CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+    "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+    "mtime_utc": "2026-10-30T17:33:01.543264+00:00"
+  },
+  "CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+    "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+    "mtime_utc": "2026-10-30T17:33:01.539764+00:00"
+  },
+  "CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+    "sha256": "77d083bb6b63af69011e78c1eab11557f2305a7c71d8d7849dc4d3b7ce1d6226",
+    "mtime_utc": "2026-10-30T17:33:01.546264+00:00"
+  },
+  "CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+    "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+    "mtime_utc": "2026-10-30T17:33:01.528234+00:00"
+  },
+  "CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+    "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+    "mtime_utc": "2026-10-30T17:33:01.522225+00:00"
+  }
+}

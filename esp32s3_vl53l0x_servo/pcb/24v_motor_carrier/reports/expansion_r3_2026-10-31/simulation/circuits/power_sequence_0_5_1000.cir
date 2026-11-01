@@ -1,0 +1,17 @@
+power_sequence_0_5_1000
+VIN ext 0 0
+VESP esp 0 5
+R3 ext col 4.7k
+Rmodule esp col 1000
+Rbase base 0 47k
+Q2 col base 0 QGEN
+.model QGEN NPN(IS=1e-14 BF=60 VAF=80 IKF=0.05 ISE=1e-13 NE=1.5 BR=3 CJE=10p CJC=4p TF=0.6n TR=80n)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+op
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/expansion_r3_2026-10-31/simulation/raw/power_sequence_0_5_1000.dat v(col)
+quit
+.endc
+.end

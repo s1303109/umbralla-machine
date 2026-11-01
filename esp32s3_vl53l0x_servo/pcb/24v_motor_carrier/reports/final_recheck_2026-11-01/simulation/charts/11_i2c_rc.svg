@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#203847">
+<text x="90" y="32" font-size="21">ToF I2C release: assumed pull-ups and total bus capacitance</text>
+<line x1="90.00" x2="90.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="90.00" y="459" text-anchor="middle" font-size="13">0.9</text>
+<line x1="90" x2="965" y1="435.00" y2="435.00" stroke="#e1e8ec"/>
+<text x="80" y="440.00" text-anchor="end" font-size="13">-0.2962</text>
+<line x1="265.00" x2="265.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="265.00" y="459" text-anchor="middle" font-size="13">1.52</text>
+<line x1="90" x2="965" y1="362.00" y2="362.00" stroke="#e1e8ec"/>
+<text x="80" y="367.00" text-anchor="end" font-size="13">0.5022</text>
+<line x1="440.00" x2="440.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="440.00" y="459" text-anchor="middle" font-size="13">2.14</text>
+<line x1="90" x2="965" y1="289.00" y2="289.00" stroke="#e1e8ec"/>
+<text x="80" y="294.00" text-anchor="end" font-size="13">1.301</text>
+<line x1="615.00" x2="615.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="615.00" y="459" text-anchor="middle" font-size="13">2.76</text>
+<line x1="90" x2="965" y1="216.00" y2="216.00" stroke="#e1e8ec"/>
+<text x="80" y="221.00" text-anchor="end" font-size="13">2.099</text>
+<line x1="790.00" x2="790.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="790.00" y="459" text-anchor="middle" font-size="13">3.38</text>
+<line x1="90" x2="965" y1="143.00" y2="143.00" stroke="#e1e8ec"/>
+<text x="80" y="148.00" text-anchor="end" font-size="13">2.897</text>
+<line x1="965.00" x2="965.00" y1="70" y2="435" stroke="#e1e8ec"/>
+<text x="965.00" y="459" text-anchor="middle" font-size="13">4</text>
+<line x1="90" x2="965" y1="70.00" y2="70.00" stroke="#e1e8ec"/>
+<text x="80" y="75.00" text-anchor="end" font-size="13">3.696</text>
+<path d="M90.00,196.71 L965.00,196.71" stroke="#6c7a89" stroke-dasharray="7 5" fill="none"/>
+<text x="961" y="191.71" text-anchor="end" font-size="12" fill="#6c7a89">70% VDD</text>
+<path d="M90.00,317.40 L965.00,317.40" stroke="#9ba8b2" stroke-dasharray="7 5" fill="none"/>
+<text x="961" y="312.40" text-anchor="end" font-size="12" fill="#9ba8b2">30% VDD</text>
+<polyline points="99.26,406.55 119.09,406.55 119.63,406.55 119.66,406.45 121.17,399.25 138.83,326.69 167.05,246.14 195.28,195.02 223.51,162.57 251.73,141.98 279.96,128.91 308.18,120.61 336.41,115.35 364.63,112.00 392.86,109.88 421.09,108.54 449.31,107.68 477.54,107.14 505.76,106.80 533.99,106.58 562.22,106.44 590.44,106.35 618.67,106.29 646.89,106.26 675.12,106.24 703.34,106.22 731.57,106.21 759.80,106.21 788.02,106.20 816.25,106.20 844.47,106.20 872.70,106.20 900.93,106.20 929.15,106.20 957.38,106.20" stroke="#087f8c" stroke-width="2.4" fill="none"/>
+<polyline points="99.26,407.28 119.09,407.28 119.63,407.28 119.66,407.23 121.30,403.53 142.51,359.59 170.74,311.02 198.97,271.77 227.19,240.03 255.42,214.38 283.64,193.65 311.87,176.89 340.09,163.34 368.32,152.39 396.55,143.53 424.77,136.38 453.00,130.59 481.22,125.92 509.45,122.14 537.68,119.08 565.90,116.61 594.13,114.62 622.35,113.00 650.58,111.70 678.80,110.64 707.03,109.79 735.26,109.10 763.48,108.55 791.71,108.10 819.93,107.73 848.16,107.44 876.39,107.20 904.61,107.01 932.84,106.85 961.06,106.73" stroke="#db8c24" stroke-width="2.4" fill="none"/>
+<polyline points="99.26,407.85 119.09,407.85 119.64,407.85 119.75,407.83 126.45,406.24 154.68,399.64 182.91,393.19 211.13,386.89 239.36,380.72 267.58,374.68 295.81,368.78 324.03,363.01 352.26,357.37 380.49,351.85 408.71,346.45 436.94,341.17 465.16,336.01 493.39,330.96 521.62,326.02 549.84,321.19 578.07,316.46 606.29,311.84 634.52,307.32 662.74,302.90 690.97,298.58 719.20,294.35 747.42,290.21 775.65,286.17 803.87,282.21 832.10,278.35 860.32,274.56 888.55,270.86 916.78,267.24 945.00,263.70" stroke="#bf4937" stroke-width="2.4" fill="none"/>
+<text x="527.5" y="494" text-anchor="middle" font-size="15">Time (us)</text>
+<text x="22" y="265.0" transform="rotate(-90 22 265.0)" text-anchor="middle" font-size="15">SDA/SCL voltage (V)</text>
+<line x1="90" x2="113" y1="514" y2="514" stroke="#087f8c" stroke-width="3"/>
+<text x="120" y="518" font-size="12">2.2k, 100pF</text>
+<line x1="380" x2="403" y1="514" y2="514" stroke="#db8c24" stroke-width="3"/>
+<text x="410" y="518" font-size="12">4.7k, 100pF</text>
+<line x1="670" x2="693" y1="514" y2="514" stroke="#bf4937" stroke-width="3"/>
+<text x="700" y="518" font-size="12">45k, 100pF</text>
+</g></svg>

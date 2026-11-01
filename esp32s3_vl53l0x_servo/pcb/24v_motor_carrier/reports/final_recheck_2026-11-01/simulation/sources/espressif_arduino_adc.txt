@@ -1,0 +1,597 @@
+
+ 
+ 
+   
+         
+         
+         
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-F58JM78930');
+         
+
+   
+   ADC -  -  — Arduino ESP32 latest documentation 
+       
+       
+       
+       
+       
+       
+       
+
+  
+   
+  
+         
+         
+         
+         
+         
+         
+         
+         
+         
+     
+
+    
+        
+
+     
+        DOCUMENTATION_OPTIONS.PAGENAME = 'api/adc';
+        DOCUMENTATION_OPTIONS.PROJECT_SLUG = 'arduino-esp32';
+        DOCUMENTATION_OPTIONS.LATEST_BRANCH_NAME = 'master';
+        DOCUMENTATION_OPTIONS.LANGUAGES = ["en"];
+        DOCUMENTATION_OPTIONS.RELEASE = 'latest';
+        DOCUMENTATION_OPTIONS.LANGUAGE_URL = 'en';
+
+     
+
+     
+     
+     
+     
+      
+ 
+
+  
+   
+     
+       
+         
+
+          
+          
+           
+            Arduino ESP32
+               
+           
+
+          
+
+           
+             
+               Choose version... 
+             
+           
+
+          
+ 
+   
+     
+     
+     
+   
+ 
+         
+               Contents: 
+ 
+ Getting Started 
+ Libraries 
+ Supported Features and Peripherals 
+ Datasheet 
+ APIs 
+ ADC 
+ About 
+ Arduino-ESP32 ADC API 
+ 
+ 
+ BLE 
+ Bluetooth 
+ Console 
+ DAC 
+ Deep Sleep 
+ ESP Video 
+ ESP-NOW 
+ Ethernet 
+ GPIO 
+ I2C 
+ I2S 
+ ESP Insights 
+ LED Control (LEDC) 
+ Network API 
+ Preferences 
+ Pulse Counter 
+ ESP Rainmaker 
+ Reset Reason 
+ Remote Control (RMT) 
+ SDIO 
+ SD MMC 
+ Serial (UART) 
+ SigmaDelta 
+ SPI 
+ Timer 
+ TOUCH 
+ USB API 
+ USB CDC 
+ USB Host API 
+ USB MSC 
+ Wi-Fi API 
+ 
+ 
+ Matter APIs 
+ OpenThread APIs 
+ Zigbee APIs 
+ 
+ 
+ Guides 
+ Tutorials 
+ Advanced Utilities 
+ Third Party Tools 
+ Migration Guides 
+ FAQ 
+ Troubleshooting 
+ Contributing 
+ External Libraries Testing 
+ 
+
+         
+       
+     
+
+     
+           
+           Arduino ESP32 
+       
+
+       
+         
+           
+   
+       
+           Libraries 
+       ADC 
+       
+                Edit on GitHub 
+       
+   
+   
+ 
+           
+            
+             
+   
+ ADC  
+ 
+ About  
+ ADC (analog to digital converter) is a very common peripheral used to convert an analog signal such as voltage
+to a digital form so that it can be read and processed by a microcontroller. 
+ ADCs are very useful in control and monitoring applications since most sensors
+(e.g., temperature, pressure, force) produce analog output voltages. 
+ 
+ Note 
+ Each SoC or module has a different number of ADC’s with a different number of channels and pins available. Refer to datasheet of each board for more info. 
+ 
+ 
+ 
+ Arduino-ESP32 ADC API  
+ 
+ ADC OneShot mode  
+ The ADC OneShot mode API is fully compatible with Arduino’s  analogRead  function.
+When you call the  analogRead  or  analogReadMilliVolts  function, it returns the result of a single conversion on the requested pin. 
+ 
+ analogRead  
+ This function is used to get the ADC raw value for a given pin/ADC channel. 
+ uint16_t   analogRead ( uint8_t   pin ); 
+ 
+ 
+ 
+ pin  GPIO pin to read analog value 
+ 
+ This function will return analog raw value (non-calibrated). 
+ 
+ 
+ analogReadMilliVolts  
+ This function is used to get ADC raw value for a given pin/ADC channel and convert it to calibrated result in millivolts. 
+ uint32_t   analogReadMilliVolts ( uint8_t   pin ); 
+ 
+ 
+ 
+ pin  GPIO pin to read analog value 
+ 
+ This function will return analog value in millivolts (calibrated). 
+ 
+ 
+ analogReadResolution  
+ This function is used to set the resolution of  analogRead  return value. Default is 12 bits (range from 0 to 4095) for all chips.
+When different resolution is set, the values read will be shifted to match the given resolution. 
+ 
+ Note 
+ For  ESP32-S2 chip revision v0.0 , the default ADC resolution is 13 bits (0-8191) due to the  ADC-112 errata . This is fixed in later revisions (v1.0+), which use the standard 12-bit resolution. 
+ 
+ Range is 1 - 16 .The default value will be used, if this function is not used. 
+ 
+ Note 
+ For the ESP32, the resolution is between 9 to12 and it will change the ADC hardware resolution. Else value will be shifted. 
+ 
+ void   analogReadResolution ( uint8_t   bits ); 
+ 
+ 
+ 
+ bits  sets analog read resolution 
+ 
+ 
+ 
+ analogSetAttenuation  
+ This function is used to set the attenuation for all channels. 
+ Input voltages can be attenuated before being input to the ADCs.
+There are 4 available attenuation options, the higher the attenuation is, the higher the measurable input voltage could be. 
+ The measurable input voltage differs for each chip, see table below for detailed information. 
+ 
+ ESP32 ESP32-S2 ESP32-C3 ESP32-S3 
+ 
+ Attenuation 
+ Measurable input voltage range 
+ 
+ 
+ 
+ ADC_0db 
+ 100 mV ~ 950 mV 
+ 
+ ADC_2_5db 
+ 100 mV ~ 1250 mV 
+ 
+ ADC_6db 
+ 150 mV ~ 1750 mV 
+ 
+ ADC_11db 
+ 150 mV ~ 3100 mV 
+ 
+ 
+ 
+ 
+ 
+ Attenuation 
+ Measurable input voltage range 
+ 
+ 
+ 
+ ADC_0db 
+ 0 mV ~ 750 mV 
+ 
+ ADC_2_5db 
+ 0 mV ~ 1050 mV 
+ 
+ ADC_6db 
+ 0 mV ~ 1300 mV 
+ 
+ ADC_11db 
+ 0 mV ~ 2500 mV 
+ 
+ 
+ 
+ 
+ 
+ Attenuation 
+ Measurable input voltage range 
+ 
+ 
+ 
+ ADC_0db 
+ 0 mV ~ 750 mV 
+ 
+ ADC_2_5db 
+ 0 mV ~ 1050 mV 
+ 
+ ADC_6db 
+ 0 mV ~ 1300 mV 
+ 
+ ADC_11db 
+ 0 mV ~ 2500 mV 
+ 
+ 
+ 
+ 
+ 
+ Attenuation 
+ Measurable input voltage range 
+ 
+ 
+ 
+ ADC_0db 
+ 0 mV ~ 950 mV 
+ 
+ ADC_2_5db 
+ 0 mV ~ 1250 mV 
+ 
+ ADC_6db 
+ 0 mV ~ 1750 mV 
+ 
+ ADC_11db 
+ 0 mV ~ 3100 mV 
+ 
+ 
+ 
+ 
+ void   analogSetAttenuation ( adc_attenuation_t   attenuation ); 
+ 
+ 
+ 
+ attenuation  sets the attenuation. 
+ 
+ 
+ 
+ analogSetPinAttenuation  
+ This function is used to set the attenuation for a specific pin/ADC channel. For more information refer to  analogSetAttenuation . 
+ void   analogSetPinAttenuation ( uint8_t   pin ,   adc_attenuation_t   attenuation ); 
+ 
+ 
+ 
+ pin  selects specific pin for attenuation settings. 
+ attenuation  sets the attenuation. 
+ 
+ 
+ 
+ analogSetWidth  
+ 
+ Note 
+ This function is only available for ESP32 chip. 
+ 
+ This function is used to set the hardware sample bits and read resolution.
+Default is 12 bits (0 - 4095).
+Range is 9 - 12. 
+ void   analogSetWidth ( uint8_t   bits ); 
+ 
+ 
+ 
+ 
+ 
+ ADC Continuous mode  
+ ADC Continuous mode is an API designed for performing analog conversions on multiple pins in the background,
+with the feature of receiving a callback upon completion of these conversions to access the results. 
+ This API allows you to specify the desired number of conversions per pin within a single cycle, along with its corresponding sampling rate.
+The outcome of the  analogContinuousRead  function is an array of  adc_continuous_result_t  structures.
+These structures hold both the raw average value and the average value in millivolts for each pin. 
+ 
+ analogContinuous  
+ This function is used to configure ADC continuous peripheral on selected pins. 
+ bool   analogContinuous ( const   uint8_t   pins [],   size_t   pins_count ,   uint32_t   conversions_per_pin ,   uint32_t   sampling_freq_hz ,   void   ( * userFunc )( void )); 
+ 
+ 
+ 
+ pins[]  array of pins to be set up 
+ pins_count  count of pins in array 
+ conversions_per_pin  sets how many conversions per pin will run each ADC cycle 
+ sampling_freq_hz  sets sampling frequency of ADC in Hz 
+ userFunc  sets callback function to be called after adc conversion is done (can be set to  NULL ) 
+ 
+ This function will return  true  if configuration is successful.
+If  false  is returned, error occurs and ADC continuous was not configured. 
+ 
+ 
+ analogContinuousRead  
+ This function is used to read ADC continuous data to the result buffer. The result buffer is an array of  adc_continuous_result_t . 
+ typedef   struct   { 
+      uint8_t   pin ;             /*!<ADC pin */ 
+      uint8_t   channel ;         /*!<ADC channel */ 
+      int   avg_read_raw ;        /*!<ADC average raw data */ 
+      int   avg_read_mvolts ;     /*!<ADC average voltage in mV */ 
+ }   adc_continuous_result_t ; 
+ 
+ 
+ bool   analogContinuousRead ( adc_continuous_result_t   **   buffer ,   uint32_t   timeout_ms ); 
+ 
+ 
+ 
+ buffer  conversion result buffer to read from ADC in adc_continuous_result_t format. 
+ timeout_ms  time to wait for data in milliseconds. 
+ 
+ This function will return  true  if reading is successful and  buffer  is filled with data.
+If  false  is returned, reading has failed and  buffer  is set to NULL. 
+ 
+ 
+ analogContinuousStart  
+ This function is used to start ADC continuous conversions. 
+ bool   analogContinuousStart (); 
+ 
+ 
+ This function will return  true  if ADC continuous is successfully started.
+If  false  is returned, starting ADC continuous has failed. 
+ 
+ 
+ analogContinuousStop  
+ This function is used to stop ADC continuous conversions. 
+ bool   analogContinuousStop (); 
+ 
+ 
+ This function will return  true  if ADC continuous is successfully stopped.
+If  false  is returned, stopping ADC continuous has failed. 
+ 
+ 
+ analogContinuousDeinit  
+ This function is used to deinitialize ADC continuous peripheral. 
+ bool   analogContinuousDeinit (); 
+ 
+ 
+ This function will return  true  if ADC continuous is successfully deinitialized.
+If  false  is returned, deinitilization of ADC continuous has failed. 
+ 
+ 
+ analogContinuousSetAtten  
+ This function is used to set the attenuation for ADC continuous peripheral. For more information refer to  analogSetAttenuation . 
+ void   analogContinuousSetAtten ( adc_attenuation_t   attenuation ); 
+ 
+ 
+ 
+ attenuation  sets the attenuation (default is 11 dB). 
+ 
+ 
+ 
+ analogContinuousSetWidth  
+ This function is used to set the hardware resolution bits.
+Default value for all chips is 12 bits (0 - 4095). 
+ 
+ Note 
+ This function will take effect only for ESP32 chip, as it allows to set resolution in range 9-12 bits. 
+ 
+ void   analogContinuousSetWidth ( uint8_t   bits ); 
+ 
+ 
+ 
+ bits  sets resolution bits. 
+ 
+ 
+ 
+ 
+ Example Applications  
+ Here is an example of how to use the ADC in OneShot mode or you can run Arduino example 01.Basics -> AnalogReadSerial. 
+ #include   <Arduino.h> 
+
+ void   setup ()   { 
+    // initialize serial communication at 115200 bits per second: 
+    Serial . begin ( 115200 ); 
+
+    //set the resolution to 12 bits (0-4095) 
+    analogReadResolution ( 12 ); 
+ } 
+
+ void   loop ()   { 
+    // read the analog / millivolts value for pin 2: 
+    int   analogValue   =   analogRead ( 2 ); 
+    int   analogVolts   =   analogReadMilliVolts ( 2 ); 
+
+    // print out the values you read: 
+    Serial . printf ( "ADC analog value = %d \n " ,   analogValue ); 
+    Serial . printf ( "ADC millivolts value = %d \n " ,   analogVolts ); 
+
+    delay ( 100 );    // delay in between reads for clear read from serial 
+ } 
+ 
+ 
+ Here is an example of how to use the ADC in Continuous mode. 
+ #include   <Arduino.h> 
+
+ // Define how many conversion per pin will happen and reading the data will be and average of all conversions 
+ #define CONVERSIONS_PER_PIN 5 
+
+ // Declare array of ADC pins that will be used for ADC Continuous mode - ONLY ADC1 pins are supported 
+ // Number of selected pins can be from 1 to ALL ADC1 pins. 
+ #ifdef CONFIG_IDF_TARGET_ESP32 
+ uint8_t   adc_pins []   =   { 36 ,   39 ,   34 ,   35 };    //some of ADC1 pins for ESP32 
+ #else 
+ uint8_t   adc_pins []   =   { 1 ,   2 ,   3 ,   4 };    //ADC1 common pins for ESP32S2/S3 + ESP32C3/C6 + ESP32H2 
+ #endif 
+
+ // Calculate how many pins are declared in the array - needed as input for the setup function of ADC Continuous 
+ uint8_t   adc_pins_count   =   sizeof ( adc_pins )   /   sizeof ( uint8_t ); 
+
+ // Flag which will be set in ISR when conversion is done 
+ volatile   bool   adc_coversion_done   =   false ; 
+
+ // Result structure for ADC Continuous reading 
+ adc_continuous_result_t   * result   =   NULL ; 
+
+ // ISR Function that will be triggered when ADC conversion is done 
+ void   ARDUINO_ISR_ATTR   adcComplete ()   { 
+    adc_coversion_done   =   true ; 
+ } 
+
+ void   setup ()   { 
+    // Initialize serial communication at 115200 bits per second: 
+    Serial . begin ( 115200 ); 
+
+    // Optional for ESP32: Set the resolution to 9-12 bits (default is 12 bits) 
+    analogContinuousSetWidth ( 12 ); 
+
+    // Optional: Set different attenaution (default is ADC_11db) 
+    analogContinuousSetAtten ( ADC_11db ); 
+
+    // Setup ADC Continuous with following input: 
+    // array of pins, count of the pins, how many conversions per pin in one cycle will happen, sampling frequency, callback function 
+    analogContinuous ( adc_pins ,   adc_pins_count ,   CONVERSIONS_PER_PIN ,   20000 ,   & adcComplete ); 
+
+    // Start ADC Continuous conversions 
+    analogContinuousStart (); 
+ } 
+
+ void   loop ()   { 
+    // Check if conversion is done and try to read data 
+    if   ( adc_coversion_done   ==   true )   { 
+      // Set ISR flag back to false 
+      adc_coversion_done   =   false ; 
+      // Read data from ADC 
+      if   ( analogContinuousRead ( & result ,   0 ))   { 
+
+        // Optional: Stop ADC Continuous conversions to have more time to process (print) the data 
+        analogContinuousStop (); 
+
+        for   ( int   i   =   0 ;   i   <   adc_pins_count ;   i ++ )   { 
+          Serial . printf ( " \n ADC PIN %u data:" ,   result [ i ]. pin ); 
+          Serial . printf ( " \n    Avg raw value = %d" ,   result [ i ]. avg_read_raw ); 
+          Serial . printf ( " \n    Avg millivolts value = %d" ,   result [ i ]. avg_read_mvolts ); 
+        } 
+
+        // Delay for better readability of ADC data 
+        delay ( 1000 ); 
+
+        // Optional: If ADC was stopped, start ADC conversions and wait for callback function to set adc_coversion_done flag to true 
+        analogContinuousStart (); 
+      }   else   { 
+        Serial . println ( "Error occurred during reading data. Set Core Debug Level to error or lower for more information." ); 
+      } 
+    } 
+ } 
+ 
+ 
+ 
+ 
+ 
+
+
+            
+           
+           
+          Previous 
+         Next  
+     
+
+   
+
+   
+     © Copyright 2016 - 2026, Espressif Systems (Shanghai) Co., Ltd. 
+   
+
+   
+         
+	    
+            
+            Built with  Sphinx  using a  theme   based on  Read the Docs Sphinx Theme .
+          
+
+    
+
+ 
+         
+       
+     
+   
+
+   
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+    
+
+ 

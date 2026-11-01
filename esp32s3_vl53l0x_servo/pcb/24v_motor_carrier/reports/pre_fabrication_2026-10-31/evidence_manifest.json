@@ -1,0 +1,16 @@
+{
+  "initial_pcb_sha256": "66a22a31e942c3b1eada9050a0f225921f89d6619bb0ffe2a730ef1d06b656c9",
+  "latest_verified_pcb_sha256": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+  "source_was_saved_again_during_review": true,
+  "agent_modified_original_design_files": false,
+  "requested_2p54_power_footprint_change_applied": false,
+  "native_kicad10_drc_run": false,
+  "pending_power_header_current_rating_by_user_choice": true,
+  "files": {
+    "esp32s3_24v_carrier.kicad_pcb": "2c6f8e2d4999394ecdf5862a2e6ec94eac7cecc62c0a2666f3dfe2ff94c85de6",
+    "esp32s3_24v_carrier.kicad_sch": "9a53a18fed91bd4afc41ce14341363d08113e9cb90574ed4e13f8acbafaa6afb"
+  },
+  "live_pcb_matches_latest_verified_snapshot": true,
+  "report_links_missing": [],
+  "sheet_is_a4_landscape_mm": true
+}

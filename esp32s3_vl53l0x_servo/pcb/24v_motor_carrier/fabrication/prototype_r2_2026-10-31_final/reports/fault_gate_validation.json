@@ -1,0 +1,9 @@
+{
+  "test": "Injected J1 5V-GND short on isolated copy",
+  "expected": "Native DRC blocks fabrication ZIP",
+  "result": "passed",
+  "native_error_count": 4,
+  "no_zip_created": true,
+  "source_working_board_was_not_modified": true,
+  "tested_revision": "Prior R2, before ToF labeling-only update; this is a release-helper rejection test, not a powered hardware test"
+}

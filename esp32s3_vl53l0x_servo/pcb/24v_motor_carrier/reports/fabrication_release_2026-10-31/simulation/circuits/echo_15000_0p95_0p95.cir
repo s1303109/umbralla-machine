@@ -1,0 +1,13 @@
+echo_15000_0p95_0p95
+VECHO echo 0 0
+R4 echo gpio 9500.0
+R5 gpio 0 14250.0
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+dc VECHO 0 5.5 0.01
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/fabrication_release_2026-10-31/simulation/raw/echo_15000_0p95_0p95.dat v(gpio)
+quit
+.endc
+.end

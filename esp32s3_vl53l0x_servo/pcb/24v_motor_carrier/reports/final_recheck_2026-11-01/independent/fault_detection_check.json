@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SYNTHETIC_FAULT_REJECTION",
+  "cases": [
+    {
+      "case": "synthetic_open_HC_TRIG",
+      "expected_fault_detected": true,
+      "description": "Deleted HC_TRIG non-flash copper on both layers in memory.",
+      "opens": {
+        "HC_TRIG": [
+          4,
+          105,
+          118
+        ]
+      },
+      "shorts": {}
+    },
+    {
+      "case": "synthetic_short_J1_power",
+      "expected_fault_detected": true,
+      "description": "Added a 0.30 mm copper bridge from J1 pin1 to pin3 in memory.",
+      "opens": {},
+      "shorts": {
+        "21": [
+          "+24V",
+          "+5V_IN",
+          "GND"
+        ]
+      }
+    }
+  ],
+  "physical_or_manufacturing_files_modified": false
+}

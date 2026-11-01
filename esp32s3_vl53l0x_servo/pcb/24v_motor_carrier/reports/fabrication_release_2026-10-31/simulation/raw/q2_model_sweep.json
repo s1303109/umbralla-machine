@@ -1,0 +1,362 @@
+[
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 5.0,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 2.64,
+    "base_v": 0.730193125,
+    "collector_v": 0.048285923,
+    "collector_a": 0.0109569843,
+    "calculated_base_a": 0.0012576685593971633,
+    "calculated_R1_gpio_source_a": 0.0012732045833333335
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 3.3,
+    "base_v": 0.732978343,
+    "collector_v": 0.041845958,
+    "collector_a": 0.0109712345,
+    "calculated_base_a": 0.0016957524874397162,
+    "calculated_R1_gpio_source_a": 0.0017113477713333331
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 4.99999999,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 2.64,
+    "base_v": 0.718779819,
+    "collector_v": 0.0337621002,
+    "collector_a": 0.00602288426,
+    "calculated_base_a": 0.0012655202663617022,
+    "calculated_R1_gpio_source_a": 0.0012808134540000001
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 3.3,
+    "base_v": 0.722687745,
+    "collector_v": 0.0293070208,
+    "collector_a": 0.00602828723,
+    "calculated_base_a": 0.0017028318349999998,
+    "calculated_R1_gpio_source_a": 0.00171820817
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 0,
+    "base_v": 7.27288651e-09,
+    "collector_v": 4.99999998,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.00333327283688e-12,
+    "calculated_R1_gpio_source_a": -4.848591006666667e-12
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 2.64,
+    "base_v": 0.70575911,
+    "collector_v": 0.0186455299,
+    "collector_a": 0.00205613355,
+    "calculated_base_a": 0.001274477775390071,
+    "calculated_R1_gpio_source_a": 0.0012894939266666666
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 3.3,
+    "base_v": 0.711550539,
+    "collector_v": 0.0166223651,
+    "collector_a": 0.00205696864,
+    "calculated_base_a": 0.001710493600829787,
+    "calculated_R1_gpio_source_a": 0.0017256329739999997
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 0,
+    "base_v": 7.27288648e-09,
+    "collector_v": 4.99999995,
+    "collector_a": 1.00139582e-11,
+    "calculated_base_a": -5.003333252198581e-12,
+    "calculated_R1_gpio_source_a": -4.848590986666667e-12
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 2.64,
+    "base_v": 0.701482926,
+    "collector_v": 0.0138837763,
+    "collector_a": 0.0010608758,
+    "calculated_base_a": 0.0012774195473617023,
+    "calculated_R1_gpio_source_a": 0.0012923447160000001
+  },
+  {
+    "BF_assumed": 60,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 3.3,
+    "base_v": 0.708075118,
+    "collector_v": 0.0127872954,
+    "collector_a": 0.00106110909,
+    "calculated_base_a": 0.0017128844932907802,
+    "calculated_R1_gpio_source_a": 0.0017279499213333333
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 5.0,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 2.64,
+    "base_v": 0.731653736,
+    "collector_v": 0.044623202,
+    "collector_a": 0.0109650891,
+    "calculated_base_a": 0.0012566637419007091,
+    "calculated_R1_gpio_source_a": 0.0012722308426666665
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 3.3,
+    "base_v": 0.734442809,
+    "collector_v": 0.0392304318,
+    "collector_a": 0.010977022,
+    "calculated_base_a": 0.0016947450179219856,
+    "calculated_R1_gpio_source_a": 0.0017103714606666665
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 4.99999999,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 2.64,
+    "base_v": 0.720121887,
+    "collector_v": 0.0320594939,
+    "collector_a": 0.00602494912,
+    "calculated_base_a": 0.0012645969997234045,
+    "calculated_R1_gpio_source_a": 0.0012799187420000002
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 3.3,
+    "base_v": 0.724040147,
+    "collector_v": 0.0280711229,
+    "collector_a": 0.00602978608,
+    "calculated_base_a": 0.001701901459156028,
+    "calculated_R1_gpio_source_a": 0.0017173065686666663
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 0,
+    "base_v": 7.27288651e-09,
+    "collector_v": 4.99999998,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.00333327283688e-12,
+    "calculated_R1_gpio_source_a": -4.848591006666667e-12
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 2.64,
+    "base_v": 0.707001824,
+    "collector_v": 0.0181508117,
+    "collector_a": 0.00205633775,
+    "calculated_base_a": 0.0012736228586666667,
+    "calculated_R1_gpio_source_a": 0.0012886654506666668
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 3.3,
+    "base_v": 0.712809027,
+    "collector_v": 0.0162671146,
+    "collector_a": 0.00205711528,
+    "calculated_base_a": 0.0017096278324893615,
+    "calculated_R1_gpio_source_a": 0.0017247939819999998
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 0,
+    "base_v": 7.27288648e-09,
+    "collector_v": 4.99999995,
+    "collector_a": 1.00139582e-11,
+    "calculated_base_a": -5.003333252198581e-12,
+    "calculated_R1_gpio_source_a": -4.848590986666667e-12
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 2.64,
+    "base_v": 0.702699699,
+    "collector_v": 0.0136490685,
+    "collector_a": 0.00106092574,
+    "calculated_base_a": 0.001276582476574468,
+    "calculated_R1_gpio_source_a": 0.0012915335340000001
+  },
+  {
+    "BF_assumed": 200,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 3.3,
+    "base_v": 0.709309296,
+    "collector_v": 0.0126251674,
+    "collector_a": 0.00106114359,
+    "calculated_base_a": 0.001712035448851064,
+    "calculated_R1_gpio_source_a": 0.001727127136
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 5.0,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 2.64,
+    "base_v": 0.732086896,
+    "collector_v": 0.043665347,
+    "collector_a": 0.0109672086,
+    "calculated_base_a": 0.0012563657523971632,
+    "calculated_R1_gpio_source_a": 0.0012719420693333334
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 500,
+    "drive_v": 3.3,
+    "base_v": 0.734877569,
+    "collector_v": 0.0385297309,
+    "collector_a": 0.0109785725,
+    "calculated_base_a": 0.0016944459277092197,
+    "calculated_R1_gpio_source_a": 0.0017100816206666665
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 0,
+    "base_v": 7.27288654e-09,
+    "collector_v": 4.99999999,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.003333293475177e-12,
+    "calculated_R1_gpio_source_a": -4.848591026666667e-12
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 2.64,
+    "base_v": 0.720519113,
+    "collector_v": 0.0315933651,
+    "collector_a": 0.00602551443,
+    "calculated_base_a": 0.0012643237307730496,
+    "calculated_R1_gpio_source_a": 0.0012796539246666668
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000,
+    "drive_v": 3.3,
+    "base_v": 0.724440694,
+    "collector_v": 0.0277292378,
+    "collector_a": 0.00603020071,
+    "calculated_base_a": 0.001701625905546099,
+    "calculated_R1_gpio_source_a": 0.001717039537333333
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 0,
+    "base_v": 7.27288651e-09,
+    "collector_v": 4.99999998,
+    "collector_a": 1.00139583e-11,
+    "calculated_base_a": -5.00333327283688e-12,
+    "calculated_R1_gpio_source_a": -4.848591006666667e-12
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 2.64,
+    "base_v": 0.70736876,
+    "collector_v": 0.0180116466,
+    "collector_a": 0.00205639519,
+    "calculated_base_a": 0.0012733704275177306,
+    "calculated_R1_gpio_source_a": 0.0012884208266666667
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 5000,
+    "drive_v": 3.3,
+    "base_v": 0.713180857,
+    "collector_v": 0.0161671024,
+    "collector_a": 0.00205715656,
+    "calculated_base_a": 0.0017093720345460989,
+    "calculated_R1_gpio_source_a": 0.001724546095333333
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 0,
+    "base_v": 7.27288648e-09,
+    "collector_v": 4.99999995,
+    "collector_a": 1.00139582e-11,
+    "calculated_base_a": -5.003333252198581e-12,
+    "calculated_R1_gpio_source_a": -4.848590986666667e-12
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 2.64,
+    "base_v": 0.703058722,
+    "collector_v": 0.0135828374,
+    "collector_a": 0.00106093983,
+    "calculated_base_a": 0.0012763354891205676,
+    "calculated_R1_gpio_source_a": 0.0012912941853333334
+  },
+  {
+    "BF_assumed": 600,
+    "module_equivalent_input_ohm": 1000000000000.0,
+    "drive_v": 3.3,
+    "base_v": 0.709673696,
+    "collector_v": 0.0125795965,
+    "collector_a": 0.00106115328,
+    "calculated_base_a": 0.001711784762326241,
+    "calculated_R1_gpio_source_a": 0.0017268842026666666
+  }
+]

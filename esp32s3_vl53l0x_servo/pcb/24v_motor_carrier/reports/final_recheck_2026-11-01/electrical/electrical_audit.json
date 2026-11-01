@@ -1,0 +1,960 @@
+{
+  "created_utc": "2026-11-01T09:28:11.289775+00:00",
+  "status": "PASS_STATIC_PIN_CONNECTIVITY_ONLY",
+  "release_scope": "Conditional bare-PCB prototype only; assembled system and loaded motor/mains operation NOT_VERIFIED",
+  "counts": {
+    "footprints": 26,
+    "physical_pads": 125,
+    "plated_pads": 122,
+    "NC_pads": 16,
+    "A1_unused_NC_pads": 13,
+    "mount_NPTH": 3,
+    "connected_pads": 106,
+    "functional_nets": 35,
+    "named_connector_pins": 63,
+    "firmware_used_GPIOs": 24,
+    "automated_checks": 158,
+    "failed_checks": 0
+  },
+  "all_125_pad_results_pass": true,
+  "checks": [
+    {
+      "check": "archived_native_endpoint_set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "fresh_native_endpoint_set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "old_fresh_endpoint_nets_equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "old_fresh_component_values_equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "all_63_connector_csv_endpoints_exactly_expected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_main_GPIO_constants",
+      "pass": true,
+      "detail": "{'TOF_1_SDA_PIN': 8, 'TOF_1_SCL_PIN': 9, 'TOF_1_XSHUT_PIN': 10, 'TOF_2_SDA_PIN': 11, 'TOF_2_SCL_PIN': 12, 'HC_SR04_TRIG_PIN': 5, 'HC_SR04_ECHO_PIN': 6, 'RELAY_PIN': 7, 'MOTOR_RELAY_PIN': 2}"
+    },
+    {
+      "check": "firmware_LCD_control_GPIO_constants",
+      "pass": true,
+      "detail": "{'LCD_RST_PIN': 4, 'LCD_CS_PIN': 38, 'LCD_RS_PIN': 39, 'LCD_WR_PIN': 40, 'LCD_RD_PIN': 41}"
+    },
+    {
+      "check": "firmware_LCD_D0_to_D7",
+      "pass": true,
+      "detail": "[13, 14, 15, 16, 17, 18, 21, 47]"
+    },
+    {
+      "check": "firmware_expansion_GPIO_constants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_water_ADC1_CH0_12bit_12dB",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_no_legacy_GPIO1_PWM_calls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_DHT_open_drain_with_3V3_weak_pullup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_relay_OFF_0_and_ON_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "firmware_thresholds_101_65_and_3cycles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "all_24_firmware_GPIOs_have_carrier_nets",
+      "pass": true,
+      "detail": "[1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 21, 38, 39, 40, 41, 42, 47]"
+    },
+    {
+      "check": "N16R8_PSRAM_USB_and_strapping_pins_unused_by_carrier",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "pad:J12:1",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:J12:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J12:3",
+      "pass": true,
+      "detail": "pcb='TOF1_SCL';expected='TOF1_SCL'"
+    },
+    {
+      "check": "pad:J12:4",
+      "pass": true,
+      "detail": "pcb='TOF1_SDA';expected='TOF1_SDA'"
+    },
+    {
+      "check": "pad:J12:5",
+      "pass": true,
+      "detail": "pcb='unconnected-(J12-INT_NC-Pad5)';expected=None"
+    },
+    {
+      "check": "pad:J12:6",
+      "pass": true,
+      "detail": "pcb='HC_TRIG';expected='HC_TRIG'"
+    },
+    {
+      "check": "pad:J11:1",
+      "pass": true,
+      "detail": "pcb='WATER_ADC';expected='WATER_ADC'"
+    },
+    {
+      "check": "pad:J11:2",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:J11:3",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:JP1:1",
+      "pass": true,
+      "detail": "pcb='+5V_IN';expected='+5V_IN'"
+    },
+    {
+      "check": "pad:JP1:2",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:H2:NPTH",
+      "pass": true,
+      "detail": "pcb=None;expected=None"
+    },
+    {
+      "check": "pad:J3:1",
+      "pass": true,
+      "detail": "pcb='TOF1_VIN';expected='TOF1_VIN'"
+    },
+    {
+      "check": "pad:J3:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J3:3",
+      "pass": true,
+      "detail": "pcb='TOF1_SCL';expected='TOF1_SCL'"
+    },
+    {
+      "check": "pad:J3:4",
+      "pass": true,
+      "detail": "pcb='TOF1_SDA';expected='TOF1_SDA'"
+    },
+    {
+      "check": "pad:J3:5",
+      "pass": true,
+      "detail": "pcb='unconnected-(J3-GPIO1_NC-Pad5)';expected=None"
+    },
+    {
+      "check": "pad:J3:6",
+      "pass": true,
+      "detail": "pcb='TOF1_XSHUT';expected='TOF1_XSHUT'"
+    },
+    {
+      "check": "pad:H1:NPTH",
+      "pass": true,
+      "detail": "pcb=None;expected=None"
+    },
+    {
+      "check": "pad:D1:A",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:D1:K",
+      "pass": true,
+      "detail": "pcb='MOTOR_SW24';expected='MOTOR_SW24'"
+    },
+    {
+      "check": "pad:J4:1",
+      "pass": true,
+      "detail": "pcb='TOF2_VIN';expected='TOF2_VIN'"
+    },
+    {
+      "check": "pad:J4:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J4:3",
+      "pass": true,
+      "detail": "pcb='TOF2_SCL';expected='TOF2_SCL'"
+    },
+    {
+      "check": "pad:J4:4",
+      "pass": true,
+      "detail": "pcb='TOF2_SDA';expected='TOF2_SDA'"
+    },
+    {
+      "check": "pad:J6:1",
+      "pass": true,
+      "detail": "pcb='+5V_IN';expected='+5V_IN'"
+    },
+    {
+      "check": "pad:J6:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J6:3",
+      "pass": true,
+      "detail": "pcb='K1_IN_H';expected='K1_IN_H'"
+    },
+    {
+      "check": "pad:J7:1",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:J7:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J7:3",
+      "pass": true,
+      "detail": "pcb='K2_IN_L';expected='K2_IN_L'"
+    },
+    {
+      "check": "pad:H3:NPTH",
+      "pass": true,
+      "detail": "pcb=None;expected=None"
+    },
+    {
+      "check": "pad:J5:1",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:J5:2",
+      "pass": true,
+      "detail": "pcb='HC_TRIG';expected='HC_TRIG'"
+    },
+    {
+      "check": "pad:J5:3",
+      "pass": true,
+      "detail": "pcb='HC_ECHO_5V';expected='HC_ECHO_5V'"
+    },
+    {
+      "check": "pad:J5:4",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J2:1",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J2:2",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:J2:3",
+      "pass": true,
+      "detail": "pcb='LCD_RST';expected='LCD_RST'"
+    },
+    {
+      "check": "pad:J2:4",
+      "pass": true,
+      "detail": "pcb='LCD_CS';expected='LCD_CS'"
+    },
+    {
+      "check": "pad:J2:5",
+      "pass": true,
+      "detail": "pcb='LCD_RS';expected='LCD_RS'"
+    },
+    {
+      "check": "pad:J2:6",
+      "pass": true,
+      "detail": "pcb='LCD_WR';expected='LCD_WR'"
+    },
+    {
+      "check": "pad:J2:7",
+      "pass": true,
+      "detail": "pcb='LCD_RD';expected='LCD_RD'"
+    },
+    {
+      "check": "pad:J2:8",
+      "pass": true,
+      "detail": "pcb='LCD_D0';expected='LCD_D0'"
+    },
+    {
+      "check": "pad:J2:9",
+      "pass": true,
+      "detail": "pcb='LCD_D1';expected='LCD_D1'"
+    },
+    {
+      "check": "pad:J2:10",
+      "pass": true,
+      "detail": "pcb='LCD_D2';expected='LCD_D2'"
+    },
+    {
+      "check": "pad:J2:11",
+      "pass": true,
+      "detail": "pcb='LCD_D3';expected='LCD_D3'"
+    },
+    {
+      "check": "pad:J2:12",
+      "pass": true,
+      "detail": "pcb='LCD_D4';expected='LCD_D4'"
+    },
+    {
+      "check": "pad:J2:13",
+      "pass": true,
+      "detail": "pcb='LCD_D5';expected='LCD_D5'"
+    },
+    {
+      "check": "pad:J2:14",
+      "pass": true,
+      "detail": "pcb='LCD_D6';expected='LCD_D6'"
+    },
+    {
+      "check": "pad:J2:15",
+      "pass": true,
+      "detail": "pcb='LCD_D7';expected='LCD_D7'"
+    },
+    {
+      "check": "pad:J2:16",
+      "pass": true,
+      "detail": "pcb='unconnected-(J2-NC-Pad16)';expected=None"
+    },
+    {
+      "check": "pad:R4:1",
+      "pass": true,
+      "detail": "pcb='HC_ECHO_5V';expected='HC_ECHO_5V'"
+    },
+    {
+      "check": "pad:R4:2",
+      "pass": true,
+      "detail": "pcb='HC_ECHO_DIV';expected='HC_ECHO_DIV'"
+    },
+    {
+      "check": "pad:A1:J1.1",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:A1:J1.2",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:A1:J1.3",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-EN-PadJ1.3)';expected=None"
+    },
+    {
+      "check": "pad:A1:J1.4",
+      "pass": true,
+      "detail": "pcb='LCD_RST';expected='LCD_RST'"
+    },
+    {
+      "check": "pad:A1:J1.5",
+      "pass": true,
+      "detail": "pcb='HC_TRIG';expected='HC_TRIG'"
+    },
+    {
+      "check": "pad:A1:J1.6",
+      "pass": true,
+      "detail": "pcb='HC_ECHO_DIV';expected='HC_ECHO_DIV'"
+    },
+    {
+      "check": "pad:A1:J1.7",
+      "pass": true,
+      "detail": "pcb='K1_IN_H';expected='K1_IN_H'"
+    },
+    {
+      "check": "pad:A1:J1.8",
+      "pass": true,
+      "detail": "pcb='LCD_D2';expected='LCD_D2'"
+    },
+    {
+      "check": "pad:A1:J1.9",
+      "pass": true,
+      "detail": "pcb='LCD_D3';expected='LCD_D3'"
+    },
+    {
+      "check": "pad:A1:J1.10",
+      "pass": true,
+      "detail": "pcb='LCD_D4';expected='LCD_D4'"
+    },
+    {
+      "check": "pad:A1:J1.11",
+      "pass": true,
+      "detail": "pcb='LCD_D5';expected='LCD_D5'"
+    },
+    {
+      "check": "pad:A1:J1.12",
+      "pass": true,
+      "detail": "pcb='TOF1_SDA';expected='TOF1_SDA'"
+    },
+    {
+      "check": "pad:A1:J1.13",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO3-PadJ1.13)';expected=None"
+    },
+    {
+      "check": "pad:A1:J1.14",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO46-PadJ1.14)';expected=None"
+    },
+    {
+      "check": "pad:A1:J1.15",
+      "pass": true,
+      "detail": "pcb='TOF1_SCL';expected='TOF1_SCL'"
+    },
+    {
+      "check": "pad:A1:J1.16",
+      "pass": true,
+      "detail": "pcb='TOF1_XSHUT';expected='TOF1_XSHUT'"
+    },
+    {
+      "check": "pad:A1:J1.17",
+      "pass": true,
+      "detail": "pcb='TOF2_SDA';expected='TOF2_SDA'"
+    },
+    {
+      "check": "pad:A1:J1.18",
+      "pass": true,
+      "detail": "pcb='TOF2_SCL';expected='TOF2_SCL'"
+    },
+    {
+      "check": "pad:A1:J1.19",
+      "pass": true,
+      "detail": "pcb='LCD_D0';expected='LCD_D0'"
+    },
+    {
+      "check": "pad:A1:J1.20",
+      "pass": true,
+      "detail": "pcb='LCD_D1';expected='LCD_D1'"
+    },
+    {
+      "check": "pad:A1:J1.21",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:A1:J1.22",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:A1:J2.1",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:A1:J2.2",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO43{slash}TX-PadJ2.2)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.3",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO44{slash}RX-PadJ2.3)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.4",
+      "pass": true,
+      "detail": "pcb='WATER_ADC';expected='WATER_ADC'"
+    },
+    {
+      "check": "pad:A1:J2.5",
+      "pass": true,
+      "detail": "pcb='GPIO2_K2_DRIVE';expected='GPIO2_K2_DRIVE'"
+    },
+    {
+      "check": "pad:A1:J2.6",
+      "pass": true,
+      "detail": "pcb='DHT11_DAT';expected='DHT11_DAT'"
+    },
+    {
+      "check": "pad:A1:J2.7",
+      "pass": true,
+      "detail": "pcb='LCD_RD';expected='LCD_RD'"
+    },
+    {
+      "check": "pad:A1:J2.8",
+      "pass": true,
+      "detail": "pcb='LCD_WR';expected='LCD_WR'"
+    },
+    {
+      "check": "pad:A1:J2.9",
+      "pass": true,
+      "detail": "pcb='LCD_RS';expected='LCD_RS'"
+    },
+    {
+      "check": "pad:A1:J2.10",
+      "pass": true,
+      "detail": "pcb='LCD_CS';expected='LCD_CS'"
+    },
+    {
+      "check": "pad:A1:J2.11",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO37{slash}RESERVED-PadJ2.11)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.12",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO36{slash}RESERVED-PadJ2.12)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.13",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO35{slash}RESERVED-PadJ2.13)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.14",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO0-PadJ2.14)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.15",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO45-PadJ2.15)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.16",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO48{slash}RGB-PadJ2.16)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.17",
+      "pass": true,
+      "detail": "pcb='LCD_D7';expected='LCD_D7'"
+    },
+    {
+      "check": "pad:A1:J2.18",
+      "pass": true,
+      "detail": "pcb='LCD_D6';expected='LCD_D6'"
+    },
+    {
+      "check": "pad:A1:J2.19",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO20{slash}USB_D+-PadJ2.19)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.20",
+      "pass": true,
+      "detail": "pcb='unconnected-(A1-GPIO19{slash}USB_D--PadJ2.20)';expected=None"
+    },
+    {
+      "check": "pad:A1:J2.21",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:A1:J2.22",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:Q2:B",
+      "pass": true,
+      "detail": "pcb='Q2_BASE';expected='Q2_BASE'"
+    },
+    {
+      "check": "pad:Q2:C",
+      "pass": true,
+      "detail": "pcb='K2_IN_L';expected='K2_IN_L'"
+    },
+    {
+      "check": "pad:Q2:E",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J8:1",
+      "pass": true,
+      "detail": "pcb='+24V';expected='+24V'"
+    },
+    {
+      "check": "pad:J8:2",
+      "pass": true,
+      "detail": "pcb='MOTOR_SW24';expected='MOTOR_SW24'"
+    },
+    {
+      "check": "pad:R5:1",
+      "pass": true,
+      "detail": "pcb='HC_ECHO_DIV';expected='HC_ECHO_DIV'"
+    },
+    {
+      "check": "pad:R5:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:R2:1",
+      "pass": true,
+      "detail": "pcb='Q2_BASE';expected='Q2_BASE'"
+    },
+    {
+      "check": "pad:R2:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:R1:1",
+      "pass": true,
+      "detail": "pcb='GPIO2_K2_DRIVE';expected='GPIO2_K2_DRIVE'"
+    },
+    {
+      "check": "pad:R1:2",
+      "pass": true,
+      "detail": "pcb='Q2_BASE';expected='Q2_BASE'"
+    },
+    {
+      "check": "pad:JP2:1",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:JP2:2",
+      "pass": true,
+      "detail": "pcb='TOF1_VIN';expected='TOF1_VIN'"
+    },
+    {
+      "check": "pad:JP2:3",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "pad:J10:1",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:J10:2",
+      "pass": true,
+      "detail": "pcb='DHT11_DAT';expected='DHT11_DAT'"
+    },
+    {
+      "check": "pad:J10:3",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J1:1",
+      "pass": true,
+      "detail": "pcb='+5V_IN';expected='+5V_IN'"
+    },
+    {
+      "check": "pad:J1:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:J1:3",
+      "pass": true,
+      "detail": "pcb='+24V';expected='+24V'"
+    },
+    {
+      "check": "pad:J9:1",
+      "pass": true,
+      "detail": "pcb='MOTOR_SW24';expected='MOTOR_SW24'"
+    },
+    {
+      "check": "pad:J9:2",
+      "pass": true,
+      "detail": "pcb='GND';expected='GND'"
+    },
+    {
+      "check": "pad:R3:1",
+      "pass": true,
+      "detail": "pcb='+5V_IN';expected='+5V_IN'"
+    },
+    {
+      "check": "pad:R3:2",
+      "pass": true,
+      "detail": "pcb='K2_IN_L';expected='K2_IN_L'"
+    },
+    {
+      "check": "pad:JP3:1",
+      "pass": true,
+      "detail": "pcb='3V3';expected='3V3'"
+    },
+    {
+      "check": "pad:JP3:2",
+      "pass": true,
+      "detail": "pcb='TOF2_VIN';expected='TOF2_VIN'"
+    },
+    {
+      "check": "pad:JP3:3",
+      "pass": true,
+      "detail": "pcb='+5V_ESP';expected='+5V_ESP'"
+    },
+    {
+      "check": "live_PCB_endpoint_set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly125_physical_pads_including3_NPTH",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "A1_has44_pads_13_unused_NC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "16_NC_total_including3_header_NC",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:R1:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:R2:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:R3:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:R4:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:R5:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "value:D1:PCB_XML_BOM_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "socket_pitch:J1:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54, 2.54]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "socket_pitch:J8:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "socket_pitch:J9:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "socket_pitch:J10:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54, 2.54]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "socket_pitch:J11:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54, 2.54]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "socket_pitch:J12:2p54mm",
+      "pass": true,
+      "detail": "Adjacent pad-center distances=[2.54, 2.54, 2.54, 2.54, 2.539999999999999]; actual housing/tails unmeasured"
+    },
+    {
+      "check": "audit_did_not_modify_inputs",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "source_files": {
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": {
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+      "bytes": 348953
+    },
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": {
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
+      "bytes": 141033
+    },
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pro": {
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+      "bytes": 16432
+    },
+    "pcb/24v_motor_carrier/design_contract.json": {
+      "sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
+      "bytes": 32954
+    },
+    "pcb/24v_motor_carrier/connector_pinout.csv": {
+      "sha256": "6a3b8b0c20246e9b1f2297d79e9ecb98eb19aab6d3847be3adb498185b8a899a",
+      "bytes": 7452
+    },
+    "pcb/24v_motor_carrier/bom.csv": {
+      "sha256": "ea4b876856e1be562e01137f28038b88473aa877a554e00083f0fcfed89e9c48",
+      "bytes": 4474
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/reports/netlist.xml": {
+      "sha256": "4e14dc25246fc50d7a36da1b9eff2ab378ab68c9c1957f10243a0ec1a4916929",
+      "bytes": 50647
+    },
+    "pcb/24v_motor_carrier/reports/final_recheck_2026-11-01/manufacturing/normal/reports/netlist.xml": {
+      "sha256": "376f46020af345724224db7cf963a0a3d4c6eea1b3219deb4d66b2d3debe6dd7",
+      "bytes": 50659
+    },
+    "main/main.c": {
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "bytes": 14143
+    },
+    "main/lcd_display.c": {
+      "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "bytes": 21446
+    },
+    "main/expansion_sensors.c": {
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "bytes": 12309
+    },
+    "main/expansion_sensors.h": {
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "bytes": 1113
+    }
+  },
+  "measured_on_new_R3_PCB": false,
+  "USB_serial_or_flashing_performed": false,
+  "fresh_manufacturing_report_directory": "../manufacturing/normal/reports/",
+  "A1_physical_evidence_limit": "OEM V1.4 schematic matches all44 library pin names; model photograph is V1.5 but obscures pin labels. Actual V1.5 full44-pin identity/continuity not measured.",
+  "release_conditions": {
+    "static_bare_PCB_net_connectivity_blockers_found": [],
+    "bare_PCB_prototype_release": "CONDITIONAL_ON_SEPARATE_MANUFACTURING_AND_MECHANICAL_PASS",
+    "fully_qualified_fabrication_for_guaranteed_assembly": "NOT_VERIFIED",
+    "assembled_PCB_first_power": "NOT_EXECUTED_NEEDS_PHYSICAL_CHECKLIST",
+    "loaded_motor_or_mains_release": "BLOCKED_PENDING_QUALIFICATION",
+    "conditions": [
+      {
+        "id": "A1_V1p5_44PIN_PHYSICAL_IDENTITY",
+        "applies_before": "guaranteed physical assembly / first power",
+        "finding": "The OEM V1.4 pin map and all44 library names agree. The V1.5 model photo does not expose all44 labels; complete physical pin identity, orientation, and socket fit remain unmeasured.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "UNBRANDED_SOCKET_MECHANICAL_AND_CURRENT",
+        "applies_before": "guaranteed physical assembly; motor current release",
+        "finding": "User confirmed2.54mm pitch and chose to keep existing female sockets. Body/tail/hole fit and current rating are not traceable. No current rating is inferred from generic2.54mm products.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "R5_MUST_BE15K",
+        "applies_before": "HC ECHO connection / first powered assembly",
+        "finding": "Current PCB/XML/BOM/contract agree R4=10k,R5=15k. Install15k +/-5% or better; previous20k is incompatible with this voltage-margin analysis.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "S9014_UNIT_EBC_AND_K2_INPUT",
+        "applies_before": "K2 powered control connection",
+        "finding": "Manufacturer of S9014 C331 is unknown. Verify actual E/B/C and2.54mm formed leads. Measure real K2 IN current/threshold; collector current target<=10mA includes up to1.176mA fromR3 at5.25V. Generic BJT models and another maker's S9014 data are reference only.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "R3_5VIN_POWER_SEQUENCE",
+        "applies_before": "USB/external supply mode or any K2 control use",
+        "finding": "R3 remains4.7k to+5V_IN while K2 VCC is+5V_ESP. USB-only requiresJP1 open, external5V/24V disconnected andJ7 disconnected; motor/mains remain isolated. External-only requiresUSB removed beforeJP1 shunt. No automatic power ORing or all-sequence relay-OFF guarantee exists.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "YD_USB_TO_HEADER_5V_UNCONFIRMED",
+        "applies_before": "using USB to power external5V modules",
+        "finding": "OEM V1.4 shows D3 fromheaderJ1.21 toward internal5V with a parallel IN-OUT0ohm option. V1.5 population is unknown. Do not assume USB energizes carrier+5V_ESP or powersLCD/HC/K2; measure the header in an isolated test.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "K1_3V3_THRESHOLD_BACKDRIVE_RESET",
+        "applies_before": "K1 control connection or load operation",
+        "finding": "K1 receives5V but GPIO7 directly supplies3.3V logic; real module input threshold, input bias/backdrive and OFF behavior during reset/brownout remain unknown. Firmware OFF initialization is after boot, and carrier has no external GPIO7 pulldown.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "TOF_LOGIC_AND_3V3_BUDGET",
+        "applies_before": "ToF signal connection and all-module concurrent power",
+        "finding": "User confirmed both ToF VIN3.3V; JP2/JP3 assembly1-2. Actual SDA/SCL pullups, XSHUT domain, cable rise time and total V1.5 regulator load/temperature are not measured. A raw VL53L0X datasheet is not a breakout-board wiring guarantee.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "HC_TRIGGER_ECHO_VOH_PEAKS",
+        "applies_before": "HC GPIO signal connection",
+        "finding": "For R4/R5 +/-5% and measured3V3<=3.4V, ECHO high needs>=4.42895V. The4.75..5.25V ECHO envelope and3.2..3.4V MCU domain are acceptance/model conditions, not measured guarantees. Actual3.3V TRIG compatibility and overshoot require suitable pulse measurement.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "LCD_CABLE_AND_LOGIC",
+        "applies_before": "LCD connection",
+        "finding": "J2 is a custom16-pin cable order, not an Arduino shield footprint. Firmware is output-only withRD HIGH. Correct harness,3.3V logic threshold and absence of5V backdrive must be confirmed for the actual shield.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "DHT_WATER_R3_FIRMWARE_AND_VOLTAGE",
+        "applies_before": "J10/J11 powered connection",
+        "finding": "J10 DAT42 open-drain andJ11 GPIO1 ADC1_CH0 agree with current firmware; legacy GPIO1 PWM was removed. Existing breadboard evidence is separate from the new PCB. Confirm3V3-domain DHT pullup, water output range, regulator budget and wiring. ADC success is not connected-sensor detection; ADC saturation is not calibrated water height.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "J12_FUTURE_TOf3_NOT_IMPLEMENTED",
+        "applies_before": "third-ToF installation",
+        "finding": "KeepJ12 empty now. J12XSHUT usesGPIO5 shared withHC_TRIG; current firmware still emitsHC pulses and does not readdress/start a third ToF. Do not populate HC andToF3 together.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "D50B_MINIMUM_LOAD_AND_MOTOR_START",
+        "applies_before": "usingD-50B as qualified system supply or any motor load",
+        "finding": "Mean Well specifies5V1..6A and24V0.2..1A current ranges. Motor-off24V is below specified minimum;5V idle may also be below1A. Motor listing claims3A stall versus1A24V supply rating. Startup/inrush/cross-load rails are unverified; ideal SPICE supply is not qualification.",
+        "PCB_revision_definitely_required": false
+      },
+      {
+        "id": "MOTOR_RELAY_DIODE_HARNESS_THERMAL",
+        "applies_before": "motor or mains load",
+        "finding": "D1 K to switchedmotor+ andA toGND is correct topology. ActualGW6271N5408 pulse/thermal capability, K2DC motor contact rating,2.54mm socket ampacity, traces/vias/harness current-temperature and fault protection remain unqualified. Relay resistive-current markings are not DC inductive-load evidence. No mains contact paths are routed on this carrier.",
+        "PCB_revision_definitely_required": false
+      }
+    ]
+  }
+}
