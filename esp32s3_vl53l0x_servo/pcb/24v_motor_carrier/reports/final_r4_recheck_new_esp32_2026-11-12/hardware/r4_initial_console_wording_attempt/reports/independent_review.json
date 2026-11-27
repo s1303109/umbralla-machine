@@ -1,0 +1,153 @@
+{
+  "status": "NO_BLOCKING_SOURCE_FINDINGS_IN_REVIEWED_R4_PATHS",
+  "reviewed_utc": "2026-11-12T16:34:34.739714+00:00",
+  "scope": "Independent read-only source and native pin-map review; no build, flash, USB or physical peripheral testing by this reviewer",
+  "source_sha256": {
+    "main/main.c": "a52dfd292610879117416c26c72aeb1bb46ed8520ac0fa1d069619e0ede2d3e1",
+    "main/r4_control_policy.c": "d927a97807d70941197b3dd4bffb58772d8867271e6dee71637dc0ef61ef18e0",
+    "main/r4_control_policy.h": "55d6ec8988f22e773c25a8822907074baf0aa9dd570b92e89d0ac9f0b20488cf",
+    "main/r4_tof_bank.c": "8a92f1599a4890303cf44939d27059d8dbe754c36b0f3c9a736f94a9394649bb",
+    "main/r4_tof_bank.h": "4aaedc86c0a431267d32d045effd3920056c0d90d679ea8414b73e5547c1235c",
+    "main/lcd_display.c": "eb14ba466e5a1c8a6f693e3d8241c51f722acbab6eca3c0f1697f4ba9efbd7b9",
+    "main/lcd_display.h": "6f1d9933b2d8d6f515abddb5749d696020c66914360ddfb2d96f2f1b146912ca",
+    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+    "main/CMakeLists.txt": "03995efe7611a0e51252ce88faeff1a373f381c9f25cb1287cdba858e12b404c",
+    "components/vl53l0x_idf/src/vl53l0x.c": "7ee92c59be5d07b614d516597594fbd261e68fff608518991c422173c85535e7",
+    "components/vl53l0x_idf/include/vl53l0x.h": "54c66bf45b2c11760c32c9ae59a39db9e9569569ac18bca07650cdb5f870e607",
+    "components/vl53l0x_idf/include/vl53l0x_def.h": "cef9f129a5fa6bda3c5269b4e5459c62ff16f80204ad66ea744f4ee6625479b1",
+    "components/vl53l0x_idf/private/platform/src/vl53l0x_i2c_platform.c": "4d072cb88d9eaac4cf313c10d1253d8bb3a497e4c6ed5ed697008767e1f8b71a",
+    "components/vl53l0x_idf/private/platform/src/vl53l0x_platform.c": "ff5ec07e3afa2803f5bc11377955944b41155f563260dc08abd78c906acee25d",
+    "components/vl53l0x_idf/private/platform/inc/vl53l0x_platform.h": "6af0674b1c307df517a2519a4a66a7481f8a88ea40aba9f3a7345179892a93ab",
+    "components/vl53l0x_idf/private/core/src/vl53l0x_api.c": "b53bcb31b47f80027d2b87cf7f5c645b03af6d35c0d92e6fcc3d4f65c3050c70",
+    "sdkconfig": "3fa5f20b9129d6d80be6e553f9b3e2bdf5fcad23cee6d48cbdb84fe64e23eef2",
+    "CMakeLists.txt": "33d70ffff82f7b3fc1a68049554fa9c967019e630d2a69e77b3a4d71b522762a"
+  },
+  "pcb_netlist": "pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/native/netlist.xml",
+  "pcb_netlist_sha256": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c",
+  "reviewed_A1_endpoints": {
+    "A1.J1.5": "TOF3_XSHUT",
+    "A1.J1.6": "TOF4_XSHUT",
+    "A1.J1.16": "TOF1_XSHUT",
+    "A1.J1.12": "TOF1_SDA",
+    "A1.J1.15": "TOF1_SCL",
+    "A1.J1.17": "TOF2_SDA",
+    "A1.J1.18": "TOF2_SCL",
+    "A1.J1.7": "K1_IN_H",
+    "A1.J2.5": "GPIO2_K2_DRIVE",
+    "A1.J2.6": "DHT11_DAT",
+    "A1.J2.4": "WATER_ADC",
+    "A1.J1.4": "LCD_RST",
+    "A1.J2.10": "LCD_CS",
+    "A1.J2.9": "LCD_RS",
+    "A1.J2.8": "LCD_WR",
+    "A1.J2.7": "LCD_RD",
+    "A1.J1.19": "LCD_D0",
+    "A1.J1.20": "LCD_D1",
+    "A1.J1.8": "LCD_D2",
+    "A1.J1.9": "LCD_D3",
+    "A1.J1.10": "LCD_D4",
+    "A1.J1.11": "LCD_D5",
+    "A1.J2.18": "LCD_D6",
+    "A1.J2.17": "LCD_D7"
+  },
+  "checks": [
+    {
+      "name": "24 application GPIO map matches R4 native netlist",
+      "pass": true,
+      "evidence": "main GPIO masks + bank pin arrays + LCD bus masks + expansion GPIOs; explicit 24 A1 endpoints crosschecked"
+    },
+    {
+      "name": "Absent, invalid, zero, >=100mm, stale and inhibited samples cannot satisfy activation policy",
+      "pass": true,
+      "evidence": "r4_control_policy.c:11 and main.c:136; all four required, threshold 100 exclusive, 500ms freshness"
+    },
+    {
+      "name": "Three complete cycles require genuinely new samples from all four sensors",
+      "pass": true,
+      "evidence": "main.c:166 and policy complete_cycle delta; cached polls do not count"
+    },
+    {
+      "name": "Observed fault cannot vanish between supervisor snapshots",
+      "pass": true,
+      "evidence": "fault_epoch and policy observed-fault reason reset enable qualification"
+    },
+    {
+      "name": "Relay supervision independent of slow sensor/display worker",
+      "pass": true,
+      "evidence": "main.c:98 core1 priority8 10ms; only supervisor writes output after initial OFF"
+    },
+    {
+      "name": "XSHUT is open-drain low/release, no internal pullup",
+      "pass": true,
+      "evidence": "r4_tof_bank_init GPIO10/5/6; I2C GPIO8/9 and11/12 external pullups,100kHz"
+    },
+    {
+      "name": "Cold/warm address ownership guarded before releasing second device",
+      "pass": true,
+      "evidence": "initialize_pair probes 0x29/30/31, ToF2 attach at retained0x30, identity/reinitialize; failure returns before release"
+    },
+    {
+      "name": "I2C failure and timeout invalidates pair; address-handle ownership preserved",
+      "pass": true,
+      "evidence": "fail_pair publishes invalid first; wrapper allocation-before-address-change and destroy-error retention; comm-error counter catches overwritten PAL status"
+    },
+    {
+      "name": "Four-card LCD indices and binary image extents are bounded",
+      "pass": true,
+      "evidence": "sensors[4], create loop0..3, update indices0..3; state_images[2][bool]; byte-size checks below"
+    },
+    {
+      "name": "LCD GPIO register writes do not touch relays, XSHUT or DHT11",
+      "pass": true,
+      "evidence": "low mask13..18/21, high47; WR40 only"
+    }
+  ],
+  "image_asset_bounds": {
+    "lvgl_background.rgb565": {
+      "expected_bytes": 307200,
+      "actual_bytes": 307200,
+      "pass": true,
+      "sha256": "668b50a6e5a912357d48a7faee96606d35c2afec36d686d3415a02756831eaa4"
+    },
+    "lvgl_fan_frames.rgb565": {
+      "expected_bytes": 870048,
+      "actual_bytes": 870048,
+      "pass": true,
+      "sha256": "b043bedf97568f7b94446fcf42cac39fe4e20f3f10ee3dace4f6f8c2d0f7392e"
+    },
+    "lvgl_states.rgb565": {
+      "expected_bytes": 20608,
+      "actual_bytes": 20608,
+      "pass": true,
+      "sha256": "548db02f83a324b2a22918898c8221350aa3b17b9f0c630a7146c2f41563e7eb"
+    }
+  },
+  "blocking_findings": [],
+  "remaining_limitations": [
+    {
+      "id": "L1",
+      "scope": "hardware",
+      "detail": "Boot/reset intervals still rely on real K1 input behavior; MCU software cannot establish physical OFF guarantees before app_main or if a relay/contact fails. Existing PCB reset/power sequencing checks remain pending."
+    },
+    {
+      "id": "L2",
+      "scope": "timing",
+      "detail": "Observed invalid samples are acted on at the next nominal 10ms supervisor iteration; missing updates expire after500ms. This is not a zero-latency or certified hard-real-time shutdown guarantee."
+    },
+    {
+      "id": "L3",
+      "scope": "sensor_hardware",
+      "detail": "Real four-module cold/warm initialization, calibration, bus pullups/levels,3V3 load and sequential ranging remain untested. No-XSHUT ToF2 may still need full power cycling after faults software cannot recover."
+    },
+    {
+      "id": "L4",
+      "scope": "display_hardware",
+      "detail": "The write-only LCD driver cannot detect an absent panel; code/buffer checks do not prove an image is physically displayed."
+    }
+  ],
+  "performed_hardware_test": false,
+  "performed_build_or_flash": false,
+  "source_edits": false,
+  "old_application_modified": false
+}

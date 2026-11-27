@@ -1,0 +1,254 @@
+{
+  "created_utc": "2026-11-12T14:19:50.101954+00:00",
+  "scope": "R4 four ToF PCB and simulations only. User confirmed two added 6-pin XSHUT modules. Do not change/compile/flash current firmware. Preserve all previous release archives and user edits.",
+  "files": {
+    "CMakeLists.txt": {
+      "bytes": 791,
+      "sha256": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74"
+    },
+    "main/CMakeLists.txt": {
+      "bytes": 410,
+      "sha256": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11"
+    },
+    "main/dht11_decode.c": {
+      "bytes": 2681,
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31"
+    },
+    "main/dht11_decode.h": {
+      "bytes": 807,
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90"
+    },
+    "main/expansion_sensors.c": {
+      "bytes": 12309,
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e"
+    },
+    "main/expansion_sensors.h": {
+      "bytes": 1113,
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943"
+    },
+    "main/lcd_display.c": {
+      "bytes": 21446,
+      "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472"
+    },
+    "main/lcd_display.h": {
+      "bytes": 487,
+      "sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f"
+    },
+    "main/lcd_probe.c": {
+      "bytes": 15757,
+      "sha256": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb"
+    },
+    "main/main.c": {
+      "bytes": 14143,
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.kicad_sym": {
+      "bytes": 57997,
+      "sha256": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "bytes": 1111,
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "bytes": 2606,
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "bytes": 1103,
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "bytes": 1216,
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "bytes": 1469,
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "bytes": 892,
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "bytes": 1268,
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "bytes": 980,
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1035,
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "bytes": 1143,
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1152,
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "bytes": 1520,
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1006,
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "bytes": 1120,
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0"
+    },
+    "pcb/24v_motor_carrier/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "bytes": 7541,
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+    },
+    "pcb/24v_motor_carrier/README.md": {
+      "bytes": 9443,
+      "sha256": "1f9698bbcabacdf7d802f6194769fbde7fc4a1f7131fd55b8fd7c182ee76959f"
+    },
+    "pcb/24v_motor_carrier/bom.csv": {
+      "bytes": 4474,
+      "sha256": "ea4b876856e1be562e01137f28038b88473aa877a554e00083f0fcfed89e9c48"
+    },
+    "pcb/24v_motor_carrier/component_layout.json": {
+      "bytes": 11476,
+      "sha256": "0cafacb19f08f8c299b3c7b9d45658560107f66b338f6cf14e0a6b8dc8b7d35b"
+    },
+    "pcb/24v_motor_carrier/connector_pinout.csv": {
+      "bytes": 7452,
+      "sha256": "6a3b8b0c20246e9b1f2297d79e9ecb98eb19aab6d3847be3adb498185b8a899a"
+    },
+    "pcb/24v_motor_carrier/contract_review.md": {
+      "bytes": 1317,
+      "sha256": "b268a12c2c5fe81d0526f6a2801cb349f6e7b058bf06bca21823d656abcc09bf"
+    },
+    "pcb/24v_motor_carrier/design_contract.json": {
+      "bytes": 32954,
+      "sha256": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c"
+    },
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 348953,
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079"
+    },
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16432,
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91"
+    },
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r2_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": {
+      "bytes": 81123,
+      "sha256": "d569c772b5388361ad2c222b362f364cf1097b6f1efaeaba1fdf1e62254a78ea"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": {
+      "bytes": 92931,
+      "sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "bytes": 367130,
+      "sha256": "574c470a4c0f34405e2dc890ec24031c309742013a88ff34594da8d384d4d2af"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "bytes": 2610,
+      "sha256": "005bb601319e5fe1c6adee0175bb0d782c4863571832d01877d569a777ce8a29"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "bytes": 16432,
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91"
+    },
+    "pcb/24v_motor_carrier/fabrication/prototype_r3_2026-10-31_final/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "bytes": 141033,
+      "sha256": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489"
+    },
+    "pcb/24v_motor_carrier/file_manifest.json": {
+      "bytes": 6539,
+      "sha256": "af2d64c963f87023a0d36ddaeec38789b0af83ff83257009c992065f7bdc18f3"
+    },
+    "pcb/24v_motor_carrier/fp-lib-table": {
+      "bytes": 161,
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1"
+    },
+    "pcb/24v_motor_carrier/routing_spec.json": {
+      "bytes": 22799,
+      "sha256": "8a6c6c9b67f9beae3563e43ea4bd7aaa822e37ee02149d8f23e10d3301f0aeee"
+    },
+    "pcb/24v_motor_carrier/scripts/build_project.py": {
+      "bytes": 18347,
+      "sha256": "f136c21c454664e6051f497de169ba77402d1de61e25ab955b645c33a6f0c49e"
+    },
+    "pcb/24v_motor_carrier/scripts/check_project.py": {
+      "bytes": 5434,
+      "sha256": "669096415239f17a110abf10f3571fc7a2674bccfd14f50b8289be59be6d9fe5"
+    },
+    "pcb/24v_motor_carrier/scripts/finish_project.py": {
+      "bytes": 2118,
+      "sha256": "bc14c2ffe9aaf3a31b2076f002d8b11d0f4c7bedfad2f62d5195399e5e4303d7"
+    },
+    "pcb/24v_motor_carrier/scripts/grid_router.py": {
+      "bytes": 16583,
+      "sha256": "ecddef52f04caab92bb6a7eb414aa912efb8d5491c8d7a5ab3e9b4c11de31b84"
+    },
+    "pcb/24v_motor_carrier/scripts/prepare_expansion_r3.py": {
+      "bytes": 22469,
+      "sha256": "516d53acec5a8edc0ead84b76836104ceaaadab4cb2b23d63e634e813c77a5c3"
+    },
+    "pcb/24v_motor_carrier/scripts/prepare_fabrication_revision.py": {
+      "bytes": 13174,
+      "sha256": "5a34840d72efd5878030466be9d0db06e7bc2420ce629f14618eac55bb560b4b"
+    },
+    "pcb/24v_motor_carrier/scripts/release_prototype.py": {
+      "bytes": 17288,
+      "sha256": "c9dbad43bc714119762980d7d07fd51ce4222195a2b6507b5c0c5decf0718a7c"
+    },
+    "pcb/24v_motor_carrier/scripts/render_assembly.py": {
+      "bytes": 3510,
+      "sha256": "3363f0f150e075e7d1de7b7b64ee95886f19a4b43de9e9de172db14db10fafe7"
+    },
+    "pcb/24v_motor_carrier/scripts/route_project.py": {
+      "bytes": 1344,
+      "sha256": "8c024695477d9de1a0e6b08b7a52c02e6ca0b4c4765ee9fcbc06ea2f5ddbd7ad"
+    },
+    "pcb/24v_motor_carrier/scripts/sexpr.py": {
+      "bytes": 2398,
+      "sha256": "a8eb6af861e73c14d8de70055109f567398913d5b0d3aca1257eb06c03d6085b"
+    },
+    "pcb/24v_motor_carrier/scripts/verify_expansion_r3.py": {
+      "bytes": 11931,
+      "sha256": "10a25285205a114c8f1275a222f431f67a59f482078d3527db42bc4d12f145ef"
+    },
+    "pcb/24v_motor_carrier/scripts/verify_r3_release.py": {
+      "bytes": 18684,
+      "sha256": "885b10a06bf380294839c82ea5d1a1196afb8e1115850b3c129fb8369bba32f0"
+    },
+    "pcb/24v_motor_carrier/scripts/verify_release_acceptance.py": {
+      "bytes": 7731,
+      "sha256": "be6bd38d8c7253ae86ca7a0ef9023b5495cf0be612b3e500b3b33e7eb6115d66"
+    },
+    "pcb/24v_motor_carrier/sym-lib-table": {
+      "bytes": 165,
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460"
+    },
+    "pcb/24v_motor_carrier/wiring_matrix.csv": {
+      "bytes": 1571,
+      "sha256": "9646def6fdc0c8cfe94ce4995da824eea6f9c92228a1de59539b85a2d3769b9f"
+    },
+    "sdkconfig": {
+      "bytes": 60484,
+      "sha256": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc"
+    },
+    "sdkconfig.defaults": {
+      "bytes": 160,
+      "sha256": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf"
+    }
+  }
+}

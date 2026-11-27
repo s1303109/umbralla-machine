@@ -1,0 +1,309 @@
+Executing action: all (aliases: build)
+Running ninja in directory /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build
+Executing "ninja all"...
+[1/289] Linking C static library esp-idf/esp_driver_pcnt/libesp_driver_pcnt.a
+[2/289] Linking C static library esp-idf/esp_driver_spi/libesp_driver_spi.a
+[3/289] Linking C static library esp-idf/esp_driver_rmt/libesp_driver_rmt.a
+[4/289] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_tdm.c.obj
+[5/289] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_oper.c.obj
+[6/289] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_sync.c.obj
+[7/289] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_std.c.obj
+[8/289] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_timer.c.obj
+[9/289] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_platform.c.obj
+[10/289] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_pdm.c.obj
+[11/289] Building C object esp-idf/esp_driver_mcpwm/CMakeFiles/__idf_esp_driver_mcpwm.dir/src/mcpwm_gen.c.obj
+[12/289] Building C object esp-idf/esp_driver_i2s/CMakeFiles/__idf_esp_driver_i2s.dir/i2s_common.c.obj
+[13/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sd_pwr_ctrl/sd_pwr_ctrl.c.obj
+[14/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_cmd.c.obj
+[15/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_common.c.obj
+[16/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_init.c.obj
+[17/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_mmc.c.obj
+[18/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_io.c.obj
+[19/289] Performing build step for 'bootloader'
+[1/1] cd /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/bootloader/esp-idf/esptool_py && /opt/esp/python_env/idf5.5_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[20/289] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_crc.c.obj
+[21/289] No install step for 'bootloader'
+[22/289] Linking C static library esp-idf/esp_driver_i2s/libesp_driver_i2s.a
+[23/289] Building C object esp-idf/sdmmc/CMakeFiles/__idf_sdmmc.dir/sdmmc_sd.c.obj
+[24/289] Linking C static library esp-idf/esp_driver_mcpwm/libesp_driver_mcpwm.a
+[25/289] Completed 'bootloader'
+[26/289] Building C object esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_transaction.c.obj
+[27/289] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_transaction.c.obj
+[28/289] Building C object esp-idf/esp_driver_uart/CMakeFiles/__idf_esp_driver_uart.dir/src/uart_wakeup.c.obj
+[29/289] Building C object esp-idf/esp_driver_sdspi/CMakeFiles/__idf_esp_driver_sdspi.dir/src/sdspi_host.c.obj
+[30/289] Building C object esp-idf/esp_driver_tsens/CMakeFiles/__idf_esp_driver_tsens.dir/src/temperature_sensor.c.obj
+[31/289] Linking C static library esp-idf/sdmmc/libsdmmc.a
+[32/289] Building C object esp-idf/esp_driver_sdmmc/CMakeFiles/__idf_esp_driver_sdmmc.dir/src/sdmmc_host.c.obj
+[33/289] Building C object esp-idf/esp_driver_sdm/CMakeFiles/__idf_esp_driver_sdm.dir/src/sdm.c.obj
+[34/289] Building C object esp-idf/esp_driver_usb_serial_jtag/CMakeFiles/__idf_esp_driver_usb_serial_jtag.dir/src/usb_serial_jtag_connection_monitor.c.obj
+[35/289] Linking C static library esp-idf/esp_driver_tsens/libesp_driver_tsens.a
+[36/289] Building C object esp-idf/esp_driver_usb_serial_jtag/CMakeFiles/__idf_esp_driver_usb_serial_jtag.dir/src/usb_serial_jtag.c.obj
+[37/289] Linking C static library esp-idf/esp_driver_sdspi/libesp_driver_sdspi.a
+[38/289] Linking C static library esp-idf/esp_driver_sdm/libesp_driver_sdm.a
+[39/289] Linking C static library esp-idf/esp_driver_sdmmc/libesp_driver_sdmmc.a
+[40/289] Building C object esp-idf/esp_driver_uart/CMakeFiles/__idf_esp_driver_uart.dir/src/uhci.c.obj
+[41/289] Linking C static library esp-idf/esp_driver_usb_serial_jtag/libesp_driver_usb_serial_jtag.a
+[42/289] Building C object esp-idf/esp_driver_twai/CMakeFiles/__idf_esp_driver_twai.dir/esp_twai.c.obj
+[43/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_legacy.c.obj
+[44/289] Building C object esp-idf/esp_driver_ledc/CMakeFiles/__idf_esp_driver_ledc.dir/src/ledc.c.obj
+[45/289] Building C object esp-idf/esp_driver_twai/CMakeFiles/__idf_esp_driver_twai.dir/esp_twai_onchip.c.obj
+[46/289] Building C object esp-idf/esp_driver_uart/CMakeFiles/__idf_esp_driver_uart.dir/src/uart.c.obj
+[47/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/adc_dma_legacy.c.obj
+[48/289] Building C object esp-idf/vl53l0x_idf/CMakeFiles/__idf_vl53l0x_idf.dir/private/platform/src/vl53l0x_i2c_platform.c.obj
+[49/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/timer_legacy.c.obj
+[50/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/sigma_delta_legacy.c.obj
+[51/289] Linking C static library esp-idf/esp_driver_ledc/libesp_driver_ledc.a
+[52/289] Linking C static library esp-idf/esp_driver_twai/libesp_driver_twai.a
+[53/289] Linking C static library esp-idf/esp_driver_uart/libesp_driver_uart.a
+[54/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/pcnt_legacy.c.obj
+[55/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/i2c/i2c.c.obj
+[56/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/rtc_temperature_legacy.c.obj
+[57/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/i2s_legacy.c.obj
+[58/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali.c.obj
+[59/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/touch_sensor/touch_sensor_common.c.obj
+[60/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/mcpwm_legacy.c.obj
+[61/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_common.c.obj
+[62/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_cali_curve_fitting.c.obj
+[63/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/deprecated/esp_adc_cal_common_legacy.c.obj
+[64/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_oneshot.c.obj
+[65/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/twai/twai.c.obj
+[66/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/deprecated/rmt_legacy.c.obj
+[67/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/esp32s3/curve_fitting_coefficients.c.obj
+[68/289] Building C object esp-idf/driver/CMakeFiles/__idf_driver.dir/touch_sensor/esp32s3/touch_sensor.c.obj
+[69/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/gdma/adc_dma.c.obj
+[70/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/deprecated/esp32s3/esp_adc_cal_legacy.c.obj
+[71/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_monitor.c.obj
+[72/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_filter.c.obj
+[73/289] Building C object esp-idf/vl53l0x_idf/CMakeFiles/__idf_vl53l0x_idf.dir/src/vl53l0x.c.obj
+[74/289] Building C object esp-idf/esp_adc/CMakeFiles/__idf_esp_adc.dir/adc_continuous.c.obj
+[75/289] Linking C static library esp-idf/vl53l0x_idf/libvl53l0x_idf.a
+[76/289] Linking C static library esp-idf/driver/libdriver.a
+[77/289] Linking C static library esp-idf/esp_adc/libesp_adc.a
+[78/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_event.c.obj
+[79/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_disp.c.obj
+[80/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_class.c.obj
+[81/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_indev_scroll.c.obj
+[82/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_group.c.obj
+[83/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_indev.c.obj
+[84/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_draw.c.obj
+[85/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_style_gen.c.obj
+[86/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_style.c.obj
+[87/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_scroll.c.obj
+[88/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_pos.c.obj
+[89/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj_tree.c.obj
+[90/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_arc.c.obj
+[91/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw.c.obj
+[92/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_rect.c.obj
+[93/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_transform.c.obj
+[94/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_layer.c.obj
+[95/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_label.c.obj
+[96/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_mask.c.obj
+[97/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_refr.c.obj
+[98/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_img.c.obj
+[99/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_triangle.c.obj
+[100/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/pxp/lv_draw_pxp.c.obj
+[101/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/pxp/lv_draw_pxp_blend.c.obj
+[102/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_draw_line.c.obj
+[103/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/pxp/lv_gpu_nxp_pxp.c.obj
+[104/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/pxp/lv_gpu_nxp_pxp_osa.c.obj
+[105/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_draw_vglite.c.obj
+[106/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_draw_vglite_arc.c.obj
+[107/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/arm2d/lv_gpu_arm2d.c.obj
+[108/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_img_buf.c.obj
+[109/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_draw_vglite_blend.c.obj
+[110/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_draw_vglite_line.c.obj
+[111/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_draw_vglite_rect.c.obj
+[112/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_vglite_buf.c.obj
+[113/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/nxp/vglite/lv_vglite_utils.c.obj
+[114/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl.c.obj
+[115/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_arc.c.obj
+[116/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_bg.c.obj
+[117/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_img.c.obj
+[118/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_img_cache.c.obj
+[119/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_composite.c.obj
+[120/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_label.c.obj
+[121/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_layer.c.obj
+[122/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/lv_img_decoder.c.obj
+[123/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_line.c.obj
+[124/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_mask.c.obj
+[125/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_polygon.c.obj
+[126/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_rect.c.obj
+[127/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_texture_cache.c.obj
+[128/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_stack_blur.c.obj
+[129/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sdl/lv_draw_sdl_utils.c.obj
+[130/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_dither.c.obj
+[131/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_gradient.c.obj
+[132/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw.c.obj
+[133/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_obj.c.obj
+[134/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/renesas/lv_gpu_d2_draw_label.c.obj
+[135/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/renesas/lv_gpu_d2_ra6m3.c.obj
+[136/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_arc.c.obj
+[137/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_layer.c.obj
+[138/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_img.c.obj
+[139/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_blend.c.obj
+[140/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_letter.c.obj
+[141/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/stm32_dma2d/lv_gpu_stm32_dma2d.c.obj
+[142/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_line.c.obj
+[143/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/core/lv_theme.c.obj
+[144/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_polygon.c.obj
+[145/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/gif/gifdec.c.obj
+[146/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_transform.c.obj
+[147/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/sw/lv_draw_sw_rect.c.obj
+[148/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/draw/swm341_dma2d/lv_gpu_swm341_dma2d.c.obj
+[149/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/layouts/flex/lv_flex.c.obj
+[150/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/layouts/grid/lv_grid.c.obj
+[151/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/qrcode/qrcodegen.c.obj
+[152/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/fsdrv/lv_fs_fatfs.c.obj
+[153/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/fsdrv/lv_fs_littlefs.c.obj
+[154/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/bmp/lv_bmp.c.obj
+[155/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/freetype/lv_freetype.c.obj
+[156/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/sjpg/tjpgd.c.obj
+[157/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/ffmpeg/lv_ffmpeg.c.obj
+[158/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/fragment/lv_fragment.c.obj
+[159/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/fsdrv/lv_fs_posix.c.obj
+[160/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/fragment/lv_fragment_manager.c.obj
+[161/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/fsdrv/lv_fs_stdio.c.obj
+[162/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/fsdrv/lv_fs_win32.c.obj
+[163/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/png/lv_png.c.obj
+[164/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/png/lodepng.c.obj
+[165/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/gif/lv_gif.c.obj
+[166/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/gridnav/lv_gridnav.c.obj
+[167/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/qrcode/lv_qrcode.c.obj
+[168/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/rlottie/lv_rlottie.c.obj
+[169/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/msg/lv_msg.c.obj
+[170/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/snapshot/lv_snapshot.c.obj
+[171/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/sjpg/lv_sjpg.c.obj
+[172/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/lv_extra.c.obj
+[173/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/libs/tiny_ttf/lv_tiny_ttf.c.obj
+[174/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/calendar/lv_calendar_header_arrow.c.obj
+[175/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/ime/lv_ime_pinyin.c.obj
+[176/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/monkey/lv_monkey.c.obj
+[177/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/calendar/lv_calendar_header_dropdown.c.obj
+[178/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/keyboard/lv_keyboard.c.obj
+[179/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/others/imgfont/lv_imgfont.c.obj
+[180/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/themes/basic/lv_theme_basic.c.obj
+[181/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/themes/default/lv_theme_default.c.obj
+[182/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/themes/mono/lv_theme_mono.c.obj
+[183/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/menu/lv_menu.c.obj
+[184/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/animimg/lv_animimg.c.obj
+[185/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/list/lv_list.c.obj
+[186/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/calendar/lv_calendar.c.obj
+[187/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font.c.obj
+[188/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/chart/lv_chart.c.obj
+[189/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/colorwheel/lv_colorwheel.c.obj
+[190/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/imgbtn/lv_imgbtn.c.obj
+[191/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_fmt_txt.c.obj
+[192/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/tileview/lv_tileview.c.obj
+[193/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/led/lv_led.c.obj
+[194/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/meter/lv_meter.c.obj
+[195/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/msgbox/lv_msgbox.c.obj
+[196/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/span/lv_span.c.obj
+[197/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/spinbox/lv_spinbox.c.obj
+[198/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/spinner/lv_spinner.c.obj
+[199/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/tabview/lv_tabview.c.obj
+[200/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_dejavu_16_persian_hebrew.c.obj
+[201/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/extra/widgets/win/lv_win.c.obj
+[202/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_10.c.obj
+[203/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_loader.c.obj
+[204/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_12_subpx.c.obj
+[205/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_12.c.obj
+[206/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_14.c.obj
+[207/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_16.c.obj
+[208/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_18.c.obj
+[209/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_20.c.obj
+[210/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_26.c.obj
+[211/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_24.c.obj
+[212/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_22.c.obj
+[213/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_28.c.obj
+[214/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_28_compressed.c.obj
+[215/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_30.c.obj
+[216/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_32.c.obj
+[217/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_34.c.obj
+[218/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/hal/lv_hal_tick.c.obj
+[219/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_36.c.obj
+[220/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_38.c.obj
+[221/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_40.c.obj
+[222/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_42.c.obj
+[223/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_area.c.obj
+[224/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_anim.c.obj
+[225/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_anim_timeline.c.obj
+[226/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_async.c.obj
+[227/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_bidi.c.obj
+[228/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_color.c.obj
+[229/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_44.c.obj
+[230/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_ll.c.obj
+[231/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_46.c.obj
+[232/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/hal/lv_hal_indev.c.obj
+[233/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_48.c.obj
+[234/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_fs.c.obj
+[235/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/hal/lv_hal_disp.c.obj
+[236/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_gc.c.obj
+[237/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_log.c.obj
+[238/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_templ.c.obj
+[239/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_math.c.obj
+[240/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_montserrat_8.c.obj
+[241/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_lru.c.obj
+[242/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_tlsf.c.obj
+[243/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_printf.c.obj
+[244/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_utils.c.obj
+[245/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_simsun_16_cjk.c.obj
+[246/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_bar.c.obj
+[247/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_arc.c.obj
+[248/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_btn.c.obj
+[249/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_btnmatrix.c.obj
+[250/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_mem.c.obj
+[251/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_style_gen.c.obj
+[252/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_objx_templ.c.obj
+[253/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_timer.c.obj
+[254/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_line.c.obj
+[255/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_style.c.obj
+[256/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_roller.c.obj
+[257/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_slider.c.obj
+[258/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_switch.c.obj
+[259/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_table.c.obj
+[260/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_textarea.c.obj
+[261/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_txt_ap.c.obj
+[262/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/misc/lv_txt.c.obj
+[263/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_unscii_16.c.obj
+[264/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/font/lv_font_unscii_8.c.obj
+[265/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_canvas.c.obj
+[266/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_checkbox.c.obj
+[267/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_dropdown.c.obj
+[268/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_img.c.obj
+[269/289] Building C object esp-idf/lvgl/CMakeFiles/__idf_lvgl.dir/src/widgets/lv_label.c.obj
+[270/289] Linking C static library esp-idf/lvgl/liblvgl.a
+[271/289] Generating ../../lvgl_states.rgb565.S
+[272/289] Generating ../../lvgl_background.rgb565.S
+[273/289] Generating ../../lvgl_fan_frames.rgb565.S
+[274/289] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/lvgl_states.rgb565.S.obj
+[275/289] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/lvgl_background.rgb565.S.obj
+[276/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/r4_control_policy.c.obj
+[277/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/dht11_decode.c.obj
+[278/289] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/lvgl_fan_frames.rgb565.S.obj
+[279/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/expansion_sensors.c.obj
+[280/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[281/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/r4_tof_bank.c.obj
+[282/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/assets/menu_fonts.c.obj
+[283/289] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/lcd_display.c.obj
+[284/289] Linking C static library esp-idf/main/libmain.a
+[285/289] Generating esp-idf/esp_system/ld/sections.ld
+[286/289] Building C object CMakeFiles/esp32s3_r4_four_tof_controller.elf.dir/project_elf_src_esp32s3.c.obj
+[287/289] Linking CXX executable esp32s3_r4_four_tof_controller.elf
+[288/289] Generating binary image from built executable
+esptool.py v4.10.dev2
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/esp32s3_r4_four_tof_controller.bin
+[289/289] cd /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/esp-idf/esptool_py && /opt/esp/python_env/idf5.5_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/partition_table/partition-table.bin /workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/esp32s3_r4_four_tof_controller.bin
+esp32s3_r4_four_tof_controller.bin binary size 0x189cc0 bytes. Smallest app partition is 0x800000 bytes. 0x676340 bytes (81%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 16MB --flash_freq 40m 0x0 build/bootloader/bootloader.bin 0x8000 build/partition_table/partition-table.bin 0x10000 build/esp32s3_r4_four_tof_controller.bin
+or from the "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"

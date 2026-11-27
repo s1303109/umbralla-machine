@@ -1,0 +1,174 @@
+{
+  "status": "PASS_STANDALONE_ESP32_DIAGNOSTICS",
+  "device_mac": "98:88:e0:14:74:78",
+  "physical_esp32_test": true,
+  "physical_PCB_test": false,
+  "firmware_files_sha256": {
+    "bootloader/bootloader.bin": "2e2a7ffed9d18061fbae13d8a826076aacc62717393d8ae3f47b40c7838f9ca0",
+    "esp32s3_new_board_selftest.bin": "a92a9d5a4f8a87168fa63337680c9cc71be9dad93039b6f2c32e65405778cb87",
+    "partition_table/partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+  },
+  "console": "UART0 primary via USB-to-UART bridge; native USB secondary",
+  "peripherals_connected": false,
+  "production_firmware_flashed": false,
+  "test_firmware_left_on_device": true,
+  "boots": [
+    {
+      "index": 1,
+      "commanded_mcu_reset": true,
+      "physical_power_cycle": false,
+      "capture_seconds": 150,
+      "serial_log": "boot1-serial.log",
+      "summaries": [
+        [
+          "11",
+          "0",
+          "PASS"
+        ]
+      ],
+      "tests": [
+        [
+          "PASS",
+          "GPIO_SAFE_CONFIGURATION_API_ONLY"
+        ],
+        [
+          "PASS",
+          "ESP32_S3_TWO_CORES"
+        ],
+        [
+          "PASS",
+          "FLASH_ID_AND_16M_SIZE"
+        ],
+        [
+          "PASS",
+          "PARTITION_BOUNDS_AND_NO_OVERLAP"
+        ],
+        [
+          "PASS",
+          "RUNNING_APP_SHA256_VERIFIED"
+        ],
+        [
+          "PASS",
+          "FLASH_FIVE_SECTORS_READ_STABLE"
+        ],
+        [
+          "PASS",
+          "INTERNAL_SRAM_64K_SEVEN_PATTERNS"
+        ],
+        [
+          "PASS",
+          "OCTAL_PSRAM_8M_INITIALIZED"
+        ],
+        [
+          "PASS",
+          "PSRAM_4M_SEVEN_PATTERNS"
+        ],
+        [
+          "PASS",
+          "DUAL_CORE_FREERTOS_AND_PERIODIC_TIMER"
+        ],
+        [
+          "PASS",
+          "HEAP_INTEGRITY"
+        ]
+      ],
+      "heartbeat_count": 142,
+      "heartbeats_monotonic": true,
+      "first_heartbeat": [
+        1,
+        7712,
+        373040,
+        8386308
+      ],
+      "last_heartbeat": [
+        142,
+        148721,
+        373040,
+        8386308
+      ],
+      "runtime_error_markers": [],
+      "passed": true
+    },
+    {
+      "index": 2,
+      "commanded_mcu_reset": true,
+      "physical_power_cycle": false,
+      "capture_seconds": 60,
+      "serial_log": "boot2-serial.log",
+      "summaries": [
+        [
+          "11",
+          "0",
+          "PASS"
+        ]
+      ],
+      "tests": [
+        [
+          "PASS",
+          "GPIO_SAFE_CONFIGURATION_API_ONLY"
+        ],
+        [
+          "PASS",
+          "ESP32_S3_TWO_CORES"
+        ],
+        [
+          "PASS",
+          "FLASH_ID_AND_16M_SIZE"
+        ],
+        [
+          "PASS",
+          "PARTITION_BOUNDS_AND_NO_OVERLAP"
+        ],
+        [
+          "PASS",
+          "RUNNING_APP_SHA256_VERIFIED"
+        ],
+        [
+          "PASS",
+          "FLASH_FIVE_SECTORS_READ_STABLE"
+        ],
+        [
+          "PASS",
+          "INTERNAL_SRAM_64K_SEVEN_PATTERNS"
+        ],
+        [
+          "PASS",
+          "OCTAL_PSRAM_8M_INITIALIZED"
+        ],
+        [
+          "PASS",
+          "PSRAM_4M_SEVEN_PATTERNS"
+        ],
+        [
+          "PASS",
+          "DUAL_CORE_FREERTOS_AND_PERIODIC_TIMER"
+        ],
+        [
+          "PASS",
+          "HEAP_INTEGRITY"
+        ]
+      ],
+      "heartbeat_count": 52,
+      "heartbeats_monotonic": true,
+      "first_heartbeat": [
+        1,
+        7712,
+        373040,
+        8386308
+      ],
+      "last_heartbeat": [
+        52,
+        58721,
+        373040,
+        8386308
+      ],
+      "runtime_error_markers": [],
+      "passed": true
+    }
+  ],
+  "limits": [
+    "64KiB SRAM and 4MiB PSRAM pattern tests are partial memory coverage",
+    "No external GPIO continuity/loopback, sensors, LCD, relays, loads, WiFi/BLE tests",
+    "Two MCU resets, not actual USB disconnect/reconnect cold power cycles"
+  ]
+}

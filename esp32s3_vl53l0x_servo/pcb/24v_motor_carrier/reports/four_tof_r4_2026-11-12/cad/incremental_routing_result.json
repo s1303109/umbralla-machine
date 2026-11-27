@@ -1,0 +1,528 @@
+{
+  "tracks": [
+    {
+      "net": "TOF4_XSHUT",
+      "layer": 0,
+      "x1": 167.954,
+      "y1": 68.735,
+      "x2": 167.192,
+      "y2": 68.735,
+      "width": 0.254
+    },
+    {
+      "net": "TOF4_XSHUT",
+      "layer": 1,
+      "x1": 167.192,
+      "y1": 68.735,
+      "x2": 167.192,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "TOF4_XSHUT",
+      "layer": 0,
+      "x1": 167.192,
+      "y1": 78.895,
+      "x2": 160.58800000000002,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "TOF4_XSHUT",
+      "layer": 0,
+      "x1": 160.58800000000002,
+      "y1": 78.895,
+      "x2": 160.58800000000002,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "TOF3_XSHUT",
+      "layer": 1,
+      "x1": 106.994,
+      "y1": 123.345,
+      "x2": 106.994,
+      "y2": 85.245,
+      "width": 0.254
+    },
+    {
+      "net": "TOF3_XSHUT",
+      "layer": 0,
+      "x1": 106.994,
+      "y1": 85.245,
+      "x2": 162.11200000000002,
+      "y2": 85.245,
+      "width": 0.254
+    },
+    {
+      "net": "TOF3_XSHUT",
+      "layer": 1,
+      "x1": 162.11200000000002,
+      "y1": 85.245,
+      "x2": 162.11200000000002,
+      "y2": 80.419,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 0,
+      "x1": 162.87400000000002,
+      "y1": 68.735,
+      "x2": 162.11200000000002,
+      "y2": 68.735,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 162.11200000000002,
+      "y1": 68.735,
+      "x2": 162.11200000000002,
+      "y2": 79.149,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 162.11200000000002,
+      "y1": 79.149,
+      "x2": 161.858,
+      "y2": 79.149,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 161.858,
+      "y1": 79.149,
+      "x2": 161.858,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 161.858,
+      "y1": 79.40299999999999,
+      "x2": 161.604,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 161.604,
+      "y1": 79.40299999999999,
+      "x2": 161.604,
+      "y2": 84.483,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 1,
+      "x1": 161.604,
+      "y1": 84.483,
+      "x2": 161.35000000000002,
+      "y2": 84.483,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SDA",
+      "layer": 0,
+      "x1": 161.35000000000002,
+      "y1": 84.483,
+      "x2": 141.284,
+      "y2": 84.483,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SCL",
+      "layer": 0,
+      "x1": 160.334,
+      "y1": 68.735,
+      "x2": 159.572,
+      "y2": 68.735,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SCL",
+      "layer": 1,
+      "x1": 159.572,
+      "y1": 68.735,
+      "x2": 159.572,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SCL",
+      "layer": 1,
+      "x1": 159.572,
+      "y1": 78.895,
+      "x2": 156.77800000000002,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SCL",
+      "layer": 0,
+      "x1": 156.77800000000002,
+      "y1": 78.895,
+      "x2": 130.108,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "TOF2_SCL",
+      "layer": 0,
+      "x1": 130.108,
+      "y1": 78.895,
+      "x2": 130.108,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 155.25400000000002,
+      "y1": 68.735,
+      "x2": 156.01600000000002,
+      "y2": 68.735,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "x1": 156.01600000000002,
+      "y1": 68.735,
+      "x2": 156.01600000000002,
+      "y2": 78.133,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "x1": 156.01600000000002,
+      "y1": 78.133,
+      "x2": 158.30200000000002,
+      "y2": 78.133,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.30200000000002,
+      "y1": 78.133,
+      "x2": 158.30200000000002,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.30200000000002,
+      "y1": 78.895,
+      "x2": 158.556,
+      "y2": 78.895,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.556,
+      "y1": 78.895,
+      "x2": 158.556,
+      "y2": 79.149,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.556,
+      "y1": 79.149,
+      "x2": 158.81,
+      "y2": 79.149,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.81,
+      "y1": 79.149,
+      "x2": 158.81,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 158.81,
+      "y1": 79.40299999999999,
+      "x2": 159.06400000000002,
+      "y2": 79.40299999999999,
+      "width": 0.254
+    },
+    {
+      "net": "3V3",
+      "layer": 0,
+      "x1": 159.06400000000002,
+      "y1": 79.40299999999999,
+      "x2": 159.06400000000002,
+      "y2": 81.435,
+      "width": 0.254
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "x1": 157.794,
+      "y1": 68.735,
+      "x2": 157.794,
+      "y2": 67.973,
+      "width": 0.508
+    },
+    {
+      "net": "GND",
+      "layer": 0,
+      "x1": 157.794,
+      "y1": 67.973,
+      "x2": 157.794,
+      "y2": 65.179,
+      "width": 0.508
+    }
+  ],
+  "vias": [
+    {
+      "net": "TOF4_XSHUT",
+      "x": 167.192,
+      "y": 78.895,
+      "diameter": 0.7,
+      "drill": 0.3
+    },
+    {
+      "net": "TOF3_XSHUT",
+      "x": 106.994,
+      "y": 85.245,
+      "diameter": 0.7,
+      "drill": 0.3
+    },
+    {
+      "net": "TOF3_XSHUT",
+      "x": 162.11200000000002,
+      "y": 85.245,
+      "diameter": 0.7,
+      "drill": 0.3
+    },
+    {
+      "net": "TOF2_SDA",
+      "x": 161.35000000000002,
+      "y": 84.483,
+      "diameter": 0.7,
+      "drill": 0.3
+    },
+    {
+      "net": "TOF2_SCL",
+      "x": 156.77800000000002,
+      "y": 78.895,
+      "diameter": 0.7,
+      "drill": 0.3
+    },
+    {
+      "net": "3V3",
+      "x": 158.30200000000002,
+      "y": 78.133,
+      "diameter": 0.7,
+      "drill": 0.3
+    }
+  ],
+  "unrouted": [],
+  "stats": {
+    "grid": 0.254,
+    "grid_cells_per_layer": 108661,
+    "connection_attempts": 9,
+    "connection_successes": 9,
+    "expansions": 114786,
+    "elapsed_s": 3.559,
+    "net_stats": {
+      "TOF4_XSHUT": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 4
+      },
+      "TOF3_XSHUT": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 3
+      },
+      "TOF2_SDA": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 8
+      },
+      "TOF2_SCL": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 5
+      },
+      "3V3": {
+        "pads": 8,
+        "unconnected_pads": 0,
+        "new_track_segments": 10
+      },
+      "GND": {
+        "pads": 18,
+        "unconnected_pads": 0,
+        "new_track_segments": 2
+      },
+      "MOTOR_SW24": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 2
+      },
+      "+24V": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "+5V_ESP": {
+        "pads": 6,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "+5V_IN": {
+        "pads": 4,
+        "unconnected_pads": 0,
+        "new_track_segments": 15
+      },
+      "K2_IN_L": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "Q2_BASE": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "TOF1_SCL": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "TOF1_SDA": {
+        "pads": 3,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "DHT11_DAT": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "GPIO2_K2_DRIVE": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "K1_IN_H": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_CS": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D0": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D1": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D2": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D3": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D4": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D5": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D6": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_D7": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_RD": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_RS": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_RST": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "LCD_WR": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "TOF1_VIN": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "TOF1_XSHUT": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "TOF2_VIN": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      },
+      "WATER_ADC": {
+        "pads": 2,
+        "unconnected_pads": 0,
+        "new_track_segments": 0
+      }
+    }
+  },
+  "scope_filter": {
+    "allowed_nets": [
+      "3V3",
+      "GND",
+      "TOF2_SCL",
+      "TOF2_SDA",
+      "TOF3_XSHUT",
+      "TOF4_XSHUT"
+    ],
+    "excluded_unrelated_segments": 17
+  }
+}

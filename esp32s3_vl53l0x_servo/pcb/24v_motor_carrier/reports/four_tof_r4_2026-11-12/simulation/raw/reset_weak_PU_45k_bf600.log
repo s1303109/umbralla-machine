@@ -1,0 +1,29 @@
+Note: can't find the initialization file spinit.
+Using SPARSE 1.3 as Direct Linear Solver
+
+Note: No compatibility mode selected!
+
+
+Circuit: reset_weak_pu_45k_bf600
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+rail                                         0
+vdd                                          0
+gpio                               9.15017e-22
+base                               9.45517e-22
+col                               -1.96822e-24
+c                                 -1.96822e-24
+vcs#branch                         2.38699e-27
+v3#branch                          2.03337e-26
+v5#branch                         -2.38699e-27
+
+
+No. of Data Rows : 16017
+ngspice-42 done

@@ -1,0 +1,68 @@
+R4 capture 1: 20/120s
+R4 capture 1: 40/120s
+R4 capture 1: 60/120s
+R4 capture 1: 80/120s
+R4 capture 1: 100/120s
+{
+  "index": 1,
+  "capture_seconds": 120,
+  "serial_log": "r4_boot1-serial.log",
+  "commanded_MCU_reset": true,
+  "physical_power_cycle": false,
+  "checks": {
+    "exactly_one_R4_boot": true,
+    "ready_without_peripherals": true,
+    "correct_version": true,
+    "correct_policy": true,
+    "heartbeats_continuous": true,
+    "all_heartbeats_OFF_no_GPIO_fault": true,
+    "no_ON_control_log": true,
+    "no_complete_sensor_cycles": true,
+    "all_four_missing_and_invalid": true,
+    "no_reset_or_crash_markers": true,
+    "heap_no_monotonic_leak_in_observation": false
+  },
+  "passed": false,
+  "heartbeat_count": 115,
+  "heap_min_max": [
+    8644348,
+    8650896
+  ],
+  "runtime_error_markers": []
+}
+R4 capture 2: 20/60s
+R4 capture 2: 40/60s
+R4 capture 2: 60/60s
+{
+  "index": 2,
+  "capture_seconds": 60,
+  "serial_log": "r4_boot2-serial.log",
+  "commanded_MCU_reset": true,
+  "physical_power_cycle": false,
+  "checks": {
+    "exactly_one_R4_boot": true,
+    "ready_without_peripherals": true,
+    "correct_version": true,
+    "correct_policy": true,
+    "heartbeats_continuous": true,
+    "all_heartbeats_OFF_no_GPIO_fault": true,
+    "no_ON_control_log": true,
+    "no_complete_sensor_cycles": true,
+    "all_four_missing_and_invalid": true,
+    "no_reset_or_crash_markers": true,
+    "heap_no_monotonic_leak_in_observation": false
+  },
+  "passed": false,
+  "heartbeat_count": 57,
+  "heap_min_max": [
+    8644348,
+    8650896
+  ],
+  "runtime_error_markers": []
+}
+Traceback (most recent call last):
+  File "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/hardware/capture_r4_controller.py", line 83, in <module>
+    main()
+  File "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/hardware/capture_r4_controller.py", line 80, in main
+    raise RuntimeError('R4 runtime checks failed; inspect raw logs')
+RuntimeError: R4 runtime checks failed; inspect raw logs

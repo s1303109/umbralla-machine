@@ -1,0 +1,16 @@
+R4 copper-only DC loss at 20C, 35um, 2.032mm actual path
+Vsrc in 0 24
+Rfwd in k 0.008065857
+Rsw k load 0.006756364
+Rret neg 0 0.010637268
+Iload load neg 0
+.control
+set wr_singlescale
+set wr_vecnames
+dc Iload 0 3 .01
+let motor_v=v(load)-v(neg)
+let drop_v=v(in)-motor_v
+wrdata motor-model.dat motor_v drop_v
+quit
+.endc
+.end

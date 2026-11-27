@@ -1,0 +1,193 @@
+{
+  "status": "PASS_R4_BARE_PCB_PROTOTYPE_CONDITIONAL_MODELS_FIRMWARE_PENDING",
+  "revision": "R4",
+  "scope": "PCB and conditional offline models only",
+  "checks": [
+    {
+      "name": "Only authorized current PCB/document inputs changed; old releases/firmware preserved",
+      "pass": true
+    },
+    {
+      "name": "Original 62-file backup CRC and membership",
+      "pass": true
+    },
+    {
+      "name": "Backup content equals pre-edit baseline",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (9)",
+      "pass": true
+    },
+    {
+      "name": "Native ERC/DRC/unconnected/parity zero and commands succeeded",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (22)",
+      "pass": true
+    },
+    {
+      "name": "All originally ignored ERC/DRC rules enabled, no findings",
+      "pass": true
+    },
+    {
+      "name": "R4 generator reproduced delivered CAD",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/electrical (9)",
+      "pass": true
+    },
+    {
+      "name": "electrical artifact manifest exact coverage",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/mechanical (11)",
+      "pass": true
+    },
+    {
+      "name": "mechanical artifact manifest exact coverage",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (7)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo (12)",
+      "pass": true
+    },
+    {
+      "name": "All 23 independent pin checks pass",
+      "pass": true
+    },
+    {
+      "name": "Expected 120 PTH, 3 NPTH, 17 NC, 34 functional nets, 24 GPIO",
+      "pass": true
+    },
+    {
+      "name": "electrical/copper_audit.json passes on final PCB",
+      "pass": true
+    },
+    {
+      "name": "mechanical/mechanical_audit.json passes on final PCB",
+      "pass": true
+    },
+    {
+      "name": "Manufacturing geometry thresholds pass on final PCB",
+      "pass": true
+    },
+    {
+      "name": "Silkscreen dimensions and native probe pass on final PCB",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (22)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/fabrication/prototype_r4_2026-11-12_final/source_snapshot (22)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/fabrication/prototype_r4_2026-11-12_final (12)",
+      "pass": true
+    },
+    {
+      "name": "Final manufacturing release checks pass",
+      "pass": true
+    },
+    {
+      "name": "Final ZIP hash and size match export audit",
+      "pass": true
+    },
+    {
+      "name": "Final ZIP CRC and all audited members match",
+      "pass": true
+    },
+    {
+      "name": "Actual released Gerber connectivity, masks and clearances pass",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation (784)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (4)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo (12)",
+      "pass": true
+    },
+    {
+      "name": "Simulation evidence manifest exact coverage",
+      "pass": true
+    },
+    {
+      "name": "188 circuit models and eight abstract address cases bound to final netlist",
+      "pass": true
+    },
+    {
+      "name": "Simulation limits explicit and firmware preserved",
+      "pass": true
+    },
+    {
+      "name": "Project manifest identifies R4",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier (40)",
+      "pass": true
+    },
+    {
+      "name": "File hashes match: /workspace/esp32s3_vl53l0x_servo (12)",
+      "pass": true
+    },
+    {
+      "name": "Authored Markdown local links resolve",
+      "pass": true
+    }
+  ],
+  "changed_baseline_files": [
+    "pcb/24v_motor_carrier/CarrierDraft.kicad_sym",
+    "pcb/24v_motor_carrier/README.md",
+    "pcb/24v_motor_carrier/bom.csv",
+    "pcb/24v_motor_carrier/component_layout.json",
+    "pcb/24v_motor_carrier/connector_pinout.csv",
+    "pcb/24v_motor_carrier/contract_review.md",
+    "pcb/24v_motor_carrier/design_contract.json",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pro",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch",
+    "pcb/24v_motor_carrier/file_manifest.json",
+    "pcb/24v_motor_carrier/routing_spec.json",
+    "pcb/24v_motor_carrier/wiring_matrix.csv"
+  ],
+  "firmware_modified_built_or_flashed": false,
+  "physical_board_power_test": false,
+  "current_firmware_R4_compatible": false,
+  "full_functionality_proven": false,
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "source_netlist_sha256": "2ecdce22f3cb7cf3adbb2f131ae05a23f7cbfb162d9aeef7f656ac936eb9e4c9",
+  "manufacturing_zip": "fabrication/prototype_r4_2026-11-12_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+  "manufacturing_zip_sha256": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2",
+  "pin_counts": {
+    "footprints": 24,
+    "pads": 123,
+    "plated_pads": 120,
+    "NC_pads": 17,
+    "functional_nets": 34,
+    "application_GPIO": 24
+  },
+  "ngspice_circuits": 188,
+  "abstract_address_cases": 8,
+  "pending": [
+    "R4 firmware and actual four-module boot/reset/ranging test",
+    "Actual 3V3 regulator capacity, pullups and cable electrical measurements",
+    "Unbranded socket fit/current rating and real motor/load checks"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/native/kicad-cli",
+    "sch",
+    "export",
+    "netlist",
+    "--format",
+    "kicadxml",
+    "-o",
+    "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/native/netlist.xml",
+    "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/native/strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_sch"
+  ],
+  "returncode": 0,
+  "sha256": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c"
+}

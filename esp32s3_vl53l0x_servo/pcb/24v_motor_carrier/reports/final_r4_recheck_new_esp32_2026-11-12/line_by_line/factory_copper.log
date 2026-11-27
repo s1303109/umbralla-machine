@@ -1,0 +1,64 @@
+{
+  "status": "PASS_FACTORY_ARTWORK_CONNECTIVITY",
+  "method": "Direct released ZIP positive Gerber planar union, drill subtraction, plated-barrel union and fresh-netlist comparison",
+  "shapely_version": "2.2.0",
+  "contact_tolerance_mm": 0.0005,
+  "circle_segments_per_quadrant": 96,
+  "net_name_normalization": "KiCad {slash} token decoded to /; NC labels may contain encoded slashes",
+  "source_zip_sha256": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2",
+  "fresh_netlist_sha256": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c",
+  "checks": {
+    "every_tagged_copper_feature_joins_own_net_pad_component": true,
+    "all_plated_pad_tags_match_fresh_netlist": true,
+    "all_plated_barrels_join_front_and_back": true,
+    "no_open_expected_nets_in_factory_copper": true,
+    "no_different_nets_connected_in_factory_copper": true,
+    "all_component_pads_have_two_sided_soldermask_openings": true,
+    "all_vias_tented_both_sides": true,
+    "no_copper_outside_board_profile": true,
+    "minimum_020mm_different_net_gap": true,
+    "minimum_020mm_JLC_routed_edge_clearance": true
+  },
+  "plated_pads": 120,
+  "plated_barrels": 177,
+  "vias": 57,
+  "NPTH": 3,
+  "functional_nets": 34,
+  "intentional_NC_nets": 17,
+  "opens": {},
+  "shorts": {},
+  "tagged_copper_feature_count": 792,
+  "orphan_or_wrong_net_features": [],
+  "layers": {
+    "front": {
+      "physical_polygons": 119,
+      "minimum_different_net_gap_mm": 0.22706264015650773,
+      "nearest_net_pair": [
+        "+5V_IN",
+        "TOF4_XSHUT"
+      ],
+      "minimum_copper_to_routed_edge_mm": 0.5232590180780415,
+      "copper_outside_profile_area_mm2": 0.0,
+      "keyhole_regions_interpreted": 0
+    },
+    "back": {
+      "physical_polygons": 97,
+      "minimum_different_net_gap_mm": 0.2310617663820255,
+      "nearest_net_pair": [
+        "GND",
+        "LCD_WR"
+      ],
+      "minimum_copper_to_routed_edge_mm": 0.2504999999999882,
+      "copper_outside_profile_area_mm2": 0.0,
+      "keyhole_regions_interpreted": 1
+    }
+  },
+  "minimum_annular_ring_mm": 0.19999999999999998,
+  "minimum_component_PTH_annular_ring_mm": 0.35,
+  "minimum_drill_edge_to_drill_edge_mm": 0.7776307345282991,
+  "limitations": [
+    "Geometric test uses intended plating, drill positions and no fabrication defects.",
+    "Does not measure a fabricated board, sockets, external modules, currents or temperatures.",
+    "Does not certify external module cable order or transistor physical pin sequence."
+  ]
+}

@@ -1,0 +1,66 @@
+esptool.py v4.10.dev2
+Serial port /dev/ttyACM0
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 98:88:e0:14:74:78
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 2000000
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x00010000 to 0x00199fff...
+SHA digest in image updated
+Compressed 21056 bytes to 13390...
+Writing at 0x00000000... (100 %)
+Wrote 21056 bytes (13390 compressed) at 0x00000000 in 0.4 seconds (effective 457.7 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (effective 537.6 kbit/s)...
+Hash of data verified.
+Compressed 1612976 bytes to 557716...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001bfc8... (5 %)
+Writing at 0x0002ce98... (8 %)
+Writing at 0x0003e7e7... (11 %)
+Writing at 0x0004fa13... (14 %)
+Writing at 0x000608d8... (17 %)
+Writing at 0x0006f4a0... (20 %)
+Writing at 0x0007d4a5... (22 %)
+Writing at 0x0008be49... (25 %)
+Writing at 0x000999c3... (28 %)
+Writing at 0x000a7a56... (31 %)
+Writing at 0x000b6320... (34 %)
+Writing at 0x000c40b8... (37 %)
+Writing at 0x000d2faa... (40 %)
+Writing at 0x000e13af... (42 %)
+Writing at 0x000efff6... (45 %)
+Writing at 0x000fdb03... (48 %)
+Writing at 0x0010be2f... (51 %)
+Writing at 0x0011a78d... (54 %)
+Writing at 0x00128538... (57 %)
+Writing at 0x00136f49... (60 %)
+Writing at 0x0014234a... (62 %)
+Writing at 0x0014ba34... (65 %)
+Writing at 0x00151882... (68 %)
+Writing at 0x00157b0b... (71 %)
+Writing at 0x0015dae4... (74 %)
+Writing at 0x00163cca... (77 %)
+Writing at 0x00169505... (80 %)
+Writing at 0x0016f37f... (82 %)
+Writing at 0x0017550a... (85 %)
+Writing at 0x0017cead... (88 %)
+Writing at 0x0018630b... (91 %)
+Writing at 0x0018ca29... (94 %)
+Writing at 0x00192c9f... (97 %)
+Writing at 0x00199977... (100 %)
+Wrote 1612976 bytes (557716 compressed) at 0x00010000 in 12.0 seconds (effective 1072.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Staying in bootloader.

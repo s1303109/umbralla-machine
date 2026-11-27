@@ -1,0 +1,33 @@
+i2c_negative_two_1k_c50_wire10
+.model OD SW(Ron=10 Roff=1e12 Vt=0.5 Vh=0)
+.options reltol=1e-7
+VDD0 supply0 0 3.3
+VC0 ctrl0 0 PWL(0 1 1u 1 1.001u 0)
+Sbus0 bus0 0 ctrl0 0 OD
+Cmaster0 bus0 0 20p
+Rwire0a bus0 end0a 10
+Rpu0a supply0 end0a 1000
+Cstub0a end0a 0 15.0p
+Rwire0b bus0 end0b 10
+Rpu0b supply0 end0b 1000
+Cstub0b end0b 0 15.0p
+VDD1 supply1 0 3.3
+VC1 ctrl1 0 PWL(0 1 3u 1 3.001u 0)
+Sbus1 bus1 0 ctrl1 0 OD
+Cmaster1 bus1 0 20p
+Rwire1a bus1 end1a 10
+Rpu1a supply1 end1a 1000
+Cstub1a end1a 0 15.0p
+Rwire1b bus1 end1b 10
+Rpu1b supply1 end1b 1000
+Cstub1b end1b 0 15.0p
+
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 5e-10 3.2e-06
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/i2c_negative_two_1k_c50_wire10.dat v(bus0) v(end0a) v(end0b) v(bus1) v(end1a) v(end1b) i(VDD0) i(VDD1)
+quit
+.endc
+.end

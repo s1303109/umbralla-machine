@@ -1,0 +1,214 @@
+{
+  "status": "PASS_FRESH_PCB_LINE_CHECKS_AND_R4_FIRMWARE_BARE_ESP32_TEST_ONLY",
+  "completed_utc": "2026-11-12T16:54:22.250812+00:00",
+  "source_PCB_and_original_application_unchanged": true,
+  "project_file_only_serialization_changed_and_rechecked": [
+    {
+      "path": "/board/design_settings/teardrop_parameters/0/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/1/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/2/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/net_settings/net_colors",
+      "frozen": {},
+      "current": null
+    },
+    {
+      "path": "/net_settings/netclass_assignments",
+      "frozen": {},
+      "current": null
+    }
+  ],
+  "PCB_design_checks": {
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "pin_counts": {
+    "footprints": 24,
+    "pads": 123,
+    "plated_pads": 120,
+    "NC_pads": 17,
+    "functional_nets": 34,
+    "application_GPIO": 24
+  },
+  "no_factory_copper_opens_or_shorts": true,
+  "line_by_line": {
+    "tracks": 430,
+    "vias": 57,
+    "functional_nets": 34,
+    "NC_nets": 17,
+    "Gerber_features": 792,
+    "all_passed": true
+  },
+  "physical_ESP32_test": true,
+  "physical_carrier_PCB_test": false,
+  "external_modules_tested": false,
+  "whole_system_ready_claim": false,
+  "device": {
+    "chip": "ESP32-S3 rev0.2",
+    "flash_bytes": 16777216,
+    "PSRAM_bytes": 8388608,
+    "mac": "98:88:e0:14:74:78",
+    "same_44_pin_development_board_as_original": "user confirmed, not physically measured"
+  },
+  "original_flash_backup_sha256": "c7a87afd92217c9627f18a1fdba54130fc2d92b04e39ee4ce3ce50bac25f7640",
+  "old_flash_non_erased_bytes": 1781677,
+  "full_flash_erased_and_verified": true,
+  "diagnostic_firmware_written_and_verified": true,
+  "diagnostic_app_sha256": "a92a9d5a4f8a87168fa63337680c9cc71be9dad93039b6f2c32e65405778cb87",
+  "runtime_image_hash": "1865197609a2cd367270c6e489e256422782d77f3a8f7618aa6bc3de6eb14d3f",
+  "firmware_left_on_device": "esp32s3_r4_four_tof_controller 4.0.0-test100",
+  "R4_build_and_flash_verified": true,
+  "R4_app_sha256": "35c95337fe12fba279f4a7e4d18c09ddf6a64f307a7e0ef14f431435eab9eef6",
+  "R4_host_tests": {
+    "control_assertions": 657,
+    "bank_mock_scenarios": 19,
+    "driver_resource_scenarios": 12
+  },
+  "R4_bare_ESP32_runtime": {
+    "status": "PASS_R4_BARE_ESP32_MISSING_PERIPHERALS_FAIL_CLOSED",
+    "device_mac": "98:88:e0:14:74:78",
+    "firmware_version": "4.0.0-test100",
+    "firmware_files_sha256": {
+      "bootloader/bootloader.bin": "207ffff289943432071bcde664631c7677c48ead3e097885094b2f9b1482804c",
+      "esp32s3_r4_four_tof_controller.bin": "35c95337fe12fba279f4a7e4d18c09ddf6a64f307a7e0ef14f431435eab9eef6",
+      "partition_table/partition-table.bin": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280"
+    },
+    "R4_controller_left_on_new_device": true,
+    "peripherals_connected": false,
+    "physical_carrier_test": false,
+    "GPIO_voltage_measured": false,
+    "boots": [
+      {
+        "index": 1,
+        "capture_seconds": 120,
+        "serial_log": "r4_boot1-serial.log",
+        "commanded_MCU_reset": true,
+        "physical_power_cycle": false,
+        "checks": {
+          "exactly_one_R4_boot": true,
+          "ready_without_peripherals": true,
+          "correct_version": true,
+          "no_obsolete_ultrasonic_message": true,
+          "correct_policy": true,
+          "heartbeats_continuous": true,
+          "all_heartbeats_OFF_no_GPIO_fault": true,
+          "no_ON_control_log": true,
+          "no_complete_sensor_cycles": true,
+          "all_four_missing_and_invalid": true,
+          "no_reset_or_crash_markers": true,
+          "heap_stable_after_15s_warmup": true
+        },
+        "passed": true,
+        "heartbeat_count": 115,
+        "heap_min_max": [
+          8644348,
+          8650896
+        ],
+        "steady_heap_min_max": [
+          8644348,
+          8644348
+        ],
+        "runtime_error_markers": []
+      },
+      {
+        "index": 2,
+        "capture_seconds": 60,
+        "serial_log": "r4_boot2-serial.log",
+        "commanded_MCU_reset": true,
+        "physical_power_cycle": false,
+        "checks": {
+          "exactly_one_R4_boot": true,
+          "ready_without_peripherals": true,
+          "correct_version": true,
+          "no_obsolete_ultrasonic_message": true,
+          "correct_policy": true,
+          "heartbeats_continuous": true,
+          "all_heartbeats_OFF_no_GPIO_fault": true,
+          "no_ON_control_log": true,
+          "no_complete_sensor_cycles": true,
+          "all_four_missing_and_invalid": true,
+          "no_reset_or_crash_markers": true,
+          "heap_stable_after_15s_warmup": true
+        },
+        "passed": true,
+        "heartbeat_count": 57,
+        "heap_min_max": [
+          8644348,
+          8650896
+        ],
+        "steady_heap_min_max": [
+          8644348,
+          8644348
+        ],
+        "runtime_error_markers": []
+      }
+    ],
+    "limits": [
+      "Software relay state and GPIO API only; no physical relay/contact voltage measurement",
+      "No actual ToF/LCD/DHT/water/power/motor performance test",
+      "Missing DHT timeout and floating water ADC are expected, not passing sensor tests",
+      "Two MCU resets; no physical USB power cycle"
+    ]
+  },
+  "R4_policy": {
+    "all_four_valid": true,
+    "distance_mm": "0 < distance < 100 for all four",
+    "start_complete_cycles": 3,
+    "stale_after_ms": 500,
+    "supervisor_interval_ms": 10
+  },
+  "boots": [
+    {
+      "boot": 1,
+      "test_passes": 11,
+      "test_failures": 0,
+      "capture_seconds": 150,
+      "heartbeats": 142,
+      "internal_heap_min_max": [
+        373040,
+        373040
+      ],
+      "psram_heap_min_max": [
+        8386308,
+        8386308
+      ]
+    },
+    {
+      "boot": 2,
+      "test_passes": 11,
+      "test_failures": 0,
+      "capture_seconds": 60,
+      "heartbeats": 52,
+      "internal_heap_min_max": [
+        373040,
+        373040
+      ],
+      "psram_heap_min_max": [
+        8386308,
+        8386308
+      ]
+    }
+  ],
+  "physical_power_cycle_test": false,
+  "previous_188_circuit_simulations": "Frozen evidence hashes checked; not rerun because CAD unchanged",
+  "remaining": [
+    "Physical four-sensor integration and actual LCD/DHT/water operation",
+    "Actual PCB assembly/continuity/rails and GPIO loopback",
+    "3V3 load margin, I2C/XSHUT actual pullups and cable effects",
+    "Relay input levels/reset behavior and transistor real pin order",
+    "24V1A supply vs motor startup/stall, socket/contact/cable current and thermal limits"
+  ]
+}

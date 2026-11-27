@@ -1,0 +1,13 @@
+xshut_negative_missing_module_pullup
+VN native 0 2.8
+Rabsent native xs 1T
+Rleak xs 0 1G
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+op
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/xshut_negative_missing_module_pullup.dat v(xs) i(VN)
+quit
+.endc
+.end

@@ -1,0 +1,149 @@
+[
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0x200000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-01.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.312483392000104
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0x400000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-02.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.311706884999694
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0x600000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-03.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.311987942000087
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0x800000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-04.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.311100232999706
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0xa00000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-05.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.31229595900004
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0xc00000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-06.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.312140289000126
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "2000000",
+      "--after",
+      "no_reset",
+      "read_flash",
+      "0xe00000",
+      "0x200000",
+      "firmware_backups/2026-11-12-new-esp32-before-selftest/chunk-07.bin"
+    ],
+    "returncode": 0,
+    "elapsed_seconds": 17.26366991099985
+  }
+]

@@ -1,0 +1,14 @@
+xshut_negative_sensor_powered_MCU_unpowered
+VN native 0 2.8
+VMCU mcu 0 0
+Rpu native xs 10k
+Bclamp xs mcu I=max((v(xs)-v(mcu)-0.3)/20,0)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+op
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/xshut_negative_sensor_powered_MCU_unpowered.dat v(xs) i(VN)
+quit
+.endc
+.end

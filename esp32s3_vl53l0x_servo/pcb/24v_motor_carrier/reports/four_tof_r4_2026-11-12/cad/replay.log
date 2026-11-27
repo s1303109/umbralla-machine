@@ -1,0 +1,53 @@
+14:31:30: Debug: Adding duplicate image handler for 'PNG file'
+14:31:30: Debug: Adding duplicate image handler for 'JPEG file'
+14:31:30: Debug: Adding duplicate image handler for 'TIFF file'
+14:31:30: Debug: Adding duplicate image handler for 'GIF file'
+14:31:30: Debug: Adding duplicate image handler for 'PNM file'
+14:31:30: Debug: Adding duplicate image handler for 'PCX file'
+14:31:30: Debug: Adding duplicate image handler for 'IFF file'
+14:31:30: Debug: Adding duplicate image handler for 'Windows icon file'
+14:31:30: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:31:30: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:31:30: Debug: Adding duplicate image handler for 'TGA file'
+14:31:30: Debug: Adding duplicate image handler for 'XPM file'
+{"added_segments": 32, "added_vias": 6, "unrouted": [], "stats": {"grid": 0.254, "grid_cells_per_layer": 108661, "connection_attempts": 9, "connection_successes": 9, "expansions": 114786, "elapsed_s": 3.498, "net_stats": {"TOF4_XSHUT": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 4}, "TOF3_XSHUT": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 3}, "TOF2_SDA": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 8}, "TOF2_SCL": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 5}, "3V3": {"pads": 8, "unconnected_pads": 0, "new_track_segments": 10}, "GND": {"pads": 18, "unconnected_pads": 0, "new_track_segments": 2}, "MOTOR_SW24": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 2}, "+24V": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "+5V_ESP": {"pads": 6, "unconnected_pads": 0, "new_track_segments": 0}, "+5V_IN": {"pads": 4, "unconnected_pads": 0, "new_track_segments": 15}, "K2_IN_L": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 0}, "Q2_BASE": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 0}, "TOF1_SCL": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 0}, "TOF1_SDA": {"pads": 3, "unconnected_pads": 0, "new_track_segments": 0}, "DHT11_DAT": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "GPIO2_K2_DRIVE": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "K1_IN_H": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_CS": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D0": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D1": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D2": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D3": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D4": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D5": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D6": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_D7": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_RD": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_RS": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_RST": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "LCD_WR": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "TOF1_VIN": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "TOF1_XSHUT": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "TOF2_VIN": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}, "WATER_ADC": {"pads": 2, "unconnected_pads": 0, "new_track_segments": 0}}}}
+14:31:35: Debug: Adding duplicate image handler for 'PNG file'
+14:31:35: Debug: Adding duplicate image handler for 'JPEG file'
+14:31:35: Debug: Adding duplicate image handler for 'TIFF file'
+14:31:35: Debug: Adding duplicate image handler for 'GIF file'
+14:31:35: Debug: Adding duplicate image handler for 'PNM file'
+14:31:35: Debug: Adding duplicate image handler for 'PCX file'
+14:31:35: Debug: Adding duplicate image handler for 'IFF file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows icon file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:31:35: Debug: Adding duplicate image handler for 'TGA file'
+14:31:35: Debug: Adding duplicate image handler for 'XPM file'
+14:31:35: Debug: Adding duplicate image handler for 'PNG file'
+14:31:35: Debug: Adding duplicate image handler for 'JPEG file'
+14:31:35: Debug: Adding duplicate image handler for 'TIFF file'
+14:31:35: Debug: Adding duplicate image handler for 'GIF file'
+14:31:35: Debug: Adding duplicate image handler for 'PNM file'
+14:31:35: Debug: Adding duplicate image handler for 'PCX file'
+14:31:35: Debug: Adding duplicate image handler for 'IFF file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows icon file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:31:35: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:31:35: Debug: Adding duplicate image handler for 'TGA file'
+14:31:35: Debug: Adding duplicate image handler for 'XPM file'
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/four-tof-r4-replay-v4vb9e32/drc.json
+Saved board
+ 
+{
+  "status": "PASS",
+  "native_drc_returncode": 0,
+  "native_violations": [],
+  "native_unconnected": [],
+  "native_schematic_parity": [],
+  "same_board_geometry_as_delivered": true,
+  "same_schematic_as_delivered": true,
+  "script_sha256": "7055528e4ffc7911294ddf44bebef9a9f5addc02d709c17318f5782e8ba75e02"
+}

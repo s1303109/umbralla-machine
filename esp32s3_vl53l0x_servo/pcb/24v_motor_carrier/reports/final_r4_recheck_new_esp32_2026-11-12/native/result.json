@@ -1,0 +1,30 @@
+{
+  "status": "PASS_FRESH_NATIVE_R4_RECHECK",
+  "created_utc": "2026-11-12T15:25:45.048489+00:00",
+  "checks": {
+    "current_source_matches_frozen_R4": true,
+    "strict_native_rules_pass": true,
+    "23_independent_pin_checks_pass": true,
+    "fresh_netlist_semantically_matches_frozen_factory_netlist": true,
+    "source_and_formal_firmware_unchanged": true
+  },
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "fresh_netlist_sha256": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c",
+  "frozen_factory_netlist_sha256": "2ecdce22f3cb7cf3adbb2f131ae05a23f7cbfb162d9aeef7f656ac936eb9e4c9",
+  "fresh_netlist_endpoint_count": 120,
+  "native_counts": {
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "counts": {
+    "footprints": 24,
+    "pads": 123,
+    "plated_pads": 120,
+    "NC_pads": 17,
+    "functional_nets": 34,
+    "application_GPIO": 24
+  },
+  "scope": "Fresh native CAD checks and independently specified pad contract, no physical board power/load/sensor testing. Current PCB and released R4 ZIP unchanged."
+}

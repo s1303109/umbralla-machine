@@ -1,0 +1,16 @@
+xshut_native2p6_r4700_c1000
+VN native 0 2.6
+Rpu native xs 4700
+Cxs xs 0 1000p
+VC ctrl 0 PWL(0 1 2u 1 2.001u 0)
+Sgpio xs 0 ctrl 0 OD
+.model OD SW(Ron=20 Roff=1e12 Vt=.5 Vh=0)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 200n 400u
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/xshut_native2p6_r4700_c1000.dat v(xs) i(VN)
+quit
+.endc
+.end

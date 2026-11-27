@@ -232,8 +232,15 @@ static void lcd_init_ili9486(void)
 
 static void lcd_enable_display(void)
 {
+    const uint8_t brightness = 0xFF;
+    const uint8_t backlight_control = 0x24;  /* BCTRL and BL enabled */
+    const uint8_t cabc_off = 0x00;
+
     lcd_write_command(0x29, NULL, 0);
     vTaskDelay(pdMS_TO_TICKS(150));
+    lcd_write_command(0x51, &brightness, 1);
+    lcd_write_command(0x53, &backlight_control, 1);
+    lcd_write_command(0x55, &cabc_off, 1);
 }
 
 static void lcd_set_window(uint16_t x, uint16_t y, uint16_t width, uint16_t height)

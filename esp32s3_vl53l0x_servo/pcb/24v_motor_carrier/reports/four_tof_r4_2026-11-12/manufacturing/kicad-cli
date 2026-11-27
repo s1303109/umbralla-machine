@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source /tmp/kicad10-runtime/env.sh
+export KICAD_CONFIG_HOME="/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/manufacturing/kicad_config"
+exec /tmp/kicad10-runtime/root/usr/bin/kicad-cli "$@"

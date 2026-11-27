@@ -1,0 +1,21 @@
+reset_weak_PU_45k_bf60
+V5 rail 0 PWL(0 0 100u 0 1m 5 8m 5)
+V3 vdd 0 PWL(0 0 100u 0 800u 3.3 8m 3.3)
+R1 gpio base 1.5k
+R2 base 0 47k
+R3 rail col 4.7k
+Rmodule rail col 1k
+Cgpio gpio 0 10p
+Vcs col c 0
+Q2 c base 0 QGEN
+Rweak vdd gpio 45k
+.model QGEN NPN(IS=1e-14 BF=60 VAF=80 IKF=0.05 ISE=1e-13 NE=1.5 BR=3 CJE=10p CJC=4p TF=0.6n TR=80n)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 500n 8m
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/reset_weak_PU_45k_bf60.dat v(rail) v(gpio) v(base) v(col) i(Vcs)
+quit
+.endc
+.end

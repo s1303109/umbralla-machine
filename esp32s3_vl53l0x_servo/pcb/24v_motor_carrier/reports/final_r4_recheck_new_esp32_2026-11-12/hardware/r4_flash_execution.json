@@ -1,0 +1,94 @@
+{
+  "device_mac": "98:88:e0:14:74:78",
+  "user_authorized_R4_control_firmware": true,
+  "old_working_ESP32_not_connected_or_written": true,
+  "original_full_backup_and_erase": "flash_execution.json",
+  "additional_full_chip_erase": false,
+  "firmware_version": "4.0.0-test100",
+  "build_manifest_sha256": "0ec5eef6a45b88090386316ca56b6eb3fc2bc896dbd87ed8c4f121082c9a8cde",
+  "independent_review_sha256": "4e8dbe2ffdfc8411e3b3c5cd86194a68e6c43058fd0fbddba7ac49056db3b9a6",
+  "firmware_files_sha256": {
+    "bootloader/bootloader.bin": "207ffff289943432071bcde664631c7677c48ead3e097885094b2f9b1482804c",
+    "esp32s3_r4_four_tof_controller.bin": "35c95337fe12fba279f4a7e4d18c09ddf6a64f307a7e0ef14f431435eab9eef6",
+    "partition_table/partition-table.bin": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280"
+  },
+  "commands": [
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "chip_id"
+      ],
+      "returncode": 0,
+      "log": "r4_identity_before_write.log",
+      "elapsed_seconds": 1.1209983649987407
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "write_flash",
+        "--flash_mode",
+        "dio",
+        "--flash_size",
+        "16MB",
+        "--flash_freq",
+        "40m",
+        "0x0",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/bootloader/bootloader.bin",
+        "0x8000",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/partition_table/partition-table.bin",
+        "0x10000",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/esp32s3_r4_four_tof_controller.bin"
+      ],
+      "returncode": 0,
+      "log": "r4_write.log",
+      "elapsed_seconds": 16.375580425999942
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "verify_flash",
+        "0x0",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/bootloader/bootloader.bin",
+        "0x8000",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/partition_table/partition-table.bin",
+        "0x10000",
+        "/workspace/esp32s3_vl53l0x_servo/firmware/r4_controller/build/esp32s3_r4_four_tof_controller.bin"
+      ],
+      "returncode": 0,
+      "log": "r4_verify.log",
+      "elapsed_seconds": 3.7831341859982786
+    }
+  ],
+  "all_written_images_verified_against_device": true,
+  "status": "R4_FLASH_VERIFIED_AWAITING_RUNTIME"
+}

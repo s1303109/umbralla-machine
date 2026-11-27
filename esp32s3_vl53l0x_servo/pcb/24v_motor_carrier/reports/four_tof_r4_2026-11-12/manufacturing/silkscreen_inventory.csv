@@ -1,0 +1,44 @@
+﻿owner,kind,uuid,source_text,shown_text,layer,visible,height_mm,width_mm,stored_thickness_mm,effective_thickness_mm,stroke_measurement,x_mm,y_mm,below_JLC_1mm_height,below_JLC_0p1mm_thickness
+J12,footprint field,afed37f3-0088-4593-b50c-944819c4a8a8,J12,J12,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,94.294,120.645,False,False
+J11,footprint field,97f24fa6-8304-4ce8-92d3-2c99f68fdd07,J11,J11,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,142.302,119.535,False,False
+JP1,footprint field,9967d2bb-a47f-4c17-b04e-a205438f3955,JP1,JP1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,101.914,109.215,False,False
+H2,footprint field,5a2b996a-5ff4-47dc-aa96-809907d87ee8,H2,H2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,92.694,129.695,False,False
+J13,footprint field,b450675d-0d22-4e05-ae39-9e45ca4d5970,J13,J13,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,155.254,66.035,False,False
+J3,footprint field,a75473c7-c799-4d02-a49b-d576b1e01eae,J3,J3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,114.614,120.645,False,False
+H1,footprint field,9aa0144e-f1e5-40c7-a09c-79d9d5d489cb,H1,H1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,92.694,58.575,False,False
+D1,footprint field,0216f069-4862-44cb-b95f-fa04be4f677a,D1,D1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,109.534,61.115,False,False
+J4,footprint field,30d4b129-d04c-449a-aea3-f714c0cf8239,J4,J4,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,132.394,120.645,False,False
+J6,footprint field,eeef952c-d180-4480-9b53-d4b9339988a4,J6,J6,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,94.294,66.035,False,False
+J7,footprint field,aedf0f58-9796-4bb1-8b9e-507fadb83624,J7,J7,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,165.414,121.915,False,False
+H3,footprint field,121feb01-2d78-4776-a87f-5865f61daf41,H3,H3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,171.994,129.695,False,False
+J2,footprint field,8d46eff4-c321-4047-b342-a7fdf70cb0f4,J2,J2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,106.994,66.035,False,False
+A1,footprint field,3bcfbd1b-d2d5-4189-8305-612056433475,A1,A1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,173.034,90.165,False,False
+Q2,footprint field,aa063b16-d60d-4b7e-93a8-c5f1f70fee17,Q2,Q2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,165.414,111.755,False,False
+J8,footprint field,3bb616f1-74de-48bd-ad57-de5024cc1cc0,J8,J8,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,145.094,58.415,False,False
+R2,footprint field,69e97ab5-3672-4cff-a6f2-ae70370d728f,R2,R2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,155.254,116.835,False,False
+R1,footprint field,2f8fa2bf-3cb9-4f28-99e9-5fb7ce264b0f,R1,R1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,155.254,107.945,False,False
+JP2,footprint field,2b2b7384-f8e2-4c5d-add2-f85b59e47191,JP2,JP2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,114.614,113.025,False,False
+J10,footprint field,21f68907-8a69-4e5f-9a21-15777665e35e,J10,J10,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,142.302,110.645,False,False
+J1,footprint field,5bc2daef-9c60-40e0-abe4-e5110b9018c2,J1,J1,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,167.954,58.415,False,False
+J9,footprint field,a5bf62eb-aef5-4adf-9a63-2af3f08f518d,J9,J9,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,129.853999,58.415,False,False
+R3,footprint field,eb34b5a3-3f77-4b87-8787-841329d7ebb3,R3,R3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,169.224,119.535,False,False
+JP3,footprint field,c0607b29-d89c-40e7-8d5d-f281fb33be2b,JP3,JP3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,132.394,113.025,False,False
+BOARD,board graphic text,76a4dee5-fae2-4da0-9137-2a01934304e7,V G C D - X,V G C D - X,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,100.644,125.845,False,False
+BOARD,board graphic text,39e132ed-1d0f-4f90-9e34-35d78e13c98c,K,K,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,101.914,58.354999,False,False
+BOARD,board graphic text,75b1daa9-5daf-431f-976f-e69be06fe576,TOF3 3V3,TOF3 3V3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,101.914,118.265,False,False
+BOARD,board graphic text,d9623500-62d9-4ed8-b5f1-c72bf77e826a,XSHUT5,XSHUT5,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,101.914,128.055,False,False
+BOARD,board graphic text,2107bcef-cfa5-414b-9e66-c3719a3f6e8e,A,A,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,117.154,58.354999,False,False
+BOARD,board graphic text,8c639ce6-5497-4354-a98c-802260e7a222,ToF 3V3: JP2/3 PINS 1-2,ToF 3V3: JP2/3 PINS 1-2,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,125.194,109.8,False,False
+BOARD,board graphic text,aab3742e-8dad-49b5-9107-b935caabb622,M+  G,M+  G,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,129.854,63.615,False,False
+BOARD,board graphic text,2659be72-da61-4848-9ce2-7a9f1146f4ff,DC ONLY - PROTOTYPE R4,DC ONLY - PROTOTYPE R4,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,130.194,129.055,False,False
+BOARD,board graphic text,43de52cb-9374-4a2d-a594-aebcb3dae9d6,COM  NO,COM  NO,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,145.094,63.615,False,False
+BOARD,board graphic text,4f3cfd5a-259e-4f6e-858c-b469af589858,DHT11 3V3,DHT11 3V3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,148.142,107.945,False,False
+BOARD,board graphic text,a95772d6-1825-4230-97dc-6f7fec6a19bc,V   D   G,V   D   G,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,148.142,113.145,False,False
+BOARD,board graphic text,57522fc7-35f0-4a6b-8767-c6537f343dfa,WATER 3V3,WATER 3V3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,148.142,116.835,False,False
+BOARD,board graphic text,9c2ee17d-58c7-4dfa-9894-0ad989766a7c,S   V   G,S   V   G,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,148.142,122.035,False,False
+BOARD,board graphic text,ca24d6a9-192b-4c14-b8f0-db3de827a86f,TOF4 3V3,TOF4 3V3,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,161.604,72.235,False,False
+BOARD,board graphic text,18df5ac7-855b-47f7-a2d1-b2261a9577df,V G C D - X,V G C D - X,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,161.604,74.035,False,False
+BOARD,board graphic text,73fa707a-507b-42cd-82bc-97ad8cba419e,E,E,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,162.874,116.555,False,False
+BOARD,board graphic text,4358b2b1-fb9f-4a4c-858c-93c830bc7ede,B,B,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,165.414,116.555,False,False
+BOARD,board graphic text,4e65d37f-a2a3-499e-b66c-9594d2ea9f8f,5V   G   24V,5V   G   24V,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,167.953999,63.615,False,False
+BOARD,board graphic text,9c64c4e2-7b3d-4e24-8fad-b2bfefb27978,C,C,F.Silkscreen,True,1.0,1.0,0.15,0.15,native effective pen width,167.954,116.555,False,False

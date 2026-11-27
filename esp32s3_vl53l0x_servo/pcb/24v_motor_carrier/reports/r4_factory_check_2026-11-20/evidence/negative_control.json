@@ -1,0 +1,33 @@
+{
+  "purpose": "Sensitivity control of the digital Gerber checker on two disposable virtual copies only. No injected faults in the real manufacturing ZIP. Private fixture hash updated for each copy so the tested failure is from geometry, not checksum rejection. The geometry checker itself was unchanged.",
+  "source_sha256": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2",
+  "checker_sha256": "a71cba4111c9cc8f2bac5e63aac85107dce1271cbbe12c543e285f98e9d47983",
+  "injected_tests": {
+    "single_24V_open": {
+      "mutation": "removal of one existing 26.670 mm F.Cu segment on +24V",
+      "expected_failure": "open",
+      "checker_returncode": 1,
+      "checker_status": "FAIL",
+      "open_nets": [
+        "+24V"
+      ],
+      "shorted_net_sets": [],
+      "as_expected": true
+    },
+    "logic_supply_to_ground": {
+      "mutation": "one added bridge between J6.1 (+5V_IN) and J6.2 (GND)",
+      "expected_failure": "short",
+      "checker_returncode": 1,
+      "checker_status": "FAIL",
+      "open_nets": [],
+      "shorted_net_sets": [
+        [
+          "+5V_IN",
+          "GND"
+        ]
+      ],
+      "as_expected": true
+    }
+  },
+  "original_zip_unchanged": true
+}

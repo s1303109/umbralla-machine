@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "native_drc_returncode": 0,
+  "native_violations": [],
+  "native_unconnected": [],
+  "native_schematic_parity": [],
+  "same_board_geometry_as_delivered": true,
+  "same_schematic_as_delivered": true,
+  "script_sha256": "7055528e4ffc7911294ddf44bebef9a9f5addc02d709c17318f5782e8ba75e02"
+}

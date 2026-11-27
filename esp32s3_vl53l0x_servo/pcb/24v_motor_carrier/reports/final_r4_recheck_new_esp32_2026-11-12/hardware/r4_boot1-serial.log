@@ -1,0 +1,1038 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+I (29) boot: ESP-IDF v5.5.1 2nd stage bootloader
+I (30) boot: compile time Nov 12 2026 16:21:09
+I (30) boot: Multicore bootloader
+I (30) boot: chip revision: v0.2
+I (33) boot: efuse block revision: v1.3
+I (36) boot.esp32s3: Boot SPI Speed : 40MHz
+I (40) boot.esp32s3: SPI Mode       : DIO
+I (44) boot.esp32s3: SPI Flash Size : 16MB
+I (48) boot: Enabling RNG early entropy source...
+I (52) boot: Partition Table:
+I (55) boot: ## Label            Usage          Type ST Offset   Length
+I (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (68) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (74) boot:  2 factory          factory app      00 00 00010000 00800000
+I (81) boot: End of partition table
+I (84) esp_image: segment 0: paddr=00010020 vaddr=3c040020 size=137e44h (1277508) map
+I (405) esp_image: segment 1: paddr=00147e6c vaddr=3fc95100 size=033d4h ( 13268) load
+I (409) esp_image: segment 2: paddr=0014b248 vaddr=40374000 size=04dd0h ( 19920) load
+I (415) esp_image: segment 3: paddr=00150020 vaddr=42000020 size=3d9e8h (252392) map
+I (478) esp_image: segment 4: paddr=0018da10 vaddr=40378dd0 size=0c254h ( 49748) load
+I (493) esp_image: segment 5: paddr=00199c6c vaddr=50000000 size=00020h (    32) load
+I (500) boot: Loaded app from partition at offset 0x10000
+I (500) boot: Disabling RNG early entropy source...
+I (511) octal_psram: vendor id    : 0x0d (AP)
+I (511) octal_psram: dev id       : 0x02 (generation 3)
+I (511) octal_psram: density      : 0x03 (64 Mbit)
+I (513) octal_psram: good-die     : 0x01 (Pass)
+I (517) octal_psram: Latency      : 0x01 (Fixed)
+I (522) octal_psram: VCC          : 0x01 (3V)
+I (526) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (531) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (536) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (540) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (545) octal_psram: DriveStrength: 0x00 (1/1)
+I (550) MSPI Timing: PSRAM timing tuning index: 5
+I (554) esp_psram: Found 8MB PSRAM device
+I (558) esp_psram: Speed: 80MHz
+I (561) cpu_start: Multicore app
+I (996) esp_psram: SPI SRAM memory test OK
+I (1006) cpu_start: Pro cpu start user code
+I (1006) cpu_start: cpu freq: 160000000 Hz
+I (1006) app_init: Application information:
+I (1006) app_init: Project name:     esp32s3_r4_four_tof_controller
+I (1012) app_init: App version:      4.0.0-test100
+I (1017) app_init: Compile time:     Nov 12 2026 16:20:54
+I (1022) app_init: ELF file SHA256:  92646326d...
+I (1026) app_init: ESP-IDF:          v5.5.1
+I (1030) efuse_init: Min chip rev:     v0.0
+I (1034) efuse_init: Max chip rev:     v0.99 
+I (1038) efuse_init: Chip rev:         v0.2
+I (1042) heap_init: Initializing. RAM available for dynamic allocation:
+I (1048) heap_init: At 3FC99708 len 00050008 (320 KiB): RAM
+I (1054) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (1059) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (1064) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (1070) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (1077) spi_flash: detected chip: gd
+I (1079) spi_flash: flash io: dio
+I (1083) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (1089) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (1096) main_task: Started on CPU0
+I (1106) main_task: Calling app_main()
+I (1106) R4_FOUR_TOF: R4_BOOT four_ToF no_ultrasonic reset_reason=1
+I (1106) R4_FOUR_TOF: PINMAP bus0 SDA8/SCL9 ToF1=J3/XS10/0x30 ToF3=J12/XS5/0x31
+I (1116) R4_FOUR_TOF: PINMAP bus1 SDA11/SCL12 ToF2=J4/noXS/0x30 ToF4=J13/XS6/0x31
+I (1126) R4_FOUR_TOF: PINMAP relays=GPIO7,2 DHT11=GPIO42 WATER_ADC=GPIO1 unique_GPIO=24
+I (1126) R4_FOUR_TOF: POLICY all_four_valid distance_mm>0 && distance_mm<100 start_cycles=3 max_age_ms=500 supervisor_ms=10
+I (1146) EXPANSION_SENSORS: Diagnostics: DHT11 GPIO42; water GPIO1 ADC1_CH0; no servo PWM
+I (1146) EXPANSION_SENSORS: R4 four-ToF/LCD controller; DHT11 and water diagnostics do not control loads
+I (2006) LCD_DISPLAY: R4 four-ToF LCD writes initialized: 480x320, rotated 180 degrees; LVGL 8.4.0; core 1; physical panel not detected by this write-only driver
+I (2006) LCD_DISPLAY: LVGL draw buffers: 2 x 38400 bytes, 40 rows, internal DRAM; free internal: 269056; PSRAM: 8386196
+I (2016) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (2026) R4_FOUR_TOF: HEARTBEAT n=1 uptime_ms=950 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8650896
+I (2036) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (2046) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (2056) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (2066) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (2066) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+W (2086) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+I (2096) R4_TOF_BANK: R4 four-ToF bank: GPIO10/5/6 OD_LOW, GPIO8/9 and 11/12 I2C external pullups only
+I (2106) R4_FOUR_TOF: R4_BOOT_READY supervisor=1 sensor_worker=1 logger=1 LCD_driver=1; physical_modules_unverified
+I (2116) main_task: Returned from app_main()
+E (2146) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (2146) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (2206) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (2206) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (3066) R4_FOUR_TOF: HEARTBEAT n=2 uptime_ms=1991 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644436
+I (3066) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (3066) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (3076) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (3086) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (3176) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (3176) EXPANSION_SENSORS: WATER: raw_mean=387/4095 range=0..941 calibrated=337 mV
+W (3176) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (4086) R4_FOUR_TOF: HEARTBEAT n=3 uptime_ms=3011 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (4086) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (4086) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (4096) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (4106) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (5106) R4_FOUR_TOF: HEARTBEAT n=4 uptime_ms=4031 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (5106) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (5106) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (5116) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (5126) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (5206) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (5206) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (5206) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (5216) EXPANSION_SENSORS: WATER: raw_mean=182/4095 range=0..484 calibrated=160 mV
+W (5226) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (5266) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (5266) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (6126) R4_FOUR_TOF: HEARTBEAT n=5 uptime_ms=5051 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (6126) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (6126) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (6136) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (6146) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (7146) R4_FOUR_TOF: HEARTBEAT n=6 uptime_ms=6071 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (7146) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (7146) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (7156) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (7166) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (7256) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (7256) EXPANSION_SENSORS: WATER: raw_mean=123/4095 range=0..357 calibrated=109 mV
+W (7256) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (8166) R4_FOUR_TOF: HEARTBEAT n=7 uptime_ms=7091 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (8166) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (8166) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (8176) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (8186) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (8266) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (8266) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (8326) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (8326) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (9186) R4_FOUR_TOF: HEARTBEAT n=8 uptime_ms=8111 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (9186) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (9186) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (9196) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (9206) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (9286) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (9286) EXPANSION_SENSORS: WATER: raw_mean=9/4095 range=0..89 calibrated=7 mV
+W (9286) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (10206) R4_FOUR_TOF: HEARTBEAT n=9 uptime_ms=9131 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (10206) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (10206) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (10216) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (10226) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (11236) R4_FOUR_TOF: HEARTBEAT n=10 uptime_ms=10161 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (11236) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (11236) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (11246) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (11256) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (11316) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (11316) EXPANSION_SENSORS: WATER: raw_mean=56/4095 range=0..303 calibrated=50 mV
+W (11316) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (11326) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (11326) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (11406) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (11406) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (12266) R4_FOUR_TOF: HEARTBEAT n=11 uptime_ms=11191 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (12266) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (12266) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (12276) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (12286) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (13296) R4_FOUR_TOF: HEARTBEAT n=12 uptime_ms=12221 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (13296) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (13296) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (13306) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (13316) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (13346) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (13346) EXPANSION_SENSORS: WATER: raw_mean=58/4095 range=0..327 calibrated=52 mV
+W (13346) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (14326) R4_FOUR_TOF: HEARTBEAT n=13 uptime_ms=13251 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (14326) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (14326) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (14336) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (14346) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (14386) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (14386) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (14466) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (14466) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (15356) R4_FOUR_TOF: HEARTBEAT n=14 uptime_ms=14281 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (15356) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (15356) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (15366) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (15376) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (15376) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (15386) EXPANSION_SENSORS: WATER: raw_mean=23/4095 range=0..153 calibrated=20 mV
+W (15396) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (16386) R4_FOUR_TOF: HEARTBEAT n=15 uptime_ms=15311 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (16386) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (16386) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (16396) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (16406) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (17416) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (17416) R4_FOUR_TOF: HEARTBEAT n=16 uptime_ms=16342 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (17416) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (17426) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (17436) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (17446) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+I (17446) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (17456) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (17436) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (17476) EXPANSION_SENSORS: WATER: raw_mean=106/4095 range=0..402 calibrated=93 mV
+W (17486) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (17526) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (17526) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (17556) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (18456) R4_FOUR_TOF: HEARTBEAT n=17 uptime_ms=17381 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (18456) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (18456) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (18466) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (18476) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (19486) R4_FOUR_TOF: HEARTBEAT n=18 uptime_ms=18411 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (19486) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (19486) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (19496) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (19506) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (19516) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (19516) EXPANSION_SENSORS: WATER: raw_mean=98/4095 range=0..359 calibrated=87 mV
+W (19526) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (20506) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (20506) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (20516) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (20516) R4_FOUR_TOF: HEARTBEAT n=19 uptime_ms=19441 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (20526) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (20536) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (20546) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (20556) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (20586) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (20586) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (20656) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (21556) R4_FOUR_TOF: HEARTBEAT n=20 uptime_ms=20481 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (21556) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (21556) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (21566) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (21576) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (21566) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (21586) EXPANSION_SENSORS: WATER: raw_mean=63/4095 range=0..249 calibrated=56 mV
+W (21596) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (22586) R4_FOUR_TOF: HEARTBEAT n=21 uptime_ms=21511 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (22586) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (22586) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (22596) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (22606) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (23566) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (23566) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (23616) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (23616) R4_FOUR_TOF: HEARTBEAT n=22 uptime_ms=22541 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (23616) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (23626) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (23636) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (23646) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+I (23646) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (23656) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (23636) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (23676) EXPANSION_SENSORS: WATER: raw_mean=127/4095 range=0..358 calibrated=112 mV
+W (23686) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (23756) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (24656) R4_FOUR_TOF: HEARTBEAT n=23 uptime_ms=23581 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (24656) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (24656) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (24666) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (24676) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (25686) R4_FOUR_TOF: HEARTBEAT n=24 uptime_ms=24611 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (25686) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (25686) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (25696) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (25706) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (25716) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (25716) EXPANSION_SENSORS: WATER: raw_mean=128/4095 range=0..383 calibrated=113 mV
+W (25726) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (26626) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (26626) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (26706) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (26706) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (26716) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (26716) R4_FOUR_TOF: HEARTBEAT n=25 uptime_ms=25641 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (26726) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (26736) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (26746) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (26756) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (26856) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (27756) R4_FOUR_TOF: HEARTBEAT n=26 uptime_ms=26681 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (27756) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (27756) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (27766) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (27776) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (27766) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (27786) EXPANSION_SENSORS: WATER: raw_mean=4/4095 range=0..59 calibrated=3 mV
+W (27796) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (28786) R4_FOUR_TOF: HEARTBEAT n=27 uptime_ms=27711 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (28786) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (28786) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (28796) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (28806) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (29686) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (29686) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (29766) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (29766) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (29816) R4_FOUR_TOF: HEARTBEAT n=28 uptime_ms=28741 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (29816) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (29816) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (29826) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (29826) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (29836) EXPANSION_SENSORS: WATER: raw_mean=179/4095 range=0..488 calibrated=158 mV
+I (29836) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (29846) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (30856) R4_FOUR_TOF: HEARTBEAT n=29 uptime_ms=29781 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (30856) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (30856) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (30866) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (30876) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (31886) R4_FOUR_TOF: HEARTBEAT n=30 uptime_ms=30811 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (31886) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (31886) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (31896) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (31896) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (31906) EXPANSION_SENSORS: WATER: raw_mean=122/4095 range=0..431 calibrated=108 mV
+I (31906) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (31916) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (32746) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (32746) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (32826) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (32826) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (32826) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (32936) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (32936) R4_FOUR_TOF: HEARTBEAT n=31 uptime_ms=31861 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (32936) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (32946) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (32956) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (32966) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (33966) R4_FOUR_TOF: HEARTBEAT n=32 uptime_ms=32891 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (33966) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (33966) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (33966) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (33976) EXPANSION_SENSORS: WATER: raw_mean=38/4095 range=0..251 calibrated=34 mV
+I (33986) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (33996) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (33996) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (35016) R4_FOUR_TOF: HEARTBEAT n=33 uptime_ms=33941 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (35016) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (35016) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (35026) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (35036) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (35806) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (35806) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (35886) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (35886) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (36036) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (36036) EXPANSION_SENSORS: WATER: raw_mean=3/4095 range=0..55 calibrated=2 mV
+W (36036) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (36046) R4_FOUR_TOF: HEARTBEAT n=34 uptime_ms=34971 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (36056) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (36056) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (36066) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (36076) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (37086) R4_FOUR_TOF: HEARTBEAT n=35 uptime_ms=36011 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (37086) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (37086) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (37096) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (37106) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (38066) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (38066) EXPANSION_SENSORS: WATER: raw_mean=144/4095 range=0..467 calibrated=127 mV
+W (38066) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (38116) R4_FOUR_TOF: HEARTBEAT n=36 uptime_ms=37041 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (38116) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (38116) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (38126) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (38136) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (38866) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (38866) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (38946) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (38946) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (38946) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (39056) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (39156) R4_FOUR_TOF: HEARTBEAT n=37 uptime_ms=38081 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (39156) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (39156) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (39166) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (39176) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (40096) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (40096) EXPANSION_SENSORS: WATER: raw_mean=100/4095 range=0..325 calibrated=89 mV
+W (40096) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (40186) R4_FOUR_TOF: HEARTBEAT n=38 uptime_ms=39111 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (40186) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (40186) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (40196) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (40206) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (41216) R4_FOUR_TOF: HEARTBEAT n=39 uptime_ms=40141 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (41216) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (41216) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (41226) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (41236) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (41926) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (41926) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (42006) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (42006) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (42126) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (42126) EXPANSION_SENSORS: WATER: raw_mean=10/4095 range=0..100 calibrated=8 mV
+W (42126) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (42246) R4_FOUR_TOF: HEARTBEAT n=40 uptime_ms=41171 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (42246) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (42246) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (42256) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (42266) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (43276) R4_FOUR_TOF: HEARTBEAT n=41 uptime_ms=42201 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (43276) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (43276) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (43286) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (43296) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (44156) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (44156) EXPANSION_SENSORS: WATER: raw_mean=17/4095 range=0..157 calibrated=14 mV
+W (44156) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (44306) R4_FOUR_TOF: HEARTBEAT n=42 uptime_ms=43231 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (44306) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (44306) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (44316) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (44326) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (44986) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (44986) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (45036) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (45066) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (45066) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (45136) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (45336) R4_FOUR_TOF: HEARTBEAT n=43 uptime_ms=44261 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (45336) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (45336) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (45346) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (45356) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (46186) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (46186) EXPANSION_SENSORS: WATER: raw_mean=165/4095 range=0..485 calibrated=145 mV
+W (46186) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (46366) R4_FOUR_TOF: HEARTBEAT n=44 uptime_ms=45291 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (46366) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (46366) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (46376) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (46386) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (47396) R4_FOUR_TOF: HEARTBEAT n=45 uptime_ms=46321 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (47396) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (47396) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (47406) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (47416) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (48046) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (48046) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (48126) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (48126) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (48126) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+W (48216) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (48216) EXPANSION_SENSORS: WATER: raw_mean=86/4095 range=0..294 calibrated=76 mV
+W (48216) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (48236) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (48436) R4_FOUR_TOF: HEARTBEAT n=46 uptime_ms=47361 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (48436) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (48436) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (48446) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (48456) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (49466) R4_FOUR_TOF: HEARTBEAT n=47 uptime_ms=48391 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (49466) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (49466) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (49476) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (49486) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (50246) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (50246) EXPANSION_SENSORS: WATER: raw_mean=10/4095 range=0..99 calibrated=8 mV
+W (50246) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (50496) R4_FOUR_TOF: HEARTBEAT n=48 uptime_ms=49421 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (50496) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (50496) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (50506) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (50516) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (51106) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (51106) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (51186) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (51186) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (51526) R4_FOUR_TOF: HEARTBEAT n=49 uptime_ms=50451 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (51526) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (51526) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (51536) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (51546) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (52276) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (52276) EXPANSION_SENSORS: WATER: raw_mean=9/4095 range=0..108 calibrated=7 mV
+W (52276) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (52556) R4_FOUR_TOF: HEARTBEAT n=50 uptime_ms=51481 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (52556) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (52556) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (52566) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (52576) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (53586) R4_FOUR_TOF: HEARTBEAT n=51 uptime_ms=52511 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (53586) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (53586) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (53596) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (53606) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (54166) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (54166) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (54216) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (54246) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (54246) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (54306) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (54306) EXPANSION_SENSORS: WATER: raw_mean=160/4095 range=0..479 calibrated=141 mV
+W (54306) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (54316) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (54616) R4_FOUR_TOF: HEARTBEAT n=52 uptime_ms=53541 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (54616) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (54616) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (54626) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (54636) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (55646) R4_FOUR_TOF: HEARTBEAT n=53 uptime_ms=54571 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (55646) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (55646) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (55656) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (55666) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (56336) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (56336) EXPANSION_SENSORS: WATER: raw_mean=81/4095 range=0..281 calibrated=72 mV
+W (56336) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (56676) R4_FOUR_TOF: HEARTBEAT n=54 uptime_ms=55601 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (56676) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (56676) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (56686) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (56696) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (57226) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (57226) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (57306) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (57306) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (57306) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (57416) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (57716) R4_FOUR_TOF: HEARTBEAT n=55 uptime_ms=56641 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (57716) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (57716) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (57726) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (57736) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (58366) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (58366) EXPANSION_SENSORS: WATER: raw_mean=7/4095 range=0..85 calibrated=5 mV
+W (58366) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (58746) R4_FOUR_TOF: HEARTBEAT n=56 uptime_ms=57671 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (58746) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (58746) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (58756) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (58766) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (59776) R4_FOUR_TOF: HEARTBEAT n=57 uptime_ms=58701 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (59776) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (59776) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (59786) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (59796) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (60286) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (60286) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (60366) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (60366) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (60396) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (60396) EXPANSION_SENSORS: WATER: raw_mean=10/4095 range=0..85 calibrated=8 mV
+W (60396) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (60806) R4_FOUR_TOF: HEARTBEAT n=58 uptime_ms=59731 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (60806) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (60806) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (60816) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (60826) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (61836) R4_FOUR_TOF: HEARTBEAT n=59 uptime_ms=60761 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (61836) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (61836) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (61846) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (61856) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (62026) LCD_DISPLAY: LVGL heap: internal free=260336 min=255976; PSRAM free=8384012; stack unused=5656 bytes
+W (62426) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (62426) EXPANSION_SENSORS: WATER: raw_mean=180/4095 range=0..467 calibrated=159 mV
+W (62426) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (62866) R4_FOUR_TOF: HEARTBEAT n=60 uptime_ms=61791 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (62866) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (62866) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (62876) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (62886) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (63346) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (63346) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (63396) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (63426) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (63426) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (63496) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (63896) R4_FOUR_TOF: HEARTBEAT n=61 uptime_ms=62821 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (63896) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (63896) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (63906) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (63916) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (64456) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (64456) EXPANSION_SENSORS: WATER: raw_mean=45/4095 range=0..209 calibrated=40 mV
+W (64456) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (64926) R4_FOUR_TOF: HEARTBEAT n=62 uptime_ms=63851 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (64926) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (64926) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (64936) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (64946) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (65956) R4_FOUR_TOF: HEARTBEAT n=63 uptime_ms=64881 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (65956) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (65956) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (65966) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (65976) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (66406) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (66406) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (66486) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (66486) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (66486) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+W (66486) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (66506) EXPANSION_SENSORS: WATER: raw_mean=3/4095 range=0..55 calibrated=2 mV
+W (66516) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (66596) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (66996) R4_FOUR_TOF: HEARTBEAT n=64 uptime_ms=65921 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (66996) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (66996) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (67006) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (67016) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (68026) R4_FOUR_TOF: HEARTBEAT n=65 uptime_ms=66951 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (68026) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (68026) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (68036) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (68046) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (68546) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (68546) EXPANSION_SENSORS: WATER: raw_mean=179/4095 range=0..477 calibrated=158 mV
+W (68546) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (69056) R4_FOUR_TOF: HEARTBEAT n=66 uptime_ms=67981 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (69056) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (69056) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (69066) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (69076) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (69466) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (69466) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (69546) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (69546) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (70086) R4_FOUR_TOF: HEARTBEAT n=67 uptime_ms=69011 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (70086) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (70086) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (70096) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (70106) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (70576) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (70576) EXPANSION_SENSORS: WATER: raw_mean=57/4095 range=0..235 calibrated=51 mV
+W (70576) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (71116) R4_FOUR_TOF: HEARTBEAT n=68 uptime_ms=70041 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (71116) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (71116) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (71126) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (71136) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (72146) R4_FOUR_TOF: HEARTBEAT n=69 uptime_ms=71071 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (72146) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (72146) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (72156) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (72166) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (72526) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (72526) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (72576) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (72606) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (72606) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (72606) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (72616) EXPANSION_SENSORS: WATER: raw_mean=4/4095 range=0..75 calibrated=3 mV
+W (72626) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (72676) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (73176) R4_FOUR_TOF: HEARTBEAT n=70 uptime_ms=72101 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (73176) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (73176) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (73186) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (73196) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (74206) R4_FOUR_TOF: HEARTBEAT n=71 uptime_ms=73131 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (74206) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (74206) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (74216) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (74226) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (74656) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (74656) EXPANSION_SENSORS: WATER: raw_mean=2/4095 range=0..39 calibrated=1 mV
+W (74656) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (75236) R4_FOUR_TOF: HEARTBEAT n=72 uptime_ms=74161 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (75236) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (75236) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (75246) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (75256) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (75586) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (75586) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (75666) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (75666) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (75666) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (75776) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (76276) R4_FOUR_TOF: HEARTBEAT n=73 uptime_ms=75201 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (76276) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (76276) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (76286) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (76296) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (76686) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (76686) EXPANSION_SENSORS: WATER: raw_mean=112/4095 range=0..411 calibrated=99 mV
+W (76686) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (77306) R4_FOUR_TOF: HEARTBEAT n=74 uptime_ms=76231 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (77306) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (77306) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (77316) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (77326) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (78336) R4_FOUR_TOF: HEARTBEAT n=75 uptime_ms=77261 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (78336) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (78336) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (78346) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (78356) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (78646) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (78646) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (78716) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (78716) EXPANSION_SENSORS: WATER: raw_mean=127/4095 range=0..359 calibrated=112 mV
+W (78716) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (78726) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (78726) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (79366) R4_FOUR_TOF: HEARTBEAT n=76 uptime_ms=78291 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (79366) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (79366) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (79376) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (79386) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (80396) R4_FOUR_TOF: HEARTBEAT n=77 uptime_ms=79321 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (80396) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (80396) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (80406) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (80416) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (80746) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (80746) EXPANSION_SENSORS: WATER: raw_mean=15/4095 range=0..117 calibrated=12 mV
+W (80746) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (81426) R4_FOUR_TOF: HEARTBEAT n=78 uptime_ms=80351 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (81426) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (81426) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (81436) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (81446) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (81706) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (81706) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (81756) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (81786) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (81786) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (81856) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (82456) R4_FOUR_TOF: HEARTBEAT n=79 uptime_ms=81381 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (82456) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (82456) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (82466) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (82476) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (82776) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (82776) EXPANSION_SENSORS: WATER: raw_mean=6/4095 range=0..89 calibrated=5 mV
+W (82776) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (83486) R4_FOUR_TOF: HEARTBEAT n=80 uptime_ms=82411 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (83486) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (83486) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (83496) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (83506) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (84516) R4_FOUR_TOF: HEARTBEAT n=81 uptime_ms=83441 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (84516) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (84516) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (84526) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (84536) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (84766) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (84766) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (84806) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (84806) EXPANSION_SENSORS: WATER: raw_mean=161/4095 range=0..456 calibrated=142 mV
+W (84806) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (84846) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (84846) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (84846) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (84956) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (85556) R4_FOUR_TOF: HEARTBEAT n=82 uptime_ms=84481 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (85556) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (85556) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (85566) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (85576) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (86586) R4_FOUR_TOF: HEARTBEAT n=83 uptime_ms=85511 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (86586) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (86586) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (86596) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (86606) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (86836) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (86836) EXPANSION_SENSORS: WATER: raw_mean=75/4095 range=0..269 calibrated=67 mV
+W (86836) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (87616) R4_FOUR_TOF: HEARTBEAT n=84 uptime_ms=86541 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (87616) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (87616) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (87626) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (87636) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (87826) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (87826) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (87906) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (87906) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (88646) R4_FOUR_TOF: HEARTBEAT n=85 uptime_ms=87571 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (88646) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (88646) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (88656) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (88666) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (88866) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (88866) EXPANSION_SENSORS: WATER: raw_mean=5/4095 range=0..70 calibrated=4 mV
+W (88866) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (89676) R4_FOUR_TOF: HEARTBEAT n=86 uptime_ms=88601 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (89676) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (89676) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (89686) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (89696) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (90706) R4_FOUR_TOF: HEARTBEAT n=87 uptime_ms=89631 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (90706) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (90706) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (90716) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (90726) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (90886) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (90886) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (90896) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (90896) EXPANSION_SENSORS: WATER: raw_mean=51/4095 range=0..296 calibrated=45 mV
+W (90906) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (90936) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (90966) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (90966) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (91036) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (91736) R4_FOUR_TOF: HEARTBEAT n=88 uptime_ms=90661 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (91736) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (91736) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (91746) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (91756) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (92766) R4_FOUR_TOF: HEARTBEAT n=89 uptime_ms=91691 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (92766) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (92766) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (92776) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (92786) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (92936) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (92936) EXPANSION_SENSORS: WATER: raw_mean=10/4095 range=0..101 calibrated=8 mV
+W (92936) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (93796) R4_FOUR_TOF: HEARTBEAT n=90 uptime_ms=92721 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (93796) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (93796) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (93806) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (93816) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (93946) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (93946) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (94026) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (94026) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (94026) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (94136) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (94836) R4_FOUR_TOF: HEARTBEAT n=91 uptime_ms=93761 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (94836) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (94836) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (94846) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (94856) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (94966) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (94966) EXPANSION_SENSORS: WATER: raw_mean=24/4095 range=0..189 calibrated=21 mV
+W (94966) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (95866) R4_FOUR_TOF: HEARTBEAT n=92 uptime_ms=94791 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (95866) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (95866) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (95876) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (95886) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (96896) R4_FOUR_TOF: HEARTBEAT n=93 uptime_ms=95821 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (96896) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (96896) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (96906) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (96916) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (96996) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (96996) EXPANSION_SENSORS: WATER: raw_mean=181/4095 range=0..465 calibrated=159 mV
+W (96996) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (97006) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (97006) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (97026) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (97086) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (97086) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (97126) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (97926) R4_FOUR_TOF: HEARTBEAT n=94 uptime_ms=96851 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (97926) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (97926) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (97936) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (97946) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (98956) R4_FOUR_TOF: HEARTBEAT n=95 uptime_ms=97881 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (98956) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (98956) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (98966) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (98976) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (99026) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (99026) EXPANSION_SENSORS: WATER: raw_mean=36/4095 range=0..185 calibrated=31 mV
+W (99026) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (99986) R4_FOUR_TOF: HEARTBEAT n=96 uptime_ms=98911 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (99986) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (99986) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (99996) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (100006) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (100066) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (100066) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (100116) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (100146) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (100146) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (100216) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (101016) R4_FOUR_TOF: HEARTBEAT n=97 uptime_ms=99941 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (101016) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (101016) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (101026) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (101036) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (101056) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (101056) EXPANSION_SENSORS: WATER: raw_mean=45/4095 range=0..205 calibrated=40 mV
+W (101056) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (102046) R4_FOUR_TOF: HEARTBEAT n=98 uptime_ms=100971 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (102046) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (102046) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (102056) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (102066) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (103076) R4_FOUR_TOF: HEARTBEAT n=99 uptime_ms=102001 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (103076) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (103076) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (103086) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (103096) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (103096) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (103106) EXPANSION_SENSORS: WATER: raw_mean=52/4095 range=0..223 calibrated=46 mV
+W (103116) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (103126) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (103136) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (103206) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (103206) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (103206) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (103316) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+I (104116) R4_FOUR_TOF: HEARTBEAT n=100 uptime_ms=103041 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (104116) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (104116) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (104126) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (104136) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (105146) R4_FOUR_TOF: HEARTBEAT n=101 uptime_ms=104071 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (105146) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (105146) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (105156) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (105156) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (105166) EXPANSION_SENSORS: WATER: raw_mean=23/4095 range=0..188 calibrated=20 mV
+I (105176) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (105186) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (106186) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (106186) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (106186) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+I (106196) R4_FOUR_TOF: HEARTBEAT n=102 uptime_ms=105116 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (106206) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (106216) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (106226) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (106236) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (106266) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (106266) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (106336) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+W (107226) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (107226) EXPANSION_SENSORS: WATER: raw_mean=2/4095 range=0..39 calibrated=1 mV
+W (107226) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (107236) R4_FOUR_TOF: HEARTBEAT n=103 uptime_ms=106161 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (107246) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (107246) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (107256) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (107266) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (108276) R4_FOUR_TOF: HEARTBEAT n=104 uptime_ms=107201 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (108276) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (108276) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (108286) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (108296) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (109246) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (109246) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (109256) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (109256) EXPANSION_SENSORS: WATER: raw_mean=121/4095 range=0..432 calibrated=107 mV
+W (109266) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (109306) R4_FOUR_TOF: HEARTBEAT n=105 uptime_ms=108231 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (109306) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (109306) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (109316) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (109326) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+I (109326) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (109336) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (110346) R4_FOUR_TOF: HEARTBEAT n=106 uptime_ms=109271 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (110346) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (110346) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (110356) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (110366) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (111306) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (111306) EXPANSION_SENSORS: WATER: raw_mean=166/4095 range=0..485 calibrated=147 mV
+W (111306) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (111376) R4_FOUR_TOF: HEARTBEAT n=107 uptime_ms=110301 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (111376) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (111376) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (111386) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (111396) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (112296) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (112296) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (112306) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x0d gpio_fault=0
+E (112396) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (112396) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (112406) R4_FOUR_TOF: HEARTBEAT n=108 uptime_ms=111331 complete_cycles=0 relays=OFF fault_mask=0x0d gpio_fault=0 free_heap=8644348
+I (112416) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (112416) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (112426) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (112436) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (112546) R4_FOUR_TOF: CONTROL relays=OFF qualified_cycles=0 reason_mask=0x05 gpio_fault=0
+W (113346) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (113346) EXPANSION_SENSORS: WATER: raw_mean=2/4095 range=0..44 calibrated=1 mV
+W (113346) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (113446) R4_FOUR_TOF: HEARTBEAT n=109 uptime_ms=112371 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (113446) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (113446) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (113456) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (113466) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (114476) R4_FOUR_TOF: HEARTBEAT n=110 uptime_ms=113401 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (114476) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (114476) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (114486) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (114496) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (115356) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (115356) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+W (115376) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (115376) EXPANSION_SENSORS: WATER: raw_mean=121/4095 range=0..431 calibrated=107 mV
+W (115376) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+E (115456) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (115456) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (115506) R4_FOUR_TOF: HEARTBEAT n=111 uptime_ms=114431 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (115506) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (115506) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (115516) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (115526) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (116536) R4_FOUR_TOF: HEARTBEAT n=112 uptime_ms=115461 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (116536) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (116536) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (116546) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (116556) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (117416) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (117416) EXPANSION_SENSORS: WATER: raw_mean=3/4095 range=0..51 calibrated=2 mV
+W (117416) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (117566) R4_FOUR_TOF: HEARTBEAT n=113 uptime_ms=116491 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (117566) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (117566) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (117576) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (117586) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+E (118416) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (118416) R4_TOF_BANK: bus0 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+E (118516) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+W (118516) R4_TOF_BANK: bus1 unavailable (initialization/address check, ESP_ERR_TIMEOUT); both readings INVALID, retry in 3s
+I (118596) R4_FOUR_TOF: HEARTBEAT n=114 uptime_ms=117521 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (118596) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (118596) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (118606) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (118616) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+W (119446) EXPANSION_SENSORS: DHT11 frame rejected: NO_PREAMBLE (0 pulses)
+I (119446) EXPANSION_SENSORS: WATER: raw_mean=65/4095 range=0..328 calibrated=58 mV
+W (119446) EXPANSION_SENSORS: DHT11 INVALID: ESP_ERR_INVALID_RESPONSE
+I (119626) R4_FOUR_TOF: HEARTBEAT n=115 uptime_ms=118551 complete_cycles=0 relays=OFF fault_mask=0x05 gpio_fault=0 free_heap=8644348
+I (119626) R4_FOUR_TOF: TOF1 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (119626) R4_FOUR_TOF: TOF2 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (119636) R4_FOUR_TOF: TOF3 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100
+I (119646) R4_FOUR_TOF: TOF4 valid=0 distance_mm=0 age_ms=4294967295 threshold_mm=100

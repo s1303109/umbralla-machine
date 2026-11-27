@@ -1,0 +1,21 @@
+motor_flyback
+V24 supply 0 24
+VC control 0 PULSE(0 1 1m 10n 10n 19m 100m)
+Srelay supply mot control 0 CONTACT
+.model CONTACT SW(Ron=0.01 Roff=1e12 Vt=0.5 Vh=0.05)
+Rmotor mot winding 8
+Lmotor winding 0 5m
+D1 0 mot DGEN
+.model DGEN D(IS=10n N=1.7 RS=0.04 CJO=40p TT=2u BV=1000 IBV=10u)
+Cwire mot 0 100p
+.options reltol=1e-5
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+save all @d1[id]
+tran 1u 25m
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/motor_flyback.dat v(mot) i(Lmotor) @d1[id] i(V24)
+quit
+.endc
+.end

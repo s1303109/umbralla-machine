@@ -1,0 +1,606 @@
+{
+  "outline_size_mm": [
+    91.44,
+    76.2
+  ],
+  "nominal_thickness_mm": 1.6,
+  "total_drills": 180,
+  "minimum_hole_edge_to_board_edge_mm": [
+    1.19,
+    [
+      "H1",
+      ""
+    ]
+  ],
+  "number_generic_rectangles_by_layer": {
+    "F.Fab": 24,
+    "F.CrtYd": 24
+  },
+  "overlaps_by_layer": {
+    "F.Fab": [],
+    "F.CrtYd": []
+  },
+  "footprints_without_reference_rectangles": {
+    "F.Fab": [],
+    "F.CrtYd": []
+  },
+  "nominal_footprints": {
+    "J12": {
+      "F.Fab": {
+        "bounds_mm": [
+          93.024,
+          122.075,
+          108.264,
+          124.615
+        ],
+        "nearest_envelope": "H2",
+        "nominal_gap_mm": 4.468165,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          92.594,
+          121.645,
+          108.694,
+          125.045
+        ],
+        "nearest_envelope": "H2",
+        "nominal_gap_mm": 3.531416,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J11": {
+      "F.Fab": {
+        "bounds_mm": [
+          144.332,
+          118.265,
+          151.952,
+          120.805
+        ],
+        "nearest_envelope": "J4",
+        "nominal_gap_mm": 3.302,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          143.902,
+          117.835,
+          152.382,
+          121.235
+        ],
+        "nearest_envelope": "R2",
+        "nominal_gap_mm": 1.672,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "JP1": {
+      "F.Fab": {
+        "bounds_mm": [
+          100.644,
+          110.645,
+          105.724,
+          113.185
+        ],
+        "nearest_envelope": "JP2",
+        "nominal_gap_mm": 7.725108,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          100.394,
+          110.395,
+          105.974,
+          113.435
+        ],
+        "nearest_envelope": "JP2",
+        "nominal_gap_mm": 7.161515,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "H2": {
+      "F.Fab": {
+        "bounds_mm": [
+          87.864,
+          128.345,
+          90.564,
+          131.045
+        ],
+        "nearest_envelope": "J12",
+        "nominal_gap_mm": 4.468165,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          87.614,
+          128.095,
+          90.814,
+          131.295
+        ],
+        "nearest_envelope": "J12",
+        "nominal_gap_mm": 3.531416,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J13": {
+      "F.Fab": {
+        "bounds_mm": [
+          153.984,
+          67.465,
+          169.224,
+          70.005
+        ],
+        "nearest_envelope": "J1",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          153.554,
+          67.035,
+          169.654,
+          70.435
+        ],
+        "nearest_envelope": "J1",
+        "nominal_gap_mm": 4.22,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J3": {
+      "F.Fab": {
+        "bounds_mm": [
+          113.344,
+          122.075,
+          128.584,
+          124.615
+        ],
+        "nearest_envelope": "J4",
+        "nominal_gap_mm": 2.54,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          113.094,
+          121.825,
+          128.834,
+          124.865
+        ],
+        "nearest_envelope": "J4",
+        "nominal_gap_mm": 2.04,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "H1": {
+      "F.Fab": {
+        "bounds_mm": [
+          87.864,
+          57.225,
+          90.564,
+          59.925
+        ],
+        "nearest_envelope": "J6",
+        "nominal_gap_mm": 7.931154,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          87.614,
+          56.975,
+          90.814,
+          60.175
+        ],
+        "nearest_envelope": "J6",
+        "nominal_gap_mm": 7.307749,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "D1": {
+      "F.Fab": {
+        "bounds_mm": [
+          104.784,
+          58.315,
+          114.284,
+          63.915
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 3.55,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          100.064,
+          58.065,
+          119.004,
+          64.165
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 3.05,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J4": {
+      "F.Fab": {
+        "bounds_mm": [
+          131.124,
+          122.075,
+          141.284,
+          124.615
+        ],
+        "nearest_envelope": "J3",
+        "nominal_gap_mm": 2.54,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          130.874,
+          121.825,
+          141.534,
+          124.865
+        ],
+        "nearest_envelope": "J3",
+        "nominal_gap_mm": 2.04,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J6": {
+      "F.Fab": {
+        "bounds_mm": [
+          93.024,
+          67.465,
+          95.564,
+          75.085
+        ],
+        "nearest_envelope": "H1",
+        "nominal_gap_mm": 7.931154,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          92.774,
+          67.215,
+          95.814,
+          75.335
+        ],
+        "nearest_envelope": "D1",
+        "nominal_gap_mm": 5.231157,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J7": {
+      "F.Fab": {
+        "bounds_mm": [
+          164.144,
+          123.345,
+          171.764,
+          125.885
+        ],
+        "nearest_envelope": "R3",
+        "nominal_gap_mm": 2.51,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          163.894,
+          123.095,
+          172.014,
+          126.135
+        ],
+        "nearest_envelope": "R3",
+        "nominal_gap_mm": 2.01,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "H3": {
+      "F.Fab": {
+        "bounds_mm": [
+          174.224,
+          128.345,
+          176.924,
+          131.045
+        ],
+        "nearest_envelope": "J7",
+        "nominal_gap_mm": 3.478965,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          173.974,
+          128.095,
+          177.174,
+          131.295
+        ],
+        "nearest_envelope": "J7",
+        "nominal_gap_mm": 2.771859,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J2": {
+      "F.Fab": {
+        "bounds_mm": [
+          105.724,
+          67.465,
+          146.364,
+          70.005
+        ],
+        "nearest_envelope": "D1",
+        "nominal_gap_mm": 3.55,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          105.474,
+          67.215,
+          146.614,
+          70.255
+        ],
+        "nearest_envelope": "D1",
+        "nominal_gap_mm": 3.05,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "A1": {
+      "F.Fab": {
+        "bounds_mm": [
+          117.794,
+          78.895,
+          174.944,
+          106.835
+        ],
+        "nearest_envelope": "R1",
+        "nominal_gap_mm": 2.51,
+        "outside_outline_area_mm2": 14.6304
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          117.294,
+          78.395,
+          181.684,
+          107.335
+        ],
+        "nearest_envelope": "J10",
+        "nominal_gap_mm": 1.61,
+        "outside_outline_area_mm2": 190.4124
+      }
+    },
+    "Q2": {
+      "F.Fab": {
+        "bounds_mm": [
+          161.864,
+          113.185,
+          168.964,
+          115.725
+        ],
+        "nearest_envelope": "R1",
+        "nominal_gap_mm": 1.24,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          161.614,
+          112.935,
+          169.214,
+          115.975
+        ],
+        "nearest_envelope": "R1",
+        "nominal_gap_mm": 0.74,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J8": {
+      "F.Fab": {
+        "bounds_mm": [
+          142.554,
+          59.845,
+          147.634,
+          62.385
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          142.124,
+          59.415,
+          148.064,
+          62.815
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 4.4,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "R2": {
+      "F.Fab": {
+        "bounds_mm": [
+          155.664,
+          118.235,
+          162.464,
+          120.835
+        ],
+        "nearest_envelope": "Q2",
+        "nominal_gap_mm": 2.51,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          154.054,
+          117.985,
+          164.073999,
+          121.085
+        ],
+        "nearest_envelope": "R3",
+        "nominal_gap_mm": 0.140001,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "R1": {
+      "F.Fab": {
+        "bounds_mm": [
+          155.664,
+          109.345,
+          162.464,
+          111.945
+        ],
+        "nearest_envelope": "Q2",
+        "nominal_gap_mm": 1.24,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          154.054,
+          109.095,
+          164.073999,
+          112.195
+        ],
+        "nearest_envelope": "Q2",
+        "nominal_gap_mm": 0.74,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "JP2": {
+      "F.Fab": {
+        "bounds_mm": [
+          113.344,
+          114.455,
+          120.964,
+          116.995
+        ],
+        "nearest_envelope": "J3",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          113.094,
+          114.205,
+          121.214,
+          117.245
+        ],
+        "nearest_envelope": "J3",
+        "nominal_gap_mm": 4.58,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J10": {
+      "F.Fab": {
+        "bounds_mm": [
+          144.332,
+          109.375,
+          151.952,
+          111.915
+        ],
+        "nearest_envelope": "A1",
+        "nominal_gap_mm": 2.54,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          143.902,
+          108.945,
+          152.382,
+          112.345
+        ],
+        "nearest_envelope": "A1",
+        "nominal_gap_mm": 1.61,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J1": {
+      "F.Fab": {
+        "bounds_mm": [
+          164.143999,
+          59.845,
+          171.764,
+          62.385
+        ],
+        "nearest_envelope": "J13",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          163.714,
+          59.415,
+          172.194,
+          62.815
+        ],
+        "nearest_envelope": "J13",
+        "nominal_gap_mm": 4.22,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "J9": {
+      "F.Fab": {
+        "bounds_mm": [
+          127.314,
+          59.845,
+          132.394,
+          62.385
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          126.884,
+          59.415,
+          132.823999,
+          62.815
+        ],
+        "nearest_envelope": "J2",
+        "nominal_gap_mm": 4.4,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "R3": {
+      "F.Fab": {
+        "bounds_mm": [
+          165.823999,
+          118.235,
+          172.624,
+          120.835
+        ],
+        "nearest_envelope": "J7",
+        "nominal_gap_mm": 2.51,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          164.214,
+          117.985,
+          174.233999,
+          121.085
+        ],
+        "nearest_envelope": "R2",
+        "nominal_gap_mm": 0.140001,
+        "outside_outline_area_mm2": 0.0
+      }
+    },
+    "JP3": {
+      "F.Fab": {
+        "bounds_mm": [
+          131.124,
+          114.455,
+          138.744,
+          116.995
+        ],
+        "nearest_envelope": "J4",
+        "nominal_gap_mm": 5.08,
+        "outside_outline_area_mm2": 0.0
+      },
+      "F.CrtYd": {
+        "bounds_mm": [
+          130.874,
+          114.205,
+          138.994,
+          117.245
+        ],
+        "nearest_envelope": "J4",
+        "nominal_gap_mm": 4.58,
+        "outside_outline_area_mm2": 0.0
+      }
+    }
+  },
+  "limitations": "Evaluated embedded rectangular CAD body/courtyard drawings. Actual purchased parts, soldered heights, wire dimensions and the enclosure were not measured; missing reference rectangles are enumerated."
+}

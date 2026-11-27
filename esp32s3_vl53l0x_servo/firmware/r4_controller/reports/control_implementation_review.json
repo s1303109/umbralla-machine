@@ -1,0 +1,70 @@
+{
+  "scope": "Isolated R4 application/controller implementation and host tests only; no firmware build/flash by this agent",
+  "user_policy": {
+    "all_four_valid": true,
+    "distance_strictly_greater_than_mm": 0,
+    "distance_strictly_less_than_mm": 100,
+    "required_complete_cycles": 3,
+    "stale_after_ms": 500,
+    "supervisor_interval_ms": 10
+  },
+  "host_assertions_passed": 657,
+  "host_sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer"
+  ],
+  "original_sources_unchanged": {
+    "main/CMakeLists.txt": true,
+    "main/dht11_decode.c": true,
+    "main/dht11_decode.h": true,
+    "main/expansion_sensors.c": true,
+    "main/expansion_sensors.h": true,
+    "main/lcd_display.c": true,
+    "main/lcd_display.h": true,
+    "main/lcd_probe.c": true,
+    "main/main.c": true,
+    "main/assets/blower_off.rgb565": true,
+    "main/assets/blower_on.rgb565": true,
+    "main/assets/dashboard.rgb565": true,
+    "main/assets/fan_delta.s8": true,
+    "main/assets/fan_frames.rgb565": true,
+    "main/assets/fan_original.rgb565": true,
+    "main/assets/Lato-OFL.txt": true,
+    "main/assets/lvgl_background.rgb565": true,
+    "main/assets/lvgl_fan_frames.rgb565": true,
+    "main/assets/lvgl_states.rgb565": true,
+    "main/assets/menu_digits.alpha8": true,
+    "main/assets/menu_fonts.c": true,
+    "main/assets/relay_off.rgb565": true,
+    "main/assets/relay_on.rgb565": true,
+    "main/assets/sensor_lights_off.rgb565": true,
+    "main/assets/sensor_lights_on.rgb565": true,
+    "sdkconfig": true,
+    "sdkconfig.defaults": true,
+    "CMakeLists.txt": true
+  },
+  "review": {
+    "GPIO_groups_disjoint_24_static_assert": true,
+    "GPIO5_6_only_XSHUT": true,
+    "relay_GPIO_low_before_other_init": true,
+    "relay_runtime_single_supervisor_writer": true,
+    "supervisor_has_no_I2C_LCD_logging": true,
+    "per_sample_timestamp_used_for_stale": true,
+    "transient_fault_epoch_not_lost": true,
+    "cycle_requires_new_timestamp_from_each_sensor": true,
+    "no_fatal_ESP_ERROR_CHECK_in_main": true,
+    "DHT_water_diagnostic_only": true,
+    "external_hardware_functionality_verified": false,
+    "critical_task_failure_atomic_inhibit_latched": true,
+    "inhibit_checked_on_every_supervisor_iteration": true
+  },
+  "files_sha256": {
+    "main/main.c": "a52dfd292610879117416c26c72aeb1bb46ed8520ac0fa1d069619e0ede2d3e1",
+    "main/r4_control_policy.c": "d927a97807d70941197b3dd4bffb58772d8867271e6dee71637dc0ef61ef18e0",
+    "main/r4_control_policy.h": "55d6ec8988f22e773c25a8822907074baf0aa9dd570b92e89d0ac9f0b20488cf",
+    "main/CMakeLists.txt": "03995efe7611a0e51252ce88faeff1a373f381c9f25cb1287cdba858e12b404c",
+    "tests/test_control_policy.c": "34bcfe5a25f9e7b363827184ea94111fb7187cd131e22720a42c112266d7a2ab",
+    "reports/control_policy_tests.log": "e05328b0e5acbd207b4857fd20c7c6dfb9f523a84f6f34a3e28d7636bfbe631d",
+    "README.md": "346c21454ec5101353435b8c2c7d9cf306203f41d9cafc7fdc5430ffe119d021"
+  }
+}

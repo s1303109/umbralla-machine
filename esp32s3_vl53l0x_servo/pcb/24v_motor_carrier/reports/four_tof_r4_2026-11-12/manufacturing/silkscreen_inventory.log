@@ -1,0 +1,62 @@
+{
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "visible_text_count": 43,
+  "height_distribution_mm": {
+    "1.0": 43
+  },
+  "effective_stroke_distribution_mm": {
+    "0.15": 43
+  },
+  "below_height_count": 0,
+  "below_stroke_count": 0,
+  "native_probe": {
+    "command": [
+      "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/manufacturing/kicad-cli",
+      "pcb",
+      "drc",
+      "--refill-zones",
+      "--schematic-parity",
+      "--all-track-errors",
+      "--format",
+      "json",
+      "--severity-all",
+      "--exit-code-violations",
+      "-o",
+      "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/manufacturing/jlc_silkscreen_probe/drc.json",
+      "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/manufacturing/jlc_silkscreen_probe/source_snapshot/esp32s3_24v_carrier.kicad_pcb"
+    ],
+    "returncode": 0,
+    "original_rules": {
+      "max_error": 0.005,
+      "min_clearance": 0.2,
+      "min_connection": 0.0,
+      "min_copper_edge_clearance": 0.25,
+      "min_groove_width": 0.0,
+      "min_hole_clearance": 0.25,
+      "min_hole_to_hole": 0.25,
+      "min_microvia_diameter": 0.2,
+      "min_microvia_drill": 0.1,
+      "min_resolved_spokes": 2,
+      "min_silk_clearance": 0.15,
+      "min_text_height": 1.0,
+      "min_text_thickness": 0.15,
+      "min_through_hole_diameter": 0.3,
+      "min_track_width": 0.254,
+      "min_via_annular_width": 0.1,
+      "min_via_diameter": 0.6,
+      "solder_mask_to_copper_clearance": 0.0,
+      "use_height_for_length_calcs": true
+    },
+    "overridden_rules": {
+      "min_text_height": 1.0,
+      "min_text_thickness": 0.1,
+      "min_silk_clearance": 0.15
+    },
+    "violation_type_counts": {},
+    "violation_count": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "ignored_checks": []
+  },
+  "source_unchanged": true
+}

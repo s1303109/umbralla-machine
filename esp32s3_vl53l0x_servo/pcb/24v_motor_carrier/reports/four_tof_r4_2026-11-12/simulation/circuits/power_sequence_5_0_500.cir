@@ -1,0 +1,17 @@
+power_sequence_5_0_500
+VIN ext 0 5
+VESP esp 0 0
+R3 ext col 4.7k
+Rmodule esp col 500
+Rbase base 0 47k
+Q2 col base 0 QGEN
+.model QGEN NPN(IS=1e-14 BF=60 VAF=80 IKF=0.05 ISE=1e-13 NE=1.5 BR=3 CJE=10p CJC=4p TF=0.6n TR=80n)
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+op
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/power_sequence_5_0_500.dat v(col)
+quit
+.endc
+.end

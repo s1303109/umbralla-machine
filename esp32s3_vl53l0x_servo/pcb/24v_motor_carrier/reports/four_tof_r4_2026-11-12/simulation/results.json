@@ -1,0 +1,5748 @@
+{
+  "status": "R4_CONDITIONAL_OFFLINE_MODELS_COMPLETE",
+  "date_utc": "2026-11-12T14:36:53.556626+00:00",
+  "physical_test": false,
+  "actual_hardware_power_test": false,
+  "physical_usb_or_serial_device_accessed": false,
+  "current_firmware_unchanged": true,
+  "current_firmware_compatible_with_R4": false,
+  "firmware_build_or_flash_performed": false,
+  "full_sensor_or_firmware_simulation": false,
+  "netlist": "fabrication/prototype_r4_2026-11-12_final/reports/netlist.xml",
+  "netlist_sha256": "2ecdce22f3cb7cf3adbb2f131ae05a23f7cbfb162d9aeef7f656ac936eb9e4c9",
+  "source_artifacts_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece"
+  },
+  "native_audit_sha256": "ff4730147899d5c125d88a728b9b26316816270b36925f4b74ea514b08219a96",
+  "native_cad_binding": {
+    "named_endpoint_count": 62,
+    "named_endpoints": {
+      "R1.1": "GPIO2_K2_DRIVE",
+      "R1.2": "Q2_BASE",
+      "R2.1": "Q2_BASE",
+      "R2.2": "GND",
+      "R3.1": "+5V_IN",
+      "R3.2": "K2_IN_L",
+      "Q2.B": "Q2_BASE",
+      "Q2.E": "GND",
+      "Q2.C": "K2_IN_L",
+      "D1.A": "GND",
+      "D1.K": "MOTOR_SW24",
+      "J1.1": "+5V_IN",
+      "J1.2": "GND",
+      "J1.3": "+24V",
+      "J7.1": "+5V_ESP",
+      "J7.2": "GND",
+      "J7.3": "K2_IN_L",
+      "J8.1": "+24V",
+      "J8.2": "MOTOR_SW24",
+      "J9.1": "MOTOR_SW24",
+      "J9.2": "GND",
+      "JP2.1": "3V3",
+      "JP2.2": "TOF1_VIN",
+      "JP2.3": "+5V_ESP",
+      "JP3.1": "3V3",
+      "JP3.2": "TOF2_VIN",
+      "JP3.3": "+5V_ESP",
+      "J3.1": "TOF1_VIN",
+      "J3.2": "GND",
+      "J3.3": "TOF1_SCL",
+      "J3.4": "TOF1_SDA",
+      "J3.6": "TOF1_XSHUT",
+      "J4.1": "TOF2_VIN",
+      "J4.2": "GND",
+      "J4.3": "TOF2_SCL",
+      "J4.4": "TOF2_SDA",
+      "J12.1": "3V3",
+      "J12.2": "GND",
+      "J12.3": "TOF1_SCL",
+      "J12.4": "TOF1_SDA",
+      "J12.6": "TOF3_XSHUT",
+      "J13.1": "3V3",
+      "J13.2": "GND",
+      "J13.3": "TOF2_SCL",
+      "J13.4": "TOF2_SDA",
+      "J13.6": "TOF4_XSHUT",
+      "A1.J1.12": "TOF1_SDA",
+      "A1.J1.15": "TOF1_SCL",
+      "A1.J1.16": "TOF1_XSHUT",
+      "A1.J1.17": "TOF2_SDA",
+      "A1.J1.18": "TOF2_SCL",
+      "A1.J1.5": "TOF3_XSHUT",
+      "A1.J1.6": "TOF4_XSHUT",
+      "A1.J2.5": "GPIO2_K2_DRIVE",
+      "A1.J1.1": "3V3",
+      "A1.J1.2": "3V3",
+      "J10.1": "3V3",
+      "J10.2": "DHT11_DAT",
+      "J10.3": "GND",
+      "J11.1": "WATER_ADC",
+      "J11.2": "3V3",
+      "J11.3": "GND"
+    },
+    "resistances_ohm": {
+      "R1": 1500.0,
+      "R2": 47000.0,
+      "R3": 4700.0
+    },
+    "HC_connector_divider_and_nets_absent": true,
+    "ToF_INT_pins_NC": true,
+    "existing_ToF2_has_no_XSHUT": true,
+    "JP2_JP3_assembly": "SHUNT 1-2 (3V3); pin3 remains alternate +5V_ESP and must not be selected",
+    "component_count": 24,
+    "net_count": 51
+  },
+  "frozen_non_pcb_files_sha256": {
+    "CMakeLists.txt": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+    "main/CMakeLists.txt": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+    "main/dht11_decode.c": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+    "main/dht11_decode.h": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+    "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+    "main/lcd_display.h": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+    "main/lcd_probe.c": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb",
+    "main/main.c": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+    "sdkconfig": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
+    "sdkconfig.defaults": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf"
+  },
+  "ngspice_version": "******\n** ngspice-42 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n** Creation Date: Sun Mar 31 20:15:14 UTC 2024\n******\n",
+  "ngspice_binary_sha256": "820658317b0b54035208da41936fd6871ce924036e5ea4113a4168b821b7fc45",
+  "scope": "Four VL53L0X connector topology, retained Q2/K2/motor examples, hypothetical I2C/XSHUT/3V3 analog circuits, and separately labeled abstract address-state model. No HC-SR04/ECHO circuit exists in R4.",
+  "models_are_conditional": true,
+  "all_four_modules_assumed_VIN_v": 3.3,
+  "module_identity_evidence": "User confirmed both added modules are the same 6-pin VL53L0X type with XSHUT. Module internal schematic, pull-up values/native rails, cable capacitance and dev-board LDO capacity remain unmeasured.",
+  "reproduction_command": [
+    "python3",
+    "run_simulation.py",
+    "--ngspice",
+    "/tmp/pcb-ngspice-runtime/extracted/usr/bin/ngspice",
+    "--netlist",
+    "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/fabrication/prototype_r4_2026-11-12_final/reports/netlist.xml",
+    "--expected-netlist-sha256",
+    "2ecdce22f3cb7cf3adbb2f131ae05a23f7cbfb162d9aeef7f656ac936eb9e4c9",
+    "--audit",
+    "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/fabrication/prototype_r4_2026-11-12_final/reports/release_audit.json"
+  ],
+  "q2": {
+    "generic_model_BF_sweep": [
+      60,
+      200,
+      600
+    ],
+    "module_equivalent_resistance_ohm": [
+      500,
+      1000,
+      5000,
+      1000000000000.0
+    ],
+    "maximum_modelled_ON_collector_v_at_2p64V": 0.048285923,
+    "maximum_modelled_ON_collector_mA_at_2p64V": 10.9672086,
+    "minimum_modelled_base_mA_at_2p64V": 1.2563657523971632,
+    "contract_intended_total_collector_current_mA": 10,
+    "500ohm_input_is_a_stress_case_above_contract_target": true,
+    "limits": "Generic transistor parameters and resistive input envelopes. Not a guaranteed S9014 C331 device, nor a measured HW-307 input current/threshold. Rmodule is a module INPUT equivalent, not its relay coil."
+  },
+  "power_sequence": {
+    "cases": [
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 5.0
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 4.99999999
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 4.99999998
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 4.51923077
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 4.12280701
+      },
+      {
+        "external_5V_IN_v": 0,
+        "K2_5V_ESP_v": 5,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 2.4226804
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 500,
+        "Q2_off_K2_IN_v": 0.48076923
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 1000,
+        "Q2_off_K2_IN_v": 0.877192981
+      },
+      {
+        "external_5V_IN_v": 5,
+        "K2_5V_ESP_v": 0,
+        "module_equivalent_input_ohm": 5000,
+        "Q2_off_K2_IN_v": 2.57731958
+      }
+    ],
+    "unpowered_rail_assumption": "Inactive rail is modeled as an ideal 0V sink. A physically disconnected rail may float or be loaded by other modules; these are bounding examples, not a verified off-rail voltage.",
+    "assessment": "R3 is referenced to +5V_IN while K2 input source is +5V_ESP. With JP1 open and one supply absent, IN need not be HIGH; inactive or unpowered module behavior is unresolved. Do not claim boot/power-sequence OFF from normal dual-5V results."
+  },
+  "motor_flyback": {
+    "ideal_supply_v": 24,
+    "source_current_limit_in_this_model": null,
+    "assumed_motor_winding_ohm": 8,
+    "assumed_motor_inductance_mH": 5,
+    "back_emf_in_this_stall_example_v": 0,
+    "winding_current_before_open_A": 2.99625468,
+    "initial_inductive_energy_mJ": 22.443855268554756,
+    "minimum_motor_switch_node_v": -0.97529667,
+    "maximum_freewheel_diode_current_after_open_A": 2.99898869,
+    "ideal_turn_on_displacement_current_peak_A_not_a_device_rating": 12.8217237,
+    "model_diode_energy_mJ": 1.4611654079211518,
+    "remaining_current_at_24ms_A": -3.28720868e-07,
+    "limits": "Generic diode is not a Goodwork-qualified SPICE model. Illustrative L and back-EMF, ideal 24V source and ideal contact without bounce/arcing/cable parasitics. Instantaneous ideal contact turn-on plus capacitance generates numerical displacement-current spikes; reported freewheel peak is restricted to the turn-off window. No diode temperature, recovery guarantee, EMI or mechanical-start validation."
+  },
+  "supply_demo": {
+    "ideal_voltage_v": 24,
+    "ideal_current_limit_A": 1,
+    "loads": [
+      {
+        "load_ohm": 8,
+        "load_v": 7.99996094,
+        "load_A": 0.9999951175,
+        "independent_KCL_residual_A": 2.528974807347595e-10
+      },
+      {
+        "load_ohm": 12,
+        "load_v": 11.9998958,
+        "load_A": 0.9999913166666666,
+        "independent_KCL_residual_A": -3.041550677984617e-09
+      },
+      {
+        "load_ohm": 24,
+        "load_v": 23.6912838,
+        "load_A": 0.987136825,
+        "independent_KCL_residual_A": -2.1435427877136704e-09
+      },
+      {
+        "load_ohm": 36.9230769,
+        "load_v": 23.9573644,
+        "load_A": 0.6488452862388616,
+        "independent_KCL_residual_A": -3.6820014404082e-07
+      },
+      {
+        "load_ohm": 48,
+        "load_v": 23.9711787,
+        "load_A": 0.49939955625,
+        "independent_KCL_residual_A": 2.471432120065842e-07
+      },
+      {
+        "load_ohm": 171.4285714,
+        "load_v": 23.9929325,
+        "load_A": 0.13995877293999312,
+        "independent_KCL_residual_A": 3.341107610022043e-08
+      }
+    ],
+    "assessment": "A hypothetical 1A-limited source supplies only ~8V to an 8-ohm stalled winding. Real D-50B may limit, hiccup, shut down, or transiently supply a different current. Its actual startup/overload waveform is NOT modeled."
+  },
+  "reset_and_float": {
+    "cases": [
+      {
+        "bias_scenario": "floating",
+        "generic_BF": 60,
+        "settled_gpio2_v": 2.35156616e-07,
+        "settled_base_v": 2.35156616e-07,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.00139582e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "floating",
+        "generic_BF": 600,
+        "settled_gpio2_v": 2.35156616e-07,
+        "settled_base_v": 2.35156616e-07,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.00139582e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "weak_PD_45k",
+        "generic_BF": 60,
+        "settled_gpio2_v": 1.13176993e-07,
+        "settled_base_v": 1.16949559e-07,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.00139583e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "weak_PD_45k",
+        "generic_BF": 600,
+        "settled_gpio2_v": 1.13176993e-07,
+        "settled_base_v": 1.16949559e-07,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.00139583e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "weak_PU_45k",
+        "generic_BF": 60,
+        "settled_gpio2_v": 0.761244005,
+        "settled_base_v": 0.676618805,
+        "settled_K2_IN_v": 3.13074683,
+        "settled_collector_mA": 2.2669666100000003,
+        "minimum_K2_IN_after_5V_stabilizes_v": 3.13074683
+      },
+      {
+        "bias_scenario": "weak_PU_45k",
+        "generic_BF": 600,
+        "settled_gpio2_v": 0.788316761,
+        "settled_base_v": 0.704593986,
+        "settled_K2_IN_v": 0.11998678,
+        "settled_collector_mA": 5.91831391,
+        "minimum_K2_IN_after_5V_stabilizes_v": 0.11998678
+      },
+      {
+        "bias_scenario": "leak_source_1uA",
+        "generic_BF": 60,
+        "settled_gpio2_v": 0.0485002196,
+        "settled_base_v": 0.0470002196,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.0021685800000001e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "leak_source_1uA",
+        "generic_BF": 600,
+        "settled_gpio2_v": 0.0485002197,
+        "settled_base_v": 0.0470002197,
+        "settled_K2_IN_v": 4.99999999,
+        "settled_collector_mA": 1.0021686100000001e-08,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+      },
+      {
+        "bias_scenario": "leak_source_5uA",
+        "generic_BF": 60,
+        "settled_gpio2_v": 0.242498141,
+        "settled_base_v": 0.234998141,
+        "settled_K2_IN_v": 4.99999991,
+        "settled_collector_mA": 1.0329814199999999e-07,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999989
+      },
+      {
+        "bias_scenario": "leak_source_5uA",
+        "generic_BF": 600,
+        "settled_gpio2_v": 0.242498203,
+        "settled_base_v": 0.234998203,
+        "settled_K2_IN_v": 4.99999991,
+        "settled_collector_mA": 1.03298367e-07,
+        "minimum_K2_IN_after_5V_stabilizes_v": 4.99999989
+      }
+    ],
+    "model_assumptions": {
+      "5V_ramp_ms": [
+        0.1,
+        1
+      ],
+      "3V3_ramp_ms": [
+        0.1,
+        0.8
+      ],
+      "module_input_equivalent_ohm": 1000,
+      "GPIO_capacitance_pf": 10,
+      "weak_bias_resistance_ohm": 45000,
+      "generic_NPN_BF": [
+        60,
+        600
+      ]
+    },
+    "assessment": "R2 47k holds an otherwise floating ideal GPIO2/Q2 base off under these assumptions. A hypothetical 45k GPIO pull-up can turn Q2 partly or fully on. The pull-up scenario is deliberately negative; it does not assert that the ESP32-S3 reset default enables that pull-up. Firmware pull-down after initialization cannot prove earlier reset/boot behavior.",
+    "unknown": "Actual reset GPIO state, module input threshold/LED/opto topology, 5V/3V3 ramp sequencing, noise and leakage are not certified."
+  },
+  "four_ToF_I2C": {
+    "kind": "NGSPICE_DISTRIBUTED_PASSIVE_RC_AND_IDEAL_OPEN_DRAIN",
+    "cases": [
+      {
+        "name": "i2c_two_4k7_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 99.55805227529858,
+            "lumped_RC_reference_ns": 99.55749859549644,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 99.55805227529858,
+            "lumped_RC_reference_ns": 99.55749859549644,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c50_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 99.58762779920119,
+            "lumped_RC_reference_ns": 99.55749859549644,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 99.5876277992014,
+            "lumped_RC_reference_ns": 99.55749859549644,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 199.11588274279043,
+            "lumped_RC_reference_ns": 199.11499719099288,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 199.11588274279043,
+            "lumped_RC_reference_ns": 199.11499719099288,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c100_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 199.12484166463133,
+            "lumped_RC_reference_ns": 199.11499719099288,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 199.12484166463133,
+            "lumped_RC_reference_ns": 199.11499719099288,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 398.2206633143394,
+            "lumped_RC_reference_ns": 398.22999438198576,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 398.22066331433894,
+            "lumped_RC_reference_ns": 398.22999438198576,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c200_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 398.2310734006629,
+            "lumped_RC_reference_ns": 398.22999438198576,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 398.2310734006633,
+            "lumped_RC_reference_ns": 398.22999438198576,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 796.4519869835415,
+            "lumped_RC_reference_ns": 796.4599887639715,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 796.451986983542,
+            "lumped_RC_reference_ns": 796.4599887639715,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c400_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 796.4550422528707,
+            "lumped_RC_reference_ns": 796.4599887639715,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 796.4550422528707,
+            "lumped_RC_reference_ns": 796.4599887639715,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1991.1214292095992,
+            "lumped_RC_reference_ns": 1991.1499719099286,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1991.1212876171737,
+            "lumped_RC_reference_ns": 1991.1499719099286,
+            "low_master_v": 0.0139827546,
+            "worst_low_at_three_nodes_v": 0.0140526684,
+            "sink_current_mA": 1.39827546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_4k7_c1000_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          4700
+        ],
+        "effective_pullup_ohm": 2350.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1991.154488710718,
+            "lumped_RC_reference_ns": 1991.1499719099286,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1991.1543225121786,
+            "lumped_RC_reference_ns": 1991.1499719099286,
+            "low_master_v": 0.0139534884,
+            "worst_low_at_three_nodes_v": 0.0209302326,
+            "sink_current_mA": 1.39534884,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 46.601999623367604,
+            "lumped_RC_reference_ns": 46.6013823212962,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 46.60199962336739,
+            "lumped_RC_reference_ns": 46.6013823212962,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c50_wire10",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 46.63403852847691,
+            "lumped_RC_reference_ns": 46.6013823212962,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 46.63431761297697,
+            "lumped_RC_reference_ns": 46.6013823212962,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 93.20250409430398,
+            "lumped_RC_reference_ns": 93.2027646425924,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 93.20250409430398,
+            "lumped_RC_reference_ns": 93.2027646425924,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c100_wire10",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 93.21632219178386,
+            "lumped_RC_reference_ns": 93.2027646425924,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 93.21632219178386,
+            "lumped_RC_reference_ns": 93.2027646425924,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 186.40410870538756,
+            "lumped_RC_reference_ns": 186.4055292851848,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 186.40410870538756,
+            "lumped_RC_reference_ns": 186.4055292851848,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c200_wire10",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 186.4092551039168,
+            "lumped_RC_reference_ns": 186.4055292851848,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 186.4092551039168,
+            "lumped_RC_reference_ns": 186.4055292851848,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 372.7957848255378,
+            "lumped_RC_reference_ns": 372.8110585703696,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 372.79578482553825,
+            "lumped_RC_reference_ns": 372.8110585703696,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c400_wire10",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 372.8156354878947,
+            "lumped_RC_reference_ns": 372.8110585703696,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 372.8156354878949,
+            "lumped_RC_reference_ns": 372.8110585703696,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 932.0111224244614,
+            "lumped_RC_reference_ns": 932.0276464259241,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 932.0111224244617,
+            "lumped_RC_reference_ns": 932.0276464259241,
+            "low_master_v": 0.0297283906,
+            "worst_low_at_three_nodes_v": 0.0298770326,
+            "sink_current_mA": 2.97283906,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_2k2_c1000_wire10",
+        "two_module_pullups_ohm": [
+          2200,
+          2200
+        ],
+        "effective_pullup_ohm": 1100.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 931.9988053117089,
+            "lumped_RC_reference_ns": 932.0276464259241,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 931.9988053117094,
+            "lumped_RC_reference_ns": 932.0276464259241,
+            "low_master_v": 0.0295964126,
+            "worst_low_at_three_nodes_v": 0.0443946188,
+            "sink_current_mA": 2.95964126,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 211.8164648702205,
+            "lumped_RC_reference_ns": 211.8244650968009,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 211.8164648702203,
+            "lumped_RC_reference_ns": 211.8244650968009,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c50_wire10",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 211.85684883631671,
+            "lumped_RC_reference_ns": 211.8244650968009,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 211.8568488363169,
+            "lumped_RC_reference_ns": 211.8244650968009,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 423.65061976240906,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 423.65061976240924,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c100_wire10",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 423.66386422968765,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 423.6638642296874,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 847.2810540818531,
+            "lumped_RC_reference_ns": 847.2978603872036,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 847.2810540818531,
+            "lumped_RC_reference_ns": 847.2978603872036,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c200_wire10",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 847.2998744139846,
+            "lumped_RC_reference_ns": 847.2978603872036,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 847.2998744139841,
+            "lumped_RC_reference_ns": 847.2978603872036,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1694.5622969509423,
+            "lumped_RC_reference_ns": 1694.5957207744073,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1694.562073625175,
+            "lumped_RC_reference_ns": 1694.5957207744073,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c400_wire10",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1694.5967507480866,
+            "lumped_RC_reference_ns": 1694.5957207744073,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1694.5965090316577,
+            "lumped_RC_reference_ns": 1694.5957207744073,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 4236.486151683954,
+            "lumped_RC_reference_ns": 4236.489301936019,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 4236.486101195861,
+            "lumped_RC_reference_ns": 4236.489301936019,
+            "low_master_v": 0.00658676061,
+            "worst_low_at_three_nodes_v": 0.00661969441,
+            "sink_current_mA": 0.6586760610000001,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_two_10k_c1000_wire10",
+        "two_module_pullups_ohm": [
+          10000,
+          10000
+        ],
+        "effective_pullup_ohm": 5000.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 4236.479692166575,
+            "lumped_RC_reference_ns": 4236.489301936019,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 4236.479692166573,
+            "lumped_RC_reference_ns": 4236.489301936019,
+            "low_master_v": 0.00658025922,
+            "worst_low_at_three_nodes_v": 0.00987038883,
+            "sink_current_mA": 0.658025922,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 199.11067474860846,
+            "lumped_RC_reference_ns": 199.11499625515236,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 199.11067474860846,
+            "lumped_RC_reference_ns": 199.11499625515236,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c50_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 199.3605554840608,
+            "lumped_RC_reference_ns": 199.11499625515236,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 199.36055548406102,
+            "lumped_RC_reference_ns": 199.11499625515236,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": true
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 398.2313127511928,
+            "lumped_RC_reference_ns": 398.2299925103047,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 398.23131275119323,
+            "lumped_RC_reference_ns": 398.2299925103047,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c100_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 398.65402951849796,
+            "lumped_RC_reference_ns": 398.2299925103047,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 398.65403073129306,
+            "lumped_RC_reference_ns": 398.2299925103047,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 796.4359098879727,
+            "lumped_RC_reference_ns": 796.4599850206095,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 796.4359098879728,
+            "lumped_RC_reference_ns": 796.4599850206095,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c200_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 797.3142543944867,
+            "lumped_RC_reference_ns": 796.4599850206095,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 797.3142543944867,
+            "lumped_RC_reference_ns": 796.4599850206095,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1592.9273872035753,
+            "lumped_RC_reference_ns": 1592.919970041219,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1592.9271403800897,
+            "lumped_RC_reference_ns": 1592.919970041219,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c400_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1594.6170085925671,
+            "lumped_RC_reference_ns": 1592.919970041219,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1594.6166856295133,
+            "lumped_RC_reference_ns": 1592.919970041219,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 3982.336656096393,
+            "lumped_RC_reference_ns": 3982.2999251030474,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 3982.3366310597485,
+            "lumped_RC_reference_ns": 3982.2999251030474,
+            "low_master_v": 0.00700622071,
+            "worst_low_at_three_nodes_v": 0.00707628291,
+            "sink_current_mA": 0.700622071,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_single_4k7_c1000_wire10",
+        "two_module_pullups_ohm": [
+          4700,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 4699.99997791,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 3986.5382780110845,
+            "lumped_RC_reference_ns": 3982.2999251030474,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 3986.538230423761,
+            "lumped_RC_reference_ns": 3982.2999251030474,
+            "low_master_v": 0.00699152546,
+            "worst_low_at_three_nodes_v": 0.0139830509,
+            "sink_current_mA": 0.699152546,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1906.3986993513563,
+            "lumped_RC_reference_ns": 1906.4201000823039,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1906.3985181213477,
+            "lumped_RC_reference_ns": 1906.4201000823039,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c50_wire10",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 1906.6423786587811,
+            "lumped_RC_reference_ns": 1906.4201000823039,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 1906.642173308727,
+            "lumped_RC_reference_ns": 1906.4201000823039,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 3812.830182645163,
+            "lumped_RC_reference_ns": 3812.8402001646077,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 3812.83013728515,
+            "lumped_RC_reference_ns": 3812.8402001646077,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c100_wire10",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 3813.278420307326,
+            "lumped_RC_reference_ns": 3812.8402001646077,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 3813.278374838004,
+            "lumped_RC_reference_ns": 3812.8402001646077,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 7625.685963276672,
+            "lumped_RC_reference_ns": 7625.680400329215,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 7625.685973496039,
+            "lumped_RC_reference_ns": 7625.680400329215,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c200_wire10",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 7626.530112047097,
+            "lumped_RC_reference_ns": 7625.680400329215,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 7626.530123734725,
+            "lumped_RC_reference_ns": 7625.680400329215,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 15251.376101097781,
+            "lumped_RC_reference_ns": 15251.36080065843,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 15251.376101097783,
+            "lumped_RC_reference_ns": 15251.36080065843,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c400_wire10",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 15253.057960477507,
+            "lumped_RC_reference_ns": 15251.36080065843,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 15253.057960477508,
+            "lumped_RC_reference_ns": 15251.36080065843,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 38128.446006846614,
+            "lumped_RC_reference_ns": 38128.40200164608,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 38128.44600684662,
+            "lumped_RC_reference_ns": 38128.40200164608,
+            "low_master_v": 0.000733168811,
+            "worst_low_at_three_nodes_v": 0.000740500498,
+            "sink_current_mA": 0.0733168811,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_weak_45k_only_c1000_wire10",
+        "two_module_pullups_ohm": [
+          45000,
+          1000000000000.0
+        ],
+        "effective_pullup_ohm": 44999.99797500009,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 38132.64224711336,
+            "lumped_RC_reference_ns": 38128.40200164608,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 38132.64224711336,
+            "lumped_RC_reference_ns": 38128.40200164608,
+            "low_master_v": 0.000733007585,
+            "worst_low_at_three_nodes_v": 0.00146601514,
+            "sink_current_mA": 0.0733007585,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": false,
+            "within_3mA_and_0p4V_example_sink_envelope": true,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c50_wire0p1",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 21.18217315063118,
+            "lumped_RC_reference_ns": 21.182446509680094,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 21.182173150630756,
+            "lumped_RC_reference_ns": 21.182446509680094,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c50_wire10",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 50,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 21.215294762987906,
+            "lumped_RC_reference_ns": 21.182446509680094,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 21.215294762987906,
+            "lumped_RC_reference_ns": 21.182446509680094,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c100_wire0p1",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 42.36484566015934,
+            "lumped_RC_reference_ns": 42.36489301936019,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 42.36484566015934,
+            "lumped_RC_reference_ns": 42.36489301936019,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c100_wire10",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 100,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 42.38082533669984,
+            "lumped_RC_reference_ns": 42.36489301936019,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 42.38082533669984,
+            "lumped_RC_reference_ns": 42.36489301936019,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c200_wire0p1",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 84.72657390630678,
+            "lumped_RC_reference_ns": 84.72978603872038,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 84.72657390630657,
+            "lumped_RC_reference_ns": 84.72978603872038,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c200_wire10",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 200,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 84.73524117025558,
+            "lumped_RC_reference_ns": 84.72978603872038,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 84.73524117025536,
+            "lumped_RC_reference_ns": 84.72978603872038,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c400_wire0p1",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 169.45618098221698,
+            "lumped_RC_reference_ns": 169.45957207744075,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 169.45618098221655,
+            "lumped_RC_reference_ns": 169.45957207744075,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c400_wire10",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 400,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 169.45913250646453,
+            "lumped_RC_reference_ns": 169.45957207744075,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 169.45913250646453,
+            "lumped_RC_reference_ns": 169.45957207744075,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": true,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c1000_wire0p1",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 0.1,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 423.6455421237217,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 423.6455421237217,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.0646995393,
+            "worst_low_at_three_nodes_v": 0.065023037,
+            "sink_current_mA": 6.46995393,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      },
+      {
+        "name": "i2c_negative_two_1k_c1000_wire10",
+        "two_module_pullups_ohm": [
+          1000,
+          1000
+        ],
+        "effective_pullup_ohm": 500.0,
+        "total_bus_capacitance_pf": 1000,
+        "each_stub_wire_resistance_ohm": 10,
+        "per_bus": [
+          {
+            "bus": 0,
+            "rise_30_70_ns": 423.65150234805805,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          },
+          {
+            "bus": 1,
+            "rise_30_70_ns": 423.65150234805805,
+            "lumped_RC_reference_ns": 423.6489301936018,
+            "low_master_v": 0.0640776699,
+            "worst_low_at_three_nodes_v": 0.0961165049,
+            "sink_current_mA": 6.40776699,
+            "rise_meets_400kHz_300ns": false,
+            "rise_meets_100kHz_1000ns": true,
+            "within_3mA_and_0p4V_example_sink_envelope": false,
+            "conditional_400kHz_electrical_pass": false
+          }
+        ]
+      }
+    ],
+    "assumed_bus_supply_v": 3.3,
+    "rise_limit_fast_mode_ns": 300,
+    "rise_limit_standard_mode_ns": 1000,
+    "assumed_sink_envelope_mA": 3,
+    "assumed_sink_VOL_v": 0.4,
+    "datasheet_table_source": "sources/UM10204_i2c.pdf Table 10/11",
+    "assumptions": [
+      "Both modules on each bus may contribute pull-ups in parallel; values are hypothetical.",
+      "The 3.3 V host-side bus assumes suitable module I/O translation/native pull-ups. VIN=3.3 V alone does not prove this; bare-sensor AVDD and the module host interface must not be conflated.",
+      "Each SDA or SCL wire is represented separately by the same generic circuit; no byte protocol is simulated.",
+      "20 pF at MCU plus remaining capacitance shared between two cable/module stubs.",
+      "Ideal 10-ohm sink switches are not vendor I/O models; 3 mA/0.4 V is a conservative comparison envelope.",
+      "Capacitance includes connector, module, PCB and cable; no assumed pF-to-cable-length conversion.",
+      "1000 pF is a deliberate negative case beyond the standard 400 pF example bus envelope."
+    ],
+    "limits": "No installed pull-up measurement, actual open-drain driver guarantee, clock stretching, address/protocol execution, crosstalk, inductance, EMI, overshoot or module voltage translation validation."
+  },
+  "XSHUT": {
+    "kind": "NGSPICE_IDEAL_OPEN_DRAIN_AND_MODULE_PULLUP_ENVELOPE",
+    "startup_and_reset_waveform": "raw/xshut_startup_reset_open_drain.csv",
+    "gpio_mapping": {
+      "10": "ToF1",
+      "5": "ToF3",
+      "6": "ToF4"
+    },
+    "ToF2_has_no_XSHUT": true,
+    "sweep": [
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 50,
+        "low_v": 0.0110169492,
+        "released_high_v": 2.59999999,
+        "release_to_70percent_native_us": 0.2858810738987582,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 1000,
+        "low_v": 0.0110169492,
+        "released_high_v": 2.59999999,
+        "release_to_70percent_native_us": 5.638400396682182,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 50,
+        "low_v": 0.00518962076,
+        "released_high_v": 2.59999997,
+        "release_to_70percent_native_us": 0.6048814387268832,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00518962076,
+        "released_high_v": 2.59999997,
+        "release_to_70percent_native_us": 12.019340055426703,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 50,
+        "low_v": 0.00110591238,
+        "released_high_v": 2.59999988,
+        "release_to_70percent_native_us": 2.8283467680107233,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.6,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00110591238,
+        "released_high_v": 2.59945394,
+        "release_to_70percent_native_us": 56.56620772925315,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 50,
+        "low_v": 0.0118644068,
+        "released_high_v": 2.79999999,
+        "release_to_70percent_native_us": 0.285881071738734,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 1000,
+        "low_v": 0.0118644068,
+        "released_high_v": 2.79999999,
+        "release_to_70percent_native_us": 5.6384003838277845,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 50,
+        "low_v": 0.00558882236,
+        "released_high_v": 2.79999997,
+        "release_to_70percent_native_us": 0.6048814401936651,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00558882236,
+        "released_high_v": 2.79999997,
+        "release_to_70percent_native_us": 12.01933999044899,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 50,
+        "low_v": 0.00119098256,
+        "released_high_v": 2.79999987,
+        "release_to_70percent_native_us": 2.8283467585209108,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 2.8,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00119098256,
+        "released_high_v": 2.79941193,
+        "release_to_70percent_native_us": 56.56620783645681,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 50,
+        "low_v": 0.0127118644,
+        "released_high_v": 2.99999999,
+        "release_to_70percent_native_us": 0.28588107194627105,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 4700,
+        "capacitance_pf": 1000,
+        "low_v": 0.0127118644,
+        "released_high_v": 2.99999999,
+        "release_to_70percent_native_us": 5.638400372687304,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 50,
+        "low_v": 0.00598802395,
+        "released_high_v": 2.99999997,
+        "release_to_70percent_native_us": 0.6048814382610633,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 10000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00598802395,
+        "released_high_v": 2.99999997,
+        "release_to_70percent_native_us": 12.019339990756679,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 50,
+        "low_v": 0.00127605274,
+        "released_high_v": 2.99999986,
+        "release_to_70percent_native_us": 2.828346764713496,
+        "high_drive_from_MCU": false
+      },
+      {
+        "assumed_native_pullup_v": 3.0,
+        "pullup_ohm": 47000,
+        "capacitance_pf": 1000,
+        "low_v": 0.00127605274,
+        "released_high_v": 2.99936993,
+        "release_to_70percent_native_us": 56.56620792936672,
+        "high_drive_from_MCU": false
+      }
+    ],
+    "negative_cases": [
+      {
+        "name": "missing_module_pullup",
+        "node_v": 0.0027972028,
+        "native_source_current_mA": 2.7972028e-09,
+        "interpretation": "No valid HIGH: carrier has no XSHUT pull-up; module pull-up must exist and be suitable."
+      },
+      {
+        "name": "incorrect_5V_pullup",
+        "node_v": 4.99995,
+        "native_source_current_mA": 4.99995e-06,
+        "interpretation": "Hypothetical wiring fault: released XSHUT approaches 5 V, outside ESP32 3.3 V input domain."
+      },
+      {
+        "name": "MCU_push_pull_high_against_native_2p8_pullup",
+        "node_v": 3.29875312,
+        "native_source_current_mA": -0.0498753117,
+        "interpretation": "3.3 V active HIGH opposes the assumed 2.8 V module pull-up and returns current through that resistor. This is not a VL53L0X protection-diode model; its datasheet states its I/Os are failsafe without a diode to AVDD."
+      },
+      {
+        "name": "sensor_powered_MCU_unpowered",
+        "node_v": 0.30499002,
+        "native_source_current_mA": 0.24950099800000003,
+        "interpretation": "Generic power-off clamp sensitivity: sensor pull-up can inject into an unpowered MCU; not a measured ESP32 clamp."
+      }
+    ],
+    "safe_interface_policy": "MCU only asserts LOW or releases high impedance. Do not assume 3.3 V VIN equals the module XSHUT native voltage; do not add a pull-up to 5 V or drive HIGH at 3.3 V without verified module ratings.",
+    "startup_observation": "Assumed module pull-ups release all controllable sensors before MCU GPIO setup; the analog circuit does not determine whether their boot has completed; no bus transactions may occur until the three XSHUT lines have been forced low. MCU reset releases XSHUT but does not reset always-on ToF2.",
+    "hypothetical_parameters": {
+      "native_pullup_voltage_v": [
+        2.6,
+        2.8,
+        3.0
+      ],
+      "ST_bare_sensor_2V8_mode_high_levels_equal_AVDD": true,
+      "ST_bare_sensor_absolute_pin_limit_v": 3.6,
+      "main_waveform_native_v": 2.8,
+      "main_waveform_pullup_ohm": 10000,
+      "main_waveform_capacitance_pf": 100,
+      "generic_MCU_sink_ohm": 20,
+      "generic_MCU_power_off_clamp_offset_v": 0.3
+    },
+    "limits": "No module schematic, XSHUT VIH/VIL thresholds, silicon clamp, MCU boot configuration or exact sensor boot time is validated. The 70% crossing is a measurement marker, not a VL53L0X logic threshold. LOW/HIGH timings are hypothetical future sequencing, not current firmware behavior."
+  },
+  "three_volt_three_load": {
+    "kind": "NGSPICE_HYPOTHETICAL_SUPPLY_ENVELOPES_NOT_LDO_VALIDATION",
+    "thevenin_transient_cases": [
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.282,
+        "minimum_voltage_v": 3.278,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.267,
+        "minimum_voltage_v": 3.263,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.274,
+        "minimum_voltage_v": 3.266,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.259,
+        "minimum_voltage_v": 3.251,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.266,
+        "minimum_voltage_v": 3.254,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.251,
+        "minimum_voltage_v": 3.239,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.282,
+        "minimum_voltage_v": 3.278,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.267,
+        "minimum_voltage_v": 3.263,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.274,
+        "minimum_voltage_v": 3.266,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.259,
+        "minimum_voltage_v": 3.251,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.266,
+        "minimum_voltage_v": 3.254,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.251,
+        "minimum_voltage_v": 3.239,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.282,
+        "minimum_voltage_v": 3.278,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.267,
+        "minimum_voltage_v": 3.263,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.274,
+        "minimum_voltage_v": 3.266,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.259,
+        "minimum_voltage_v": 3.251,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.266,
+        "minimum_voltage_v": 3.254,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.1,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.251,
+        "minimum_voltage_v": 3.239,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.21,
+        "minimum_voltage_v": 3.19,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.135,
+        "minimum_voltage_v": 3.115,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.17,
+        "minimum_voltage_v": 3.13,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.095,
+        "minimum_voltage_v": 3.055,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.13,
+        "minimum_voltage_v": 3.07,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.055,
+        "minimum_voltage_v": 2.995,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.21,
+        "minimum_voltage_v": 3.19,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.135,
+        "minimum_voltage_v": 3.115,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.17,
+        "minimum_voltage_v": 3.13,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.095,
+        "minimum_voltage_v": 3.055,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.13,
+        "minimum_voltage_v": 3.07,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.055,
+        "minimum_voltage_v": 2.995,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.21,
+        "minimum_voltage_v": 3.19,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.135,
+        "minimum_voltage_v": 3.115,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.17,
+        "minimum_voltage_v": 3.13,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.095,
+        "minimum_voltage_v": 3.055,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.13,
+        "minimum_voltage_v": 3.07,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 0.5,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 3.055,
+        "minimum_voltage_v": 2.995,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.12,
+        "minimum_voltage_v": 3.08,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 2.97,
+        "minimum_voltage_v": 2.93,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.04,
+        "minimum_voltage_v": 2.96,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 2.89,
+        "minimum_voltage_v": 2.81,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.96,
+        "minimum_voltage_v": 2.84,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 10,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.81,
+        "minimum_voltage_v": 2.69,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.12,
+        "minimum_voltage_v": 3.08,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 2.97,
+        "minimum_voltage_v": 2.93,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.04,
+        "minimum_voltage_v": 2.96,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 2.89,
+        "minimum_voltage_v": 2.81,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.96,
+        "minimum_voltage_v": 2.84,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 47,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.81,
+        "minimum_voltage_v": 2.69,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 180,
+        "burst_total_mA": 220,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 3.11999995,
+        "minimum_voltage_v": 3.08000461,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 20,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 330,
+        "burst_total_mA": 370,
+        "extra_two_sensor_steady_mA": 40,
+        "steady_voltage_v": 2.96999995,
+        "minimum_voltage_v": 2.93000461,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 260,
+        "burst_total_mA": 340,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 3.0399999,
+        "minimum_voltage_v": 2.96000922,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 40,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 410,
+        "burst_total_mA": 490,
+        "extra_two_sensor_steady_mA": 80,
+        "steady_voltage_v": 2.8899999,
+        "minimum_voltage_v": 2.81000922,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 100,
+        "steady_total_mA": 340,
+        "burst_total_mA": 460,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.95999985,
+        "minimum_voltage_v": 2.84001383,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "source_resistance_ohm": 1.0,
+        "effective_capacitance_uF": 220,
+        "each_module_assumed_mA": 60,
+        "other_3v3_load_assumed_mA": 250,
+        "steady_total_mA": 490,
+        "burst_total_mA": 610,
+        "extra_two_sensor_steady_mA": 120,
+        "steady_voltage_v": 2.80999985,
+        "minimum_voltage_v": 2.69001383,
+        "stays_above_illustrative_3V_threshold": false
+      }
+    ],
+    "hypothetical_current_limit_cases": [
+      {
+        "hypothetical_current_limit_mA": 250,
+        "load_requested_at_3p3V_mA": 330,
+        "equivalent_load_ohm": 9.999999999999998,
+        "modeled_rail_v": 2.49518931,
+        "independent_KCL_residual_A": -2.3677820815137807e-10,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "hypothetical_current_limit_mA": 250,
+        "load_requested_at_3p3V_mA": 410,
+        "equivalent_load_ohm": 8.048780487804878,
+        "modeled_rail_v": 2.01068375,
+        "independent_KCL_residual_A": -1.3720008462669853e-10,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "hypothetical_current_limit_mA": 250,
+        "load_requested_at_3p3V_mA": 490,
+        "equivalent_load_ohm": 6.73469387755102,
+        "modeled_rail_v": 1.68286927,
+        "independent_KCL_residual_A": -7.249048028512561e-10,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "hypothetical_current_limit_mA": 350,
+        "load_requested_at_3p3V_mA": 330,
+        "equivalent_load_ohm": 9.999999999999998,
+        "modeled_rail_v": 3.1893726,
+        "independent_KCL_residual_A": 2.073659077783674e-09,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 350,
+        "load_requested_at_3p3V_mA": 410,
+        "equivalent_load_ohm": 8.048780487804878,
+        "modeled_rail_v": 2.80292859,
+        "independent_KCL_residual_A": 9.681283552609443e-11,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "hypothetical_current_limit_mA": 350,
+        "load_requested_at_3p3V_mA": 490,
+        "equivalent_load_ohm": 6.73469387755102,
+        "modeled_rail_v": 2.35385834,
+        "independent_KCL_residual_A": -4.006520004651293e-09,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": false
+      },
+      {
+        "hypothetical_current_limit_mA": 500,
+        "load_requested_at_3p3V_mA": 330,
+        "equivalent_load_ohm": 9.999999999999998,
+        "modeled_rail_v": 3.25707162,
+        "independent_KCL_residual_A": -7.112001876308227e-09,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 500,
+        "load_requested_at_3p3V_mA": 410,
+        "equivalent_load_ohm": 8.048780487804878,
+        "modeled_rail_v": 3.2325738,
+        "independent_KCL_residual_A": -8.06857808344219e-09,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 500,
+        "load_requested_at_3p3V_mA": 490,
+        "equivalent_load_ohm": 6.73469387755102,
+        "modeled_rail_v": 3.16307,
+        "independent_KCL_residual_A": -9.389712340990286e-09,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 700,
+        "load_requested_at_3p3V_mA": 330,
+        "equivalent_load_ohm": 9.999999999999998,
+        "modeled_rail_v": 3.27354669,
+        "independent_KCL_residual_A": -2.832446783229692e-07,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 700,
+        "load_requested_at_3p3V_mA": 410,
+        "equivalent_load_ohm": 8.048780487804878,
+        "modeled_rail_v": 3.26445537,
+        "independent_KCL_residual_A": -4.281505705527877e-10,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      },
+      {
+        "hypothetical_current_limit_mA": 700,
+        "load_requested_at_3p3V_mA": 490,
+        "equivalent_load_ohm": 6.73469387755102,
+        "modeled_rail_v": 3.25234973,
+        "independent_KCL_residual_A": -1.3297327000616477e-07,
+        "current_limit_smoothing_voltage_v": 0.05,
+        "stays_above_illustrative_3V_threshold": true
+      }
+    ],
+    "actual_development_board_LDO_type_and_capacity_known": false,
+    "four_ToF_power_budget_guaranteed": false,
+    "module_load_values_are_assumptions_not_measured_or_guaranteed": true,
+    "thermal_model_present": false,
+    "rail_threshold_v": 3,
+    "threshold_scope": "Illustrative system margin marker; not a modeled brownout detector or a validated module undervoltage threshold.",
+    "limits": "No real LDO loop, current limit, dropout, thermal dissipation, ESP32 Wi-Fi peaks, LCD load, module regulator efficiency or actual capacitance/ESR is known. A passing hypothetical case cannot prove the board can power four modules. A dedicated measured 3.3 V power budget remains required."
+  },
+  "address_state_model": {
+    "kind": "ABSTRACT_STATE_MACHINE_NOT_SENSOR_OR_FIRMWARE_SIMULATION",
+    "all_cases_match_expected_outcomes": true,
+    "cases": [
+      {
+        "name": "cold_power_on_sequential_addresses",
+        "expected_success": true,
+        "model_success": true,
+        "error": null,
+        "final_unique_active_addresses": true,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "probe_expected_ToF2_addresses_and_require_identity",
+            "matches": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF2",
+            "new": "0x30",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF1"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF1",
+            "new": "0x30",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF3"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF3",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF4"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF4",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "four_addresses_ready_require_sensor_reinitialization",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "MCU_only_reset_ToF2_retains_0x30",
+        "expected_success": true,
+        "model_success": true,
+        "error": null,
+        "final_unique_active_addresses": true,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "probe_expected_ToF2_addresses_and_require_identity",
+            "matches": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "ToF2_retained_0x30_reinitialize_in_place",
+            "sensor": "ToF2",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF1"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF1",
+            "new": "0x30",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF3"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF3",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF4"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF4",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "four_addresses_ready_require_sensor_reinitialization",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "MCU_reset_during_init_ToF2_still_0x29",
+        "expected_success": true,
+        "model_success": true,
+        "error": null,
+        "final_unique_active_addresses": true,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "probe_expected_ToF2_addresses_and_require_identity",
+            "matches": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF2",
+            "new": "0x30",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF1"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF1",
+            "new": "0x30",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF3"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF3",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "release_and_assume_boot_wait",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x31",
+            "responders": [
+              "ToF4"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "unique_address_write_complete",
+            "sensor": "ToF4",
+            "new": "0x31",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          },
+          {
+            "action": "four_addresses_ready_require_sensor_reinitialization",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x31"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x31"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "negative_both_bus0_awake_at_default_0x29",
+        "expected_success": false,
+        "model_success": false,
+        "error": "address collision",
+        "final_unique_active_addresses": false,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 0,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF1",
+              "ToF3"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "negative_both_bus1_awake_at_default_0x29",
+        "expected_success": false,
+        "model_success": false,
+        "error": "address collision",
+        "final_unique_active_addresses": false,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [
+              "ToF2",
+              "ToF4"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "negative_blind_0x29_after_MCU_only_reset",
+        "expected_success": false,
+        "model_success": false,
+        "error": "no responder",
+        "final_unique_active_addresses": false,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "attempt_address_write",
+            "bus": 1,
+            "old": "0x29",
+            "new": "0x30",
+            "responders": [],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x30"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "negative_ToF2_unknown_retained_address",
+        "expected_success": false,
+        "model_success": false,
+        "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+        "final_unique_active_addresses": true,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x32"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x32"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x32"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x32"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "probe_expected_ToF2_addresses_and_require_identity",
+            "matches": [],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x32"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "negative_ToF2_identity_mismatch",
+        "expected_success": false,
+        "model_success": false,
+        "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+        "final_unique_active_addresses": true,
+        "events": [
+          {
+            "action": "initial_state",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF1",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF3",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": true,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "assert_xshut_low",
+            "sensor": "ToF4",
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          },
+          {
+            "action": "probe_expected_ToF2_addresses_and_require_identity",
+            "matches": [
+              "ToF2"
+            ],
+            "state": {
+              "ToF1": {
+                "bus": 0,
+                "xshut_gpio": 10,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF3": {
+                "bus": 0,
+                "xshut_gpio": 5,
+                "awake": false,
+                "address": "0x29"
+              },
+              "ToF2": {
+                "bus": 1,
+                "xshut_gpio": null,
+                "awake": true,
+                "address": "0x29"
+              },
+              "ToF4": {
+                "bus": 1,
+                "xshut_gpio": 6,
+                "awake": false,
+                "address": "0x29"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "proposed_7bit_addresses": {
+      "bus0": {
+        "ToF1": "0x30",
+        "ToF3": "0x31"
+      },
+      "bus1": {
+        "ToF2": "0x30",
+        "ToF4": "0x31"
+      }
+    },
+    "startup_rule": "No I2C transaction before ToF1/3/4 XSHUT asserted low; then release one device per bus at a time and change its unique default 7-bit 0x29 address.",
+    "reset_rule": "ToF2 has no XSHUT. With ToF4 held low, probe only expected ToF2 addresses 0x29/0x30 and verify identity; retained 0x30 requires reinitialization in place. Unknown/missing/mismatched identity must stop and require diagnosis or a full sensor power cycle.",
+    "limitations": [
+      "No actual I2C packet or ACK simulation.",
+      "No sensor internal reset timing or analog boot behavior.",
+      "No firmware was built, changed or executed.",
+      "Model assumes XSHUT low resets address and an adequate boot wait after release.",
+      "Recovery at retained 0x30 assumes future driver support for attaching an existing address; current vl53l0x_create() fixes 0x29 and cannot do this recovery merely by probing.",
+      "Identity verification is an asserted model property, not a fabricated chip-ID transaction.",
+      "Real bus lockup, stretch, NACK, partial writes and reset during active ranging require future firmware handling and hardware tests."
+    ]
+  },
+  "ngspice_circuit_count": 188,
+  "checks": {
+    "fresh_R4_netlist_bound_to_explicit_sha256": true,
+    "R4_named_connectivity_verified": true,
+    "R3_HC_ECHO_absent_and_not_simulated": true,
+    "retained_Q2_motor_generic_models_checked": true,
+    "two_buses_four_ToF_RC_sweep_completed": true,
+    "XSHUT_LOW_or_HiZ_model_completed": true,
+    "expected_analog_failure_conditions_preserved": true,
+    "abstract_address_cases_match_expected": true,
+    "3V3_results_do_not_guarantee_unknown_LDO": true,
+    "source_and_firmware_hashes_unchanged_during_run": true
+  }
+}

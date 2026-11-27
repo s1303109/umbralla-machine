@@ -1,0 +1,2187 @@
+{
+  "kind": "ABSTRACT_STATE_MACHINE_NOT_SENSOR_OR_FIRMWARE_SIMULATION",
+  "all_cases_match_expected_outcomes": true,
+  "cases": [
+    {
+      "name": "cold_power_on_sequential_addresses",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "probe_expected_ToF2_addresses_and_require_identity",
+          "matches": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF2",
+          "new": "0x30",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF1"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF1",
+          "new": "0x30",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF3"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF3",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF4"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF4",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "four_addresses_ready_require_sensor_reinitialization",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "MCU_only_reset_ToF2_retains_0x30",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "probe_expected_ToF2_addresses_and_require_identity",
+          "matches": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "ToF2_retained_0x30_reinitialize_in_place",
+          "sensor": "ToF2",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF1"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF1",
+          "new": "0x30",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF3"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF3",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF4"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF4",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "four_addresses_ready_require_sensor_reinitialization",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "MCU_reset_during_init_ToF2_still_0x29",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "probe_expected_ToF2_addresses_and_require_identity",
+          "matches": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF2",
+          "new": "0x30",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF1"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF1",
+          "new": "0x30",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF3"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF3",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "release_and_assume_boot_wait",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x31",
+          "responders": [
+            "ToF4"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "unique_address_write_complete",
+          "sensor": "ToF4",
+          "new": "0x31",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        },
+        {
+          "action": "four_addresses_ready_require_sensor_reinitialization",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x31"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative_both_bus0_awake_at_default_0x29",
+      "expected_success": false,
+      "model_success": false,
+      "error": "address collision",
+      "final_unique_active_addresses": false,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 0,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF1",
+            "ToF3"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative_both_bus1_awake_at_default_0x29",
+      "expected_success": false,
+      "model_success": false,
+      "error": "address collision",
+      "final_unique_active_addresses": false,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [
+            "ToF2",
+            "ToF4"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative_blind_0x29_after_MCU_only_reset",
+      "expected_success": false,
+      "model_success": false,
+      "error": "no responder",
+      "final_unique_active_addresses": false,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "attempt_address_write",
+          "bus": 1,
+          "old": "0x29",
+          "new": "0x30",
+          "responders": [],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x30"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative_ToF2_unknown_retained_address",
+      "expected_success": false,
+      "model_success": false,
+      "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+      "final_unique_active_addresses": true,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x32"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x32"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x32"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x32"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "probe_expected_ToF2_addresses_and_require_identity",
+          "matches": [],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x32"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative_ToF2_identity_mismatch",
+      "expected_success": false,
+      "model_success": false,
+      "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+      "final_unique_active_addresses": true,
+      "events": [
+        {
+          "action": "initial_state",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF1",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF3",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": true,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "assert_xshut_low",
+          "sensor": "ToF4",
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        },
+        {
+          "action": "probe_expected_ToF2_addresses_and_require_identity",
+          "matches": [
+            "ToF2"
+          ],
+          "state": {
+            "ToF1": {
+              "bus": 0,
+              "xshut_gpio": 10,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF3": {
+              "bus": 0,
+              "xshut_gpio": 5,
+              "awake": false,
+              "address": "0x29"
+            },
+            "ToF2": {
+              "bus": 1,
+              "xshut_gpio": null,
+              "awake": true,
+              "address": "0x29"
+            },
+            "ToF4": {
+              "bus": 1,
+              "xshut_gpio": 6,
+              "awake": false,
+              "address": "0x29"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "proposed_7bit_addresses": {
+    "bus0": {
+      "ToF1": "0x30",
+      "ToF3": "0x31"
+    },
+    "bus1": {
+      "ToF2": "0x30",
+      "ToF4": "0x31"
+    }
+  },
+  "startup_rule": "No I2C transaction before ToF1/3/4 XSHUT asserted low; then release one device per bus at a time and change its unique default 7-bit 0x29 address.",
+  "reset_rule": "ToF2 has no XSHUT. With ToF4 held low, probe only expected ToF2 addresses 0x29/0x30 and verify identity; retained 0x30 requires reinitialization in place. Unknown/missing/mismatched identity must stop and require diagnosis or a full sensor power cycle.",
+  "limitations": [
+    "No actual I2C packet or ACK simulation.",
+    "No sensor internal reset timing or analog boot behavior.",
+    "No firmware was built, changed or executed.",
+    "Model assumes XSHUT low resets address and an adequate boot wait after release.",
+    "Recovery at retained 0x30 assumes future driver support for attaching an existing address; current vl53l0x_create() fixes 0x29 and cannot do this recovery merely by probing.",
+    "Identity verification is an asserted model property, not a fabricated chip-ID transaction.",
+    "Real bus lockup, stretch, NACK, partial writes and reset during active ranging require future firmware handling and hardware tests."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "created_utc": "2026-11-12T15:47:22.023546+00:00",
+  "status": "BUILD_PASS_HARDWARE_TEST_PENDING",
+  "project": "ESP32-S3 standalone new-board diagnostics",
+  "version": "0.1.1",
+  "chip_target": "esp32s3",
+  "flash_bytes": 16777216,
+  "psram_expected_bytes": 8388608,
+  "flash_mode": "DIO",
+  "flash_MHz": 40,
+  "PSRAM_mode": "OCTAL",
+  "PSRAM_MHz": 80,
+  "PSRAM_ignore_notfound": true,
+  "console": "UART0_115200_PRIMARY_USB_SERIAL_JTAG_SECONDARY",
+  "console_correction_reason": "Actual connected USB path is 1a86:55d3 USB-UART bridge; 0.1.0 native USB-only console did not expose application logs there; that attempt is inconclusive, not a hardware failure.",
+  "firmware_build_returncode": 0,
+  "warnings_or_errors_in_final_build": false,
+  "all_expected_config_values_present": true,
+  "diagnostic_source_unchanged_from_0_1_0": true,
+  "original_application_sources_unchanged": {
+    "main/CMakeLists.txt": true,
+    "main/dht11_decode.c": true,
+    "main/dht11_decode.h": true,
+    "main/expansion_sensors.c": true,
+    "main/expansion_sensors.h": true,
+    "main/lcd_display.c": true,
+    "main/lcd_display.h": true,
+    "main/lcd_probe.c": true,
+    "main/main.c": true,
+    "main/assets/blower_off.rgb565": true,
+    "main/assets/blower_on.rgb565": true,
+    "main/assets/dashboard.rgb565": true,
+    "main/assets/fan_delta.s8": true,
+    "main/assets/fan_frames.rgb565": true,
+    "main/assets/fan_original.rgb565": true,
+    "main/assets/Lato-OFL.txt": true,
+    "main/assets/lvgl_background.rgb565": true,
+    "main/assets/lvgl_fan_frames.rgb565": true,
+    "main/assets/lvgl_states.rgb565": true,
+    "main/assets/menu_digits.alpha8": true,
+    "main/assets/menu_fonts.c": true,
+    "main/assets/relay_off.rgb565": true,
+    "main/assets/relay_on.rgb565": true,
+    "main/assets/sensor_lights_off.rgb565": true,
+    "main/assets/sensor_lights_on.rgb565": true,
+    "sdkconfig": true,
+    "sdkconfig.defaults": true,
+    "CMakeLists.txt": true
+  },
+  "hardware_access_or_flash_by_this_agent": false,
+  "files": {
+    "CMakeLists.txt": {
+      "sha256": "ec13e64c6d3b3438779c17d6bc4525fb78990b8c5d944386bd3b5746e1b61b3a",
+      "bytes": 169
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "aa7935d3b0e57a94139bca2d4569ad3f4262b623a3f5c0b6cc307b91b907e11e",
+      "bytes": 191
+    },
+    "main/selftest.c": {
+      "sha256": "f9e1778f415d05a861ca2f5ac1d29f7a7b5d1176e2d01b7d2343ed51ad81789d",
+      "bytes": 12318
+    },
+    "sdkconfig.defaults": {
+      "sha256": "e00008bdc662fcb9d205b0b2187d70645d196c77109c87e3ecd058b188df7580",
+      "bytes": 546
+    },
+    "sdkconfig": {
+      "sha256": "93a63c3ecd7e6589720157c989df067d2cd36c9c93ab700ab75bd8f863925669",
+      "bytes": 46532
+    },
+    "README.md": {
+      "sha256": "60a5a2a1d146c188165e17cbe1b660e37d3ad959531891cb4eb28d41b7a62601",
+      "bytes": 4501
+    },
+    "build.log": {
+      "sha256": "ea4abca575f38df2083cc35a2b0ab63ff660cb7ea7d60dc8cc84b74c5e73f351",
+      "bytes": 75681
+    },
+    "build_final.log": {
+      "sha256": "2b449ad363485d894e05310adb3ff52fea7175bba1466bfb98759b7d1b3d3566",
+      "bytes": 1801
+    },
+    "build_uart.log": {
+      "sha256": "5decb3e24a204b187cea044a1da22ef2673b8cd627e6df10bf99dd01be610a4b",
+      "bytes": 69075
+    },
+    "image_info.log": {
+      "sha256": "bed08d17f0d83eb71e859e9d25a72983740c637ca54301aa4220213fd14fc856",
+      "bytes": 671
+    },
+    "build/flasher_args.json": {
+      "sha256": "919dedd188eda5950ff9f8300e808d847a35aedc8e3bd7db30b1969d9c193903",
+      "bytes": 945
+    },
+    "build/flash_args": {
+      "sha256": "ca880738bda260e6b6ec337f98685258c06cfc8caa9709410403c48a2896f796",
+      "bytes": 164
+    },
+    "build/bootloader/bootloader.bin": {
+      "sha256": "2e2a7ffed9d18061fbae13d8a826076aacc62717393d8ae3f47b40c7838f9ca0",
+      "bytes": 21056
+    },
+    "build/partition_table/partition-table.bin": {
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "bytes": 3072
+    },
+    "build/esp32s3_new_board_selftest.bin": {
+      "sha256": "a92a9d5a4f8a87168fa63337680c9cc71be9dad93039b6f2c32e65405778cb87",
+      "bytes": 232288
+    },
+    "build/esp32s3_new_board_selftest.elf": {
+      "sha256": "65a1c71e8020922c75fa7685d678b8de74936bcb22674575d6b3e4689cfabcec",
+      "bytes": 3686820
+    }
+  }
+}

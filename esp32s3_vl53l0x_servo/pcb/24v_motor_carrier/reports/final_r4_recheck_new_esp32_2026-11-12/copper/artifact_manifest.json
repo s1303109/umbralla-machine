@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-12T15:31:00.097345+00:00",
+  "scope": "Only fresh copper audit directory. CAD/old releases/firmware unchanged.",
+  "files_sha256": {
+    "README.md": "92338c23e61ea896fc3956a9c9d58848a3ce0b7993a185a4d3b8ac7f172cd502",
+    "audit_copper.py": "2d24431a0dee5f493d2509e76e6bc95e4fe056b638bd6c27cda7a8c670447dd3",
+    "check_factory_copper.py": "dd552ce1f18bbfe9713831d038eaa6231f24d918ef0e38d77a79bd1d0b37aafb",
+    "copper_audit.json": "1ff16ea4c36c8005d6e1aad6b3f93cb7cd60031c3c495d6704fe45cc862a4c1d",
+    "factory_copper.log": "2d194f753f4493e9ae69d7dbfdb098c6e0e80d441508da99f4e3a07a6dd65b7f",
+    "factory_copper_check.json": "2a948ed740fa01856e60d6167fa03382dc4da4328c0fbb1857a638eac3d6cf78",
+    "factory_copper_per_pin.csv": "7f5bdf9693cc113affb9fca42e133f2e26260506a94f58bef25b1e9765105204",
+    "geometry.log": "8884f3f0876903770f5002de44cb98b765e8625264c8974188e22f39bada3ebe",
+    "geometry_verification.json": "b6cb8c3cefbb0ee33adae2b4ce6d2400ae43ae842d1f82556533aa9da5464395",
+    "native_copper.log": "f0bc18d324d934c6cca31f1e3cbce5b3880a64164fe16f6b65882c791d6f8748",
+    "review_summary.json": "723a75c7fa913ab389820188efb1503d184785158184a7dc06018d50f0439da0",
+    "verify_geometry.py": "6a4e6cfcee22cc020560e09307968571336ccf0a047a09ecd465837441762c66"
+  }
+}

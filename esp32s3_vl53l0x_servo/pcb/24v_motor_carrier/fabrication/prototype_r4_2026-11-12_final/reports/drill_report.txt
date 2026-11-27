@@ -1,0 +1,27 @@
+Drill report for esp32s3_24v_carrier.kicad_pcb
+Created on 2026-11-12T14:34:32
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'esp32s3_24v_carrier-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (57 holes))
+    T2  0.800mm  0.0315"  (6 holes))
+    T3  1.000mm  0.0394"  (43 holes))
+    T4  1.100mm  0.0433"  (69 holes))
+    T5  1.600mm  0.0630"  (2 holes))
+
+    Total plated holes count 177
+
+
+Drill file 'esp32s3_24v_carrier-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.700mm  0.1063"  (3 holes))
+
+    Total unplated holes count 3

@@ -1,27 +1,25 @@
 ﻿Reference,Value,Kind,Footprint,Verification
 A1,YD-ESP32-S3 N16R8 SOCKET,ESP32 development-board socket,CarrierDraft:YD-ESP32-S3_2x22_P2.54mm_Row25.40mm,V1.4 source mapping; V1.5 physical audit pending
-J1,DC input terminal,DC input terminal,CarrierDraft:Socket_1x3_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
-JP1,removable external-5V supply link,removable external-5V supply link,CarrierDraft:Header_1x2_P2.54,remove before USB-powered operation; no automatic power ORing is claimed
-J2,LCD cable header 1x16,LCD cable header 1x16,CarrierDraft:Header_1x16_P2.54,project-defined cable header; NOT native shield physical pin order; pin16 NC
-J3,ToF1 six-wire cable header,ToF1 six-wire cable header,CarrierDraft:Header_1x6_P2.54,logical interface order only; actual connector/cable must be verified
-J4,ToF2 four-wire cable header,ToF2 four-wire cable header,CarrierDraft:Header_1x4_P2.54,logical interface order only; no XSHUT control configured
-JP2,ToF1 VIN selection jumper,ToF1 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
-JP3,ToF2 VIN selection jumper,ToF2 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
-J5,HC-SR04 four-wire cable header,HC-SR04 four-wire cable header,CarrierDraft:Header_1x4_P2.54,project-defined header; cable to actual silk labels
-J6,K1 external relay CONTROL only,K1 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,no mains contact pads on carrier; actual relay module H trigger and 3.3V input compatibility pending
-J7,K2 external relay CONTROL only,K2 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,actual IN sink current and VIH/VIL pending; intended Q2 collector total <=10mA
-J8,K2 external relay DC contact cable terminal,K2 external relay DC contact cable terminal,CarrierDraft:Socket_1x2_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
-J9,24V motor cable terminal,24V motor cable terminal,CarrierDraft:Socket_1x2_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
-Q2,S9014 C331 / EBC VERIFY,NPN interface,CarrierDraft:NPN_EBC_Wire_Form_VERIFY,logical terminals only; vendor-specific physical pad order MUST be confirmed; generic footprint is candidate only
-R1,1.5k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
-R2,47k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
-R3,4.7k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
-R4,10k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
-R5,15k,resistor,CarrierDraft:R_Axial_P7.62,"0.25W axial, +/-5% or better; replaces previous 20k for ECHO input margin"
 D1,1N5408,flyback diode candidate,CarrierDraft:D_DO201_P15.24,band K to switched motor+; pulse/thermal validation pending; 3A average rectifier rating does not alone prove suitability
 H1,M2.5 clearance - verify case,mount,CarrierDraft:MountingHole_2.7_GENERIC,Generic candidate; verify hardware/mechanics
 H2,M2.5 clearance - verify case,mount,CarrierDraft:MountingHole_2.7_GENERIC,Generic candidate; verify hardware/mechanics
 H3,M2.5 clearance - verify case,mount,CarrierDraft:MountingHole_2.7_GENERIC,Generic candidate; verify hardware/mechanics
-J12,TOF3 FUTURE / NOT WITH HC,Future ToF3 external female socket; HC mutually exclusive,CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY,Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04.
-J11,WATER EXT 3V3,Water sensor external 3V3 female socket,CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J1,DC input terminal,DC input terminal,CarrierDraft:Socket_1x3_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
 J10,DHT11 EXT 3V3,DHT11 external 3V3 female socket,CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J11,WATER EXT 3V3,Water sensor external 3V3 female socket,CarrierDraft:Socket_1x3_P2.54_Signal_VERIFY,"3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
+J12,TOF3 EXT 3V3,ToF3 external 3V3 female socket,CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY,"User confirmed same six-pin XSHUT module; 2.54mm female socket pitch confirmed. XSHUT connects directly to ESP32 GPIO; firmware must drive LOW or release as open-drain with internal pull-ups disabled. Use the module native safe-voltage pull-up; no carrier 3V3 pull-up. Same 6-pin XSHUT module confirmed by user; verify actual voltage before powering. New R4 physical board, cable fit, regulator capacity and four-sensor operation untested."
+J13,TOF4 EXT 3V3,ToF4 external 3V3 female socket,CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY,"User confirmed same six-pin XSHUT module; 2.54mm female socket pitch confirmed. XSHUT connects directly to ESP32 GPIO; firmware must drive LOW or release as open-drain with internal pull-ups disabled. Use the module native safe-voltage pull-up; no carrier 3V3 pull-up. Same 6-pin XSHUT module confirmed by user; verify actual voltage before powering. New R4 physical board, cable fit, regulator capacity and four-sensor operation untested."
+J2,LCD cable header 1x16,LCD cable header 1x16,CarrierDraft:Header_1x16_P2.54,project-defined cable header; NOT native shield physical pin order; pin16 NC
+J3,ToF1 six-wire cable header,ToF1 six-wire cable header,CarrierDraft:Header_1x6_P2.54,logical interface order only; actual connector/cable must be verified
+J4,ToF2 four-wire cable header,ToF2 four-wire cable header,CarrierDraft:Header_1x4_P2.54,logical interface order only; no XSHUT control configured
+J6,K1 external relay CONTROL only,K1 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,no mains contact pads on carrier; actual relay module H trigger and 3.3V input compatibility pending
+J7,K2 external relay CONTROL only,K2 external relay CONTROL only,CarrierDraft:Header_1x3_P2.54,actual IN sink current and VIH/VIL pending; intended Q2 collector total <=10mA
+J8,K2 external relay DC contact cable terminal,K2 external relay DC contact cable terminal,CarrierDraft:Socket_1x2_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+J9,24V motor cable terminal,24V motor cable terminal,CarrierDraft:Socket_1x2_P2.54_Power_VERIFY,2.54mm pitch confirmed by user; contact/tail dimensions and current rating unverified
+JP1,removable external-5V supply link,removable external-5V supply link,CarrierDraft:Header_1x2_P2.54,remove before USB-powered operation; no automatic power ORing is claimed
+JP2,ToF1 VIN selection jumper,ToF1 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+JP3,ToF2 VIN selection jumper,ToF2 VIN selection jumper,CarrierDraft:Header_1x3_P2.54,Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured.
+Q2,S9014 C331 / EBC VERIFY,NPN interface,CarrierDraft:NPN_EBC_Wire_Form_VERIFY,logical terminals only; vendor-specific physical pad order MUST be confirmed; generic footprint is candidate only
+R1,1.5k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
+R2,47k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics
+R3,4.7k,resistor,CarrierDraft:R_Axial_P7.62,Generic candidate; verify hardware/mechanics

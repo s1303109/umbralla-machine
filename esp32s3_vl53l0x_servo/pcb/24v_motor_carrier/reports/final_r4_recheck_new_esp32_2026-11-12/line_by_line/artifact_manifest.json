@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-11-12T16:10:00.008049+00:00",
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "files_sha256": {
+    "README.md": "6d7f6ae4fac1f95d7bf1d64e3cd8afce6d36be9b48922c802a9828fbed615ffd",
+    "all_34_nets_17_NC.csv": "7e9980f39579a0d8a42f158c99b2f3d47710997b809867a973de4a82ca08ab68",
+    "all_430_tracks_57_vias.csv": "c49d5ff9f666ceff4f5b52ec55052089c30bc1ae4fbdd7e781fc4270e8a9462e",
+    "audit_every_line.py": "79c546427bcf97c4f30cceb37da1a4461b1d3b7e925e79e8bab2a660ec9ac7bf",
+    "check_factory_all_features.py": "a71cba4111c9cc8f2bac5e63aac85107dce1271cbbe12c543e285f98e9d47983",
+    "coverage_check.json": "797a19d6f3b15f477187e3629975d5fcb40fc2559df0e22472a35e6496c09240",
+    "factory_copper.log": "095ce5472d21951930e7d1e9e49c7e28678d22988f82203ad7d775a29d5fdbed",
+    "factory_copper_check.json": "9df9743932f0d1b2ea4769c7a1115530fc126793be4ca16cd02f47396b3d3e65",
+    "factory_copper_features.csv": "8f8d34f1206c291fdc4016fb524c76eaa5ad61f761309553a4182f503d00b0d3",
+    "factory_copper_per_pin.csv": "7f5bdf9693cc113affb9fca42e133f2e26260506a94f58bef25b1e9765105204",
+    "line_audit.json": "22bc3264cae20bcbdf3ca4d4d64dc6112235d8d52ef6dbf475e45735e5c5c37c",
+    "line_audit.log": "5d8911c62c857a4f11b5bc03ccf8727dff7cd6b157963ccdc522d61928fb88b5"
+  }
+}

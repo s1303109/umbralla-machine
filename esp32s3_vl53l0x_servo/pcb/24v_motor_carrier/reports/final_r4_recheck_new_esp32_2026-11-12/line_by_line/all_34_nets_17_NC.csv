@@ -1,0 +1,52 @@
+﻿net,kind,role_zh,pad_count,all_endpoints,ESP32_GPIO,track_count,via_count,minimum_whole_net_other_net_clearance_mm,independent_expected_pinmap,fresh_schematic_vs_PCB,actual_Gerber_connectivity,actual_Gerber_physical_component_id,electrical_operating_condition_zh,physical_function_status_zh,pending_zh
++24V,FUNCTIONAL,馬達電源輸入→K2 COM,2,J1.3; J8.1,,3,0,0.254499,PASS,PASS,PASS,91,24V；原 D-50B 額定1A,待實物驗證，非功能PASS,需確認啟動/堵轉電流、排母/線材承流及電源帶載電壓，商品堵轉3A未被1A電源保證
++5V_ESP,FUNCTIONAL,ESP32 5V端、LCD、K2與ToF跳線選擇端,6,A1.J1.21; J2.2; J7.1; JP1.2; JP2.3; JP3.3,,33,5,0.231063479,PASS,PASS,PASS,77,5V；不可接24V,待實物驗證，非功能PASS,JP1與USB不能形成未確認的雙電源回灌；K2外接負載與LCD供電未實測
++5V_IN,FUNCTIONAL,外部5V→K1、JP1、K2輸入上拉R3,4,J1.1; J6.1; JP1.1; R3.1,,38,4,0.22706264,PASS,PASS,PASS,22,5V；設計條件4.75～5.25V,待實物驗證，非功能PASS,量待機/帶載電壓；JP1供電方式及R3與K2模組的上電時序未驗證
+3V3,FUNCTIONAL,ESP32穩壓器→四顆ToF及DHT11/水位,8,A1.J1.1; A1.J1.2; J10.1; J11.2; J12.1; J13.1; JP2.1; JP3.1,,41,5,0.240831881,PASS,PASS,PASS,6,3.3V；設計條件3.2～3.4V,待實物驗證，非功能PASS,量四片加其他負載的總電流、3V3最低值與穩壓器溫升；裸ESP32自檢無法證明容量
+DHT11_DAT,FUNCTIONAL,GPIO42↔J10.2 DHT11資料,2,A1.J2.6; J10.2,42,9,0,0.240831881,PASS,PASS,PASS,80,模組3.3V邏輯資料線,待實物驗證，非功能PASS,確認模組DAT上拉不接5V、接線順序及本輪實際溫濕度讀值
+GND,FUNCTIONAL,共地與馬達回流,18,A1.J1.22; A1.J2.1; A1.J2.21; A1.J2.22; D1.A; J1.2; J10.3; J11.3; J12.2; J13.2; J2.1; J3.2; J4.2; J6.2; J7.2; J9.2; Q2.E; R2.2,,72,3,0.22706264,PASS,PASS,PASS,81,0V參考；包含馬達回流,待實物驗證，非功能PASS,確認J1 COM回流、排母承流和馬達切換時的地彈跳；連通不等於低噪聲或足夠承流
+GPIO2_K2_DRIVE,FUNCTIONAL,GPIO2→R1 1.5k→Q2基極電路,2,A1.J2.5; R1.1,2,5,0,0.243,PASS,PASS,PASS,94,GPIO 0/3.3V；HIGH要求K2啟動,待實物驗證，非功能PASS,確認實物Q2腳序與K2 IN總下拉電流；單機GPIO自檢未驗證R1/Q2
+K1_IN_H,FUNCTIONAL,GPIO7→外接K1高觸發IN,2,A1.J1.7; J6.3,7,9,0,0.242999,PASS,PASS,PASS,12,GPIO 0/3.3V,待實物驗證，非功能PASS,無載板外部下拉；需測模組3.3V門檻、5V上拉倒灌、reset/掉壓期間是否OFF
+K2_IN_L,FUNCTIONAL,Q2 C、R3 4.7k及外接K2低觸發IN,3,J7.3; Q2.C; R3.2,,6,0,0.254499606,PASS,PASS,PASS,104,OFF由外部5V上拉，ON由Q2拉低,待實物驗證，非功能PASS,K2取+5V_ESP而R3取+5V_IN；需測不同供電時序，USB-only時J7仍須拔除
+LCD_CS,FUNCTIONAL,GPIO38→LCD CS,2,A1.J2.10; J2.4,38,3,1,0.254499606,PASS,PASS,PASS,25,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D0,FUNCTIONAL,GPIO13→LCD D0,2,A1.J1.19; J2.8,13,5,0,0.242999,PASS,PASS,PASS,43,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D1,FUNCTIONAL,GPIO14→LCD D1,2,A1.J1.20; J2.9,14,3,2,0.242999,PASS,PASS,PASS,47,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D2,FUNCTIONAL,GPIO15→LCD D2,2,A1.J1.8; J2.10,15,4,2,0.242999,PASS,PASS,PASS,46,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D3,FUNCTIONAL,GPIO16→LCD D3,2,A1.J1.9; J2.11,16,4,2,0.242999,PASS,PASS,PASS,71,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D4,FUNCTIONAL,GPIO17→LCD D4,2,A1.J1.10; J2.12,17,3,2,0.242999,PASS,PASS,PASS,70,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D5,FUNCTIONAL,GPIO18→LCD D5,2,A1.J1.11; J2.13,18,7,0,0.242999,PASS,PASS,PASS,86,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D6,FUNCTIONAL,GPIO21→LCD D6,2,A1.J2.18; J2.14,21,4,2,0.243,PASS,PASS,PASS,48,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_D7,FUNCTIONAL,GPIO47→LCD D7,2,A1.J2.17; J2.15,47,5,3,0.243,PASS,PASS,PASS,61,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_RD,FUNCTIONAL,GPIO41→LCD RD,2,A1.J2.7; J2.7,41,8,1,0.24142049,PASS,PASS,PASS,39,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_RS,FUNCTIONAL,GPIO39→LCD RS,2,A1.J2.9; J2.5,39,3,2,0.254499321,PASS,PASS,PASS,26,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_RST,FUNCTIONAL,GPIO4→LCD RST,2,A1.J1.4; J2.3,4,3,2,0.242999,PASS,PASS,PASS,27,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+LCD_WR,FUNCTIONAL,GPIO40→LCD WR,2,A1.J2.8; J2.6,40,16,2,0.231061766,PASS,PASS,PASS,42,ESP32輸出0/3.3V，LCD模組另用5V供電,待實物驗證，非功能PASS,確認自訂J2線束與LCD邏輯門檻/上拉，沒有5V倒灌；RD維持HIGH避免未確認的LCD讀回
+MOTOR_SW24,FUNCTIONAL,K2 NO→馬達正極與D1陰極K,3,D1.K; J8.2; J9.1,,4,0,0.254498803,PASS,PASS,PASS,53,繼電器接通時約24V,待實物驗證，非功能PASS,確認D1有條紋端為K、馬達堵轉/飛返、繼電器DC負載額定與排母溫升
+Q2_BASE,FUNCTIONAL,R1、R2 47k與Q2 B,3,Q2.B; R1.2; R2.1,,13,1,0.231062623,PASS,PASS,PASS,93,受VBE與電阻限制；非固定3.3V,待實物驗證，非功能PASS,確認S9014 C331實物E/B/C與腳成形；量基極/集極電流及關斷漏電
+TOF1_SCL,FUNCTIONAL,GPIO9↔ToF1/ToF3共享I²C SCL,3,A1.J1.15; J12.3; J3.3,9,38,3,0.22706264,PASS,PASS,PASS,0,開漏訊號；實際高位由外接模組上拉決定,待實物驗證，非功能PASS,量並聯上拉阻值/電壓、線長與上升時間；兩顆須逐顆改址，不能同時維持0x29
+TOF1_SDA,FUNCTIONAL,GPIO8↔ToF1/ToF3共享I²C SDA,3,A1.J1.12; J12.4; J3.4,8,13,2,0.240831881,PASS,PASS,PASS,34,開漏訊號；實際高位由外接模組上拉決定,待實物驗證，非功能PASS,量並聯上拉阻值/電壓、線長與上升時間；兩顆須逐顆改址，不能同時維持0x29
+TOF1_VIN,FUNCTIONAL,JP2中點→J3 ToF1 VIN,2,J3.1; JP2.2,,5,0,0.243,PASS,PASS,PASS,21,JP2必須1–2選3.3V,待實物驗證，非功能PASS,確認跳帽與線束，不能因模組曾可接5V就假定所有I/O電位相容
+TOF1_XSHUT,FUNCTIONAL,GPIO10→ToF1 XSHUT,2,A1.J1.16; J3.6,10,8,2,0.242999,PASS,PASS,PASS,40,只拉低／開漏釋放；關閉ESP32內部上拉,待實物驗證，非功能PASS,確認模組原生合法電壓上拉；不得強推3.3V；R4正式啟動與重啟流程尚未實作
+TOF2_SCL,FUNCTIONAL,GPIO12↔ToF2/ToF4共享I²C SCL,3,A1.J1.18; J13.3; J4.3,12,19,3,0.242999,PASS,PASS,PASS,35,開漏訊號；實際高位由外接模組上拉決定,待實物驗證，非功能PASS,量並聯上拉阻值/電壓、線長與上升時間；兩顆須逐顆改址，不能同時維持0x29
+TOF2_SDA,FUNCTIONAL,GPIO11↔ToF2/ToF4共享I²C SDA,3,A1.J1.17; J13.4; J4.4,11,18,4,0.242999,PASS,PASS,PASS,54,開漏訊號；實際高位由外接模組上拉決定,待實物驗證，非功能PASS,量並聯上拉阻值/電壓、線長與上升時間；兩顆須逐顆改址，不能同時維持0x29
+TOF2_VIN,FUNCTIONAL,JP3中點→J4 ToF2 VIN,2,J4.1; JP3.2,,5,0,0.243,PASS,PASS,PASS,57,JP3必須1–2選3.3V,待實物驗證，非功能PASS,確認跳帽與線束；ToF2無XSHUT，完整斷電仍是故障恢復選項
+TOF3_XSHUT,FUNCTIONAL,GPIO5→ToF3 XSHUT,2,A1.J1.5; J12.6,5,3,2,0.242999,PASS,PASS,PASS,9,只拉低／開漏釋放；關閉ESP32內部上拉,待實物驗證，非功能PASS,確認模組原生合法電壓上拉；不得強推3.3V；R4正式啟動與重啟流程尚未實作
+TOF4_XSHUT,FUNCTIONAL,GPIO6→ToF4 XSHUT,2,A1.J1.6; J13.6,6,4,1,0.22706264,PASS,PASS,PASS,97,只拉低／開漏釋放；關閉ESP32內部上拉,待實物驗證，非功能PASS,確認模組原生合法電壓上拉；不得強推3.3V；R4正式啟動與重啟流程尚未實作
+WATER_ADC,FUNCTIONAL,J11.1水位S→GPIO1 ADC1_CH0,2,A1.J2.4; J11.1,1,16,1,0.240831881,PASS,PASS,PASS,78,由3.3V供電的模組類比輸出,待實物驗證，非功能PASS,不可接5V訊號；量S電壓並校正乾/濕與滿刻度；禁止舊servo PWM輸出到此腳
+unconnected-(A1-EN-PadJ1.3),NC,刻意不接,1,A1.J1.3,,0,0,0.231062623,PASS,PASS,PASS,113,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO0-PadJ2.14),NC,刻意不接,1,A1.J2.14,0,0,0,0.243,PASS,PASS,PASS,60,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO19/USB_D--PadJ2.20),NC,刻意不接,1,A1.J2.20,19,0,0,0.243,PASS,PASS,PASS,36,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO20/USB_D+-PadJ2.19),NC,刻意不接,1,A1.J2.19,20,0,0,0.243,PASS,PASS,PASS,37,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO3-PadJ1.13),NC,刻意不接,1,A1.J1.13,3,0,0,0.242999,PASS,PASS,PASS,87,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO35/RESERVED-PadJ2.13),NC,刻意不接,1,A1.J2.13,35,0,0,0.243,PASS,PASS,PASS,84,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO36/RESERVED-PadJ2.12),NC,刻意不接,1,A1.J2.12,36,0,0,0.243,PASS,PASS,PASS,83,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO37/RESERVED-PadJ2.11),NC,刻意不接,1,A1.J2.11,37,0,0,0.254499606,PASS,PASS,PASS,82,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO43/TX-PadJ2.2),NC,刻意不接,1,A1.J2.2,43,0,0,0.254499606,PASS,PASS,PASS,109,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO44/RX-PadJ2.3),NC,刻意不接,1,A1.J2.3,44,0,0,0.254499606,PASS,PASS,PASS,111,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO45-PadJ2.15),NC,刻意不接,1,A1.J2.15,45,0,0,0.546051224,PASS,PASS,PASS,62,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO46-PadJ1.14),NC,刻意不接,1,A1.J1.14,46,0,0,0.242999,PASS,PASS,PASS,66,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(A1-GPIO48/RGB-PadJ2.16),NC,刻意不接,1,A1.J2.16,48,0,0,0.243,PASS,PASS,PASS,63,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(J12-INT_NC-Pad5),NC,刻意不接,1,J12.5,,0,0,0.240831881,PASS,PASS,PASS,4,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(J13-INT_NC-Pad5),NC,刻意不接,1,J13.5,,0,0,0.2545,PASS,PASS,PASS,116,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(J2-NC-Pad16),NC,刻意不接,1,J2.16,,0,0,0.254499606,PASS,PASS,PASS,90,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插
+unconnected-(J3-GPIO1_NC-Pad5),NC,刻意不接,1,J3.5,,0,0,0.254499606,PASS,PASS,PASS,33,不供應電源、不作訊號連線,不適用：刻意不接,功能不適用；製成後確認沒有焊橋或誤插

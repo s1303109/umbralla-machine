@@ -1,0 +1,12 @@
+{
+  "firmware_version": "4.0.0-test100",
+  "device_mac": "98:88:e0:14:74:78",
+  "files_sha256": {
+    "bootloader/bootloader.bin": "207ffff289943432071bcde664631c7677c48ead3e097885094b2f9b1482804c",
+    "build_manifest.json": "0ec5eef6a45b88090386316ca56b6eb3fc2bc896dbd87ed8c4f121082c9a8cde",
+    "esp32s3_r4_four_tof_controller.bin": "35c95337fe12fba279f4a7e4d18c09ddf6a64f307a7e0ef14f431435eab9eef6",
+    "flasher_args.json": "ca238de2c7054666b5ca67ba786ff59125c2296583cde49512896f5230eb0771",
+    "independent_review.json": "4e8dbe2ffdfc8411e3b3c5cd86194a68e6c43058fd0fbddba7ac49056db3b9a6",
+    "partition_table/partition-table.bin": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280"
+  }
+}

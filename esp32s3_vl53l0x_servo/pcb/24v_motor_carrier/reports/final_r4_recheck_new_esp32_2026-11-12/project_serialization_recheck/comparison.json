@@ -1,0 +1,37 @@
+{
+  "frozen_export_project_sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+  "current_project_before_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+  "exact_json_differences": [
+    {
+      "path": "/board/design_settings/teardrop_parameters/0/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/1/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/2/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/net_settings/net_colors",
+      "frozen": {},
+      "current": null
+    },
+    {
+      "path": "/net_settings/netclass_assignments",
+      "frozen": {},
+      "current": null
+    }
+  ],
+  "only_expected_serialization_differences": true,
+  "all_other_values_exactly_equal": true,
+  "board_rules_exactly_equal": true,
+  "board_rule_severities_exactly_equal": true,
+  "erc_exactly_equal": true,
+  "warning": "Current project bytes differ from frozen export. This comparison does not claim byte identity; it isolates five serialization differences and is supplemented by fresh native rule execution."
+}

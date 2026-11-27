@@ -1,0 +1,60 @@
+{
+  "control": {
+    "commands": [
+      [
+        "cc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fsanitize=address,undefined",
+        "-g",
+        "-I",
+        "main",
+        "tests/test_control_policy.c",
+        "main/r4_control_policy.c",
+        "-o",
+        "/tmp/r4_final_control/test_control"
+      ],
+      [
+        "/tmp/r4_final_control/test_control"
+      ]
+    ],
+    "returncode": 0,
+    "output": "PASS R4 control policy: 657 assertions; all-four validity, strict100mm, three real cycles, immediate invalidation, 500ms staleness, transient fault latching, skipped cycles, counter/time wrap and critical-failure inhibit\n"
+  },
+  "bank": {
+    "commands": [
+      [
+        "cc",
+        "-std=c11",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fsanitize=address,undefined",
+        "-g",
+        "-I",
+        "tests/tof_stubs",
+        "tests/test_r4_tof_bank.c",
+        "-o",
+        "/tmp/r4_final_control/test_bank"
+      ],
+      [
+        "/tmp/r4_final_control/test_bank"
+      ]
+    ],
+    "returncode": 0,
+    "output": "PASS 19 production-bank mock scenarios; no hardware/silicon emulation\n"
+  },
+  "driver": {
+    "commands": [
+      [
+        "python3",
+        "tests/test_driver_resources.py"
+      ]
+    ],
+    "returncode": 0,
+    "output": "PASS 12 actual-driver resource fault scenarios; no sensor silicon emulation\n"
+  },
+  "run_at": "2026-11-20T15:47:47.739708+00:00"
+}

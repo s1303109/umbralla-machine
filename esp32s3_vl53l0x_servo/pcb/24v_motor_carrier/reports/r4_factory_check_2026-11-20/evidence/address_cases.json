@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "name": "cold_power_on_sequential_addresses",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true
+    },
+    {
+      "name": "MCU_only_reset_ToF2_retains_0x30",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true
+    },
+    {
+      "name": "MCU_reset_during_init_ToF2_still_0x29",
+      "expected_success": true,
+      "model_success": true,
+      "error": null,
+      "final_unique_active_addresses": true
+    },
+    {
+      "name": "negative_both_bus0_awake_at_default_0x29",
+      "expected_success": false,
+      "model_success": false,
+      "error": "address collision",
+      "final_unique_active_addresses": false
+    },
+    {
+      "name": "negative_both_bus1_awake_at_default_0x29",
+      "expected_success": false,
+      "model_success": false,
+      "error": "address collision",
+      "final_unique_active_addresses": false
+    },
+    {
+      "name": "negative_blind_0x29_after_MCU_only_reset",
+      "expected_success": false,
+      "model_success": false,
+      "error": "no responder",
+      "final_unique_active_addresses": false
+    },
+    {
+      "name": "negative_ToF2_unknown_retained_address",
+      "expected_success": false,
+      "model_success": false,
+      "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+      "final_unique_active_addresses": true
+    },
+    {
+      "name": "negative_ToF2_identity_mismatch",
+      "expected_success": false,
+      "model_success": false,
+      "error": "ToF2 absent, unknown address or identity mismatch: require diagnosis/power cycle",
+      "final_unique_active_addresses": true
+    }
+  ],
+  "scope": "Eight abstract address-state scenarios. Silicon, timing and physical I2C not exercised."
+}

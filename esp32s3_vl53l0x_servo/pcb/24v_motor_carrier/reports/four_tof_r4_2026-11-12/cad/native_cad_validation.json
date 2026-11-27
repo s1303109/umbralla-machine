@@ -1,0 +1,212 @@
+{
+  "status": "PASS_NATIVE_CAD_ONLY",
+  "scope": "PCB connectivity/rules and logical schematic parity only; no four-ToF firmware build, flash, sensor test, current capacity or actual socket/enclosure fit certification.",
+  "kicad_version": "10.0.8",
+  "commands": [
+    {
+      "command": [
+        "/tmp/kicad10-runtime/kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/cad/erc.json",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/tmp/kicad10-runtime/kicad-cli",
+        "sch",
+        "export",
+        "netlist",
+        "--format",
+        "kicadxml",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/cad/netlist.xml",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "/tmp/kicad10-runtime/kicad-cli",
+        "pcb",
+        "drc",
+        "--refill-zones",
+        "--save-board",
+        "--schematic-parity",
+        "--all-track-errors",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/cad/drc.json",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb"
+      ],
+      "returncode": 0
+    }
+  ],
+  "erc_violation_count": 0,
+  "drc_violation_count": 0,
+  "unconnected_count": 0,
+  "schematic_parity_count": 0,
+  "configured_drc_exclusions": [],
+  "configured_erc_exclusions": [],
+  "configured_ignored_drc_rules": [
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch",
+    "missing_courtyard",
+    "npth_inside_courtyard",
+    "pth_inside_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries"
+  ],
+  "configured_ignored_erc_rules": [
+    "footprint_filter",
+    "four_way_junction",
+    "simulation_model_issue",
+    "single_global_label"
+  ],
+  "native_default_ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "PTH inside courtyard",
+      "key": "pth_inside_courtyard"
+    },
+    {
+      "description": "NPTH inside courtyard",
+      "key": "npth_inside_courtyard"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "footprint_count": 24,
+  "track_count": 430,
+  "via_count": 57,
+  "removed_components": [
+    "J5",
+    "R4",
+    "R5"
+  ],
+  "added_components": [
+    "J13"
+  ],
+  "retained_component_positions_and_pad_geometry_unchanged": [
+    "A1",
+    "D1",
+    "H1",
+    "H2",
+    "H3",
+    "J1",
+    "J10",
+    "J11",
+    "J12",
+    "J2",
+    "J3",
+    "J4",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "JP1",
+    "JP2",
+    "JP3",
+    "Q2",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "board_outline_unchanged": true,
+  "j13": {
+    "position_mm": [
+      155.254,
+      68.735
+    ],
+    "courtyard_bbox_mm": [
+      153.529,
+      67.01,
+      169.679,
+      70.46
+    ],
+    "nearest_courtyards": [
+      {
+        "reference": "J1",
+        "courtyard_gap_mm": 4.17
+      },
+      {
+        "reference": "J8",
+        "courtyard_gap_mm": 6.854378
+      },
+      {
+        "reference": "J2",
+        "courtyard_gap_mm": 6.89
+      },
+      {
+        "reference": "A1",
+        "courtyard_gap_mm": 7.91
+      },
+      {
+        "reference": "J9",
+        "courtyard_gap_mm": 21.09624
+      },
+      {
+        "reference": "D1",
+        "courtyard_gap_mm": 34.61506
+      }
+    ],
+    "rectangular_board_envelope_margin_mm": {
+      "left": 66.855,
+      "top": 10.975,
+      "right": 8.435,
+      "bottom": 61.775
+    },
+    "pitch_mm": 2.54,
+    "drill_mm": 1.1,
+    "pad_diameter_mm": 2.0,
+    "physical_fit": "Unbranded socket/cable/enclosure not physically measured; courtyard is candidate geometry only."
+  },
+  "xshut_carrier_pullups_added": false,
+  "a1_3v3_source_pin": "J1.1 power_out; J1.2 passive",
+  "existing_firmware": "Historical R3 remains unchanged and is incompatible with R4 XSHUT wiring.",
+  "source_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+    "CarrierDraft.kicad_sym": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "component_layout.json": "304bb7991b3f11296db84d21b50c5cbb927da55506ec6268e7206ae1a7ddf696",
+    "bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd"
+  },
+  "baseline_zip_sha256": "71ed8e59341a47dfc7d2f344f2cad1550e418a4f8261b325c5a4df66a07be73a",
+  "rule_severity_settings_unchanged_from_r3": true,
+  "project_serialization_normalizations": [
+    "board.design_settings.teardrop_parameters: td_enabled=false added for three entries",
+    "net_settings.net_colors: null -> {}",
+    "net_settings.netclass_assignments: null -> {}"
+  ]
+}

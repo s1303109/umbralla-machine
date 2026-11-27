@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": {
+    "conductor_CSV_has_exactly_430_tracks_and_57_vias": true,
+    "all_conductor_UUIDs_unique": true,
+    "no_segment_measured_against_own_net": true,
+    "all_segment_results_pass": true,
+    "net_CSV_has_exactly_34_functional_and_17_NC": true,
+    "all_native_PTH_endpoints_covered": true,
+    "netwise_conductor_counts_cover_all_segments": true,
+    "all_792_Gerber_features_join_expected_pad_net": true,
+    "all_source_hashes_still_match": true,
+    "all_51_net_names_present_in_readable_report": true,
+    "all_Markdown_local_links_resolve": true
+  }
+}

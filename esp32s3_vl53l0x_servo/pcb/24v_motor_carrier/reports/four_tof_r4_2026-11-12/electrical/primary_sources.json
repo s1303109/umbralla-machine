@@ -1,0 +1,12 @@
+[
+  {
+    "file": "st_vl53l0x_datasheet.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/vl53l0x.pdf",
+    "error": "The read operation timed out"
+  },
+  {
+    "file": "st_an4846.pdf",
+    "url": "https://www.st.com/resource/en/application_note/an4846-using-multiple-vl53l0x-in-a-single-design-stmicroelectronics.pdf",
+    "error": "The read operation timed out"
+  }
+]

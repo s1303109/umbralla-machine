@@ -1,0 +1,44 @@
+{
+  "status": "PASS_FRESH_ROUTING_AND_FACTORY_GEOMETRY_ONLY",
+  "created_utc": "2026-11-12T15:31:00.093850+00:00",
+  "checks": {
+    "native_copper_pass": true,
+    "geometry_thresholds_pass": true,
+    "factory_copper_pass": true,
+    "no_opens_or_shorts": true,
+    "source_PCB_hash_consistent": true,
+    "fresh_netlist_bound": true,
+    "entire_root_baseline_preserved_at_completion": true,
+    "all_120_pads_and_34_nets": true,
+    "all_180_drills": true
+  },
+  "current_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "archive_sha256": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2",
+  "fresh_native_netlist_sha256": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c",
+  "current_source_inputs_sha256": {
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "pcb/24v_motor_carrier/esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+    "pcb/24v_motor_carrier/design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "pcb/24v_motor_carrier/component_layout.json": "304bb7991b3f11296db84d21b50c5cbb927da55506ec6268e7206ae1a7ddf696",
+    "pcb/24v_motor_carrier/connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "pcb/24v_motor_carrier/wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd",
+    "pcb/24v_motor_carrier/bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "pcb/24v_motor_carrier/file_manifest.json": "ce5e9bc84da8b2066e05fef7820eb55cd242fbd70f411a0481cd7254a6817f78",
+    "pcb/24v_motor_carrier/fabrication/prototype_r4_2026-11-12_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2"
+  },
+  "actual_board_power_test": false,
+  "external_module_function_test": false,
+  "full_system_functionality_proven": false,
+  "standalone_ESP32_diagnostics_scope": "Separate root task; cannot validate this carrier or external loads",
+  "new_routing_defects_found": false,
+  "known_functional_blocker": "Preserved R3 firmware is incompatible with R4 XSHUT wiring; new-board diagnostics are not R4 production firmware",
+  "unverified_physical_conditions": [
+    "Actual new development-board pinout and dimensions",
+    "3V3 regulator current and temperature with four modules",
+    "I2C and XSHUT actual pullups, rails, rise time and cold/warm initialization",
+    "K1 reset-off and 3V3/5V input compatibility; Q2 physical pin order/K2 thresholds",
+    "24V1A supply versus reported 3A stall, unknown power socket/contact and flyback thermal ratings"
+  ],
+  "new_report_markdown_links_resolve": true
+}

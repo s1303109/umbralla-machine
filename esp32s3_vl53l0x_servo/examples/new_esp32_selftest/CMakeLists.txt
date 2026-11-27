@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+set(COMPONENTS main)
+set(PROJECT_VER "0.1.1")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(esp32s3_new_board_selftest)

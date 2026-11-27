@@ -1,0 +1,2 @@
+source /workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/bootloader/gdbinit/symbols
+source /workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/bootloader/gdbinit/connect

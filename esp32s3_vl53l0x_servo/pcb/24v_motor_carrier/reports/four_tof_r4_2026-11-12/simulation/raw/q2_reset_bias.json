@@ -1,0 +1,92 @@
+[
+  {
+    "bias_scenario": "floating",
+    "generic_BF": 60,
+    "settled_gpio2_v": 2.35156616e-07,
+    "settled_base_v": 2.35156616e-07,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.00139582e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "floating",
+    "generic_BF": 600,
+    "settled_gpio2_v": 2.35156616e-07,
+    "settled_base_v": 2.35156616e-07,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.00139582e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "weak_PD_45k",
+    "generic_BF": 60,
+    "settled_gpio2_v": 1.13176993e-07,
+    "settled_base_v": 1.16949559e-07,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.00139583e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "weak_PD_45k",
+    "generic_BF": 600,
+    "settled_gpio2_v": 1.13176993e-07,
+    "settled_base_v": 1.16949559e-07,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.00139583e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "weak_PU_45k",
+    "generic_BF": 60,
+    "settled_gpio2_v": 0.761244005,
+    "settled_base_v": 0.676618805,
+    "settled_K2_IN_v": 3.13074683,
+    "settled_collector_mA": 2.2669666100000003,
+    "minimum_K2_IN_after_5V_stabilizes_v": 3.13074683
+  },
+  {
+    "bias_scenario": "weak_PU_45k",
+    "generic_BF": 600,
+    "settled_gpio2_v": 0.788316761,
+    "settled_base_v": 0.704593986,
+    "settled_K2_IN_v": 0.11998678,
+    "settled_collector_mA": 5.91831391,
+    "minimum_K2_IN_after_5V_stabilizes_v": 0.11998678
+  },
+  {
+    "bias_scenario": "leak_source_1uA",
+    "generic_BF": 60,
+    "settled_gpio2_v": 0.0485002196,
+    "settled_base_v": 0.0470002196,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.0021685800000001e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "leak_source_1uA",
+    "generic_BF": 600,
+    "settled_gpio2_v": 0.0485002197,
+    "settled_base_v": 0.0470002197,
+    "settled_K2_IN_v": 4.99999999,
+    "settled_collector_mA": 1.0021686100000001e-08,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999997
+  },
+  {
+    "bias_scenario": "leak_source_5uA",
+    "generic_BF": 60,
+    "settled_gpio2_v": 0.242498141,
+    "settled_base_v": 0.234998141,
+    "settled_K2_IN_v": 4.99999991,
+    "settled_collector_mA": 1.0329814199999999e-07,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999989
+  },
+  {
+    "bias_scenario": "leak_source_5uA",
+    "generic_BF": 600,
+    "settled_gpio2_v": 0.242498203,
+    "settled_base_v": 0.234998203,
+    "settled_K2_IN_v": 4.99999991,
+    "settled_collector_mA": 1.03298367e-07,
+    "minimum_K2_IN_after_5V_stabilizes_v": 4.99999989
+  }
+]

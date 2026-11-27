@@ -1,0 +1,6 @@
+{
+  "operation": "full16MiB read at460800baud",
+  "timeout_seconds": 300,
+  "result": "reader timed out before complete file; no erase or writes performed",
+  "next_step": "chunked read at2000000baud"
+}

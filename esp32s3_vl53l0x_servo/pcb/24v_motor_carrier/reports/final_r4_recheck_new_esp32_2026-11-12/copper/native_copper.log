@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "pad": 240,
+    "track": 430,
+    "via": 114,
+    "zone": 8
+  },
+  "different_net_pairs_tested": 2550,
+  "minimum_clearance_mm": 0.22706264,
+  "violations_below_0p199mm": [],
+  "no_HC_copper_net": true
+}

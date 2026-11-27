@@ -1,9 +1,9 @@
 {
-  "revision": "R3",
-  "status": "R3_BARE_PCB_PROTOTYPE_READY_BREADBOARD_INPUTS_AND_LCD_CONFIRMED",
-  "scope": "Current R3 inputs, manufacturing and evidence; older R2 and 3D files are historical snapshots.",
+  "revision": "R4",
+  "status": "R4_BARE_PCB_PROTOTYPE_OFFLINE_CHECKS_COMPLETE_FIRMWARE_PENDING",
+  "scope": "Four ToF PCB with no HC-SR04; firmware intentionally unchanged and incompatible with R4. Historical R2/R3 files and images are not R4 deliverables.",
   "files_sha256": {
-    "CarrierDraft.kicad_sym": "aa926ab2102f623ad10b8b379aa0c7b45b585e228ca72212d0f9e131c00134b7",
+    "CarrierDraft.kicad_sym": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
     "CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
     "CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
     "CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
@@ -20,54 +20,50 @@
     "CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
     "CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
     "CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0",
-    "README.md": "1f9698bbcabacdf7d802f6194769fbde7fc4a1f7131fd55b8fd7c182ee76959f",
-    "bom.csv": "ea4b876856e1be562e01137f28038b88473aa877a554e00083f0fcfed89e9c48",
-    "component_layout.json": "0cafacb19f08f8c299b3c7b9d45658560107f66b338f6cf14e0a6b8dc8b7d35b",
-    "connector_pinout.csv": "6a3b8b0c20246e9b1f2297d79e9ecb98eb19aab6d3847be3adb498185b8a899a",
-    "design_contract.json": "33ff918ea4a2d9ae721552c3c044bace4e15a67295846d10af888d758476696c",
-    "esp32s3_24v_carrier.kicad_pcb": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+    "README.md": "864354fa9b9fd6b5e63ac15ca8ac3f9f091dd426c90d253cd60e570d6cdc590a",
+    "bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "component_layout.json": "304bb7991b3f11296db84d21b50c5cbb927da55506ec6268e7206ae1a7ddf696",
+    "connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "contract_review.md": "cf0204d68c61cc435a762e542d095f123f9a3335760e1497c8650ff1cd7b7f68",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
     "esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
-    "esp32s3_24v_carrier.kicad_sch": "8bda1568a840e13f73f3c9c00f049af1ddab1a422ba285bb2536714320f8f489",
-    "reports/expansion_r3_2026-10-31/README.md": "af431dd42afda11ef4645372386e9a3a9ccc9faebe2d4078ca528dd089dfa767",
-    "reports/expansion_r3_2026-10-31/final_acceptance.json": "cf3883a2bd4d970401779d3bd4460ee9108783bae708d246cc12752bac575eba",
-    "reports/expansion_r3_2026-10-31/first_powerup_checklist.md": "4c671d7655b03689c8092fea2e90db1fce68855196364aec2061938244b36b5a",
-    "reports/expansion_r3_2026-10-31/mechanical/README.md": "50310785a6890a2fb7359171479c0514f305065ebddd833d8b7fa74cd66da5de",
-    "reports/expansion_r3_2026-10-31/simulation/README.md": "eae4ed21dc35342709f5775d0bb5fa337b7fbe38f9f5fcdcffe47e4c85f80586",
-    "scripts/verify_r3_release.py": "885b10a06bf380294839c82ea5d1a1196afb8e1115850b3c129fb8369bba32f0",
-    "visualization3d/gallery.html": "9ea1d34c1a801a8e8a63f9c02fbf293233c14e1ff89f05f4b4bba0a0d2cb0dc2",
-    "wiring_matrix.csv": "9646def6fdc0c8cfe94ce4995da824eea6f9c92228a1de59539b85a2d3769b9f"
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "fabrication/prototype_r4_2026-11-12_final/reports/release_audit.json": "ff4730147899d5c125d88a728b9b26316816270b36925f4b74ea514b08219a96",
+    "fp-lib-table": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+    "reports/four_tof_r4_2026-11-12/README.md": "431de1ae286ea1122262f9ac71d7879bae6f2a041aa902928ca7f25846605cf7",
+    "reports/four_tof_r4_2026-11-12/cad/native_cad_validation.json": "04dc00e60efb353835c3c546ee3f2f14d4a271e5e206199db3368592a162063a",
+    "reports/four_tof_r4_2026-11-12/electrical/pin_audit.json": "b5753de137f14b5042f300d01ad12e10bbad09872b69b23ecf6ef83154333441",
+    "reports/four_tof_r4_2026-11-12/first_powerup_checklist.md": "ee9aafc97dda8bd215801a00bccf85caf63a82ed7e56455089ba9bfe0bf850d1",
+    "reports/four_tof_r4_2026-11-12/independent/factory_copper_check.json": "b9a9446ae51faaa636d885c2f36011e728d2e5afd3ee4d0a7df55f669f7911cd",
+    "reports/four_tof_r4_2026-11-12/mechanical/mechanical_audit.json": "38129333e89e5fd3e83ed964bca2b13979357b8cc9efb19fba9f1e46ac02f169",
+    "reports/four_tof_r4_2026-11-12/simulation/results.json": "91c61c8094c0d6b2db0f5669a04dfac6d5798be111cef3887a29ce6e21d51116",
+    "reports/four_tof_r4_2026-11-12/verify_evidence.py": "6971f799fcf6713705c5d31cc1d46c487798e25762c2faa235d857cfa3f1f89e",
+    "routing_spec.json": "0fb6c82278a7668578c650b4bc04f953d5f331da9465ab7e96134adf81a06f3f",
+    "scripts/prepare_four_tof_r4.py": "7055528e4ffc7911294ddf44bebef9a9f5addc02d709c17318f5782e8ba75e02",
+    "sym-lib-table": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+    "wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd"
   },
   "project_files_sha256": {
-    "main/main.c": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
-    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
-    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+    "CMakeLists.txt": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+    "main/CMakeLists.txt": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
     "main/dht11_decode.c": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
     "main/dht11_decode.h": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
-    "main/CMakeLists.txt": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+    "main/expansion_sensors.c": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+    "main/expansion_sensors.h": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
     "main/lcd_display.c": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
     "main/lcd_display.h": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
-    "CMakeLists.txt": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+    "main/lcd_probe.c": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb",
+    "main/main.c": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
     "sdkconfig": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
-    "sdkconfig.defaults": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf",
-    "build/esp32s3_vl53l0x_servo.bin": "a398cd8993591b0eb5cfbbe8c102a2959e47393acabb1fc0c79ec1745d574cb9",
-    "build/esp32s3_vl53l0x_servo.elf": "2723c7bf90a46921882ba7ef4fa0f57135e3fd6f7d5df5aacffff89c98ece3ce",
-    "build/partition_table/partition-table.bin": "d55f770ce72c56f7766b761b56fd8783349e9620de179646fc9d1cdf8f5e7280",
-    "build/bootloader/bootloader.bin": "2781368a1bbe51e43aeb606ba0e7b45020ed303aa94cd15751cd88903227832c"
-  },
-  "project_documents_sha256": {
-    "docs/wiring/expansion_breadboard/README.md": "76168edc79292e478eb917a8ce84de3508e802c2160b4961fc4aa4a4f88ff697",
-    "examples/expansion_breadboard/hardware_tests_README.md": "a739a43b10278a50541373a2a118b12611d79528e974426fd77088de6ddb420d"
+    "sdkconfig.defaults": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf"
   },
   "manufacturing_archive": {
-    "archive": "fabrication/prototype_r3_2026-10-31_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
-    "sha256": "1ff28e6a22b1b49a8b7753f4cbb53d0f3d8db0df7ebf2a5d9425397c80059663",
-    "bytes": 92931,
-    "gerber_layers": 7,
-    "drill_counts": {
-      "plated": 179,
-      "nonplated": 3,
-      "total": 182
-    },
+    "archive": "fabrication/prototype_r4_2026-11-12_final/ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+    "file": "ESP32S3_CARRIER_PROTOTYPE_FAB.zip",
+    "bytes": 90887,
+    "sha256": "aed72f337e115b2876c526766fd26c9bf325e305f791ee82a44668c438d561b2",
+    "crc_check": "passed",
     "board": {
       "size_mm": [
         91.44,
@@ -76,10 +72,14 @@
       "layers": 2,
       "thickness_mm": 1.6
     },
-    "CRC": "passed"
+    "drill_counts": {
+      "plated": 177,
+      "nonplated": 3,
+      "total": 180
+    }
   },
-  "actual_breadboard_inputs_tested": true,
-  "lcd_recovery_confirmed_by_user": true,
   "physical_new_pcb_fabricated_or_powered": false,
-  "physical_load_tested": false
+  "physical_load_tested": false,
+  "firmware_modified_built_or_flashed": false,
+  "current_firmware_R4_compatible": false
 }

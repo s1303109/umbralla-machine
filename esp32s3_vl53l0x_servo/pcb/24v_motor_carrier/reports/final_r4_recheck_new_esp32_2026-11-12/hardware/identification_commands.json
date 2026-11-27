@@ -1,0 +1,36 @@
+[
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "460800",
+      "--after",
+      "no_reset",
+      "get_security_info"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+      "-m",
+      "esptool",
+      "--chip",
+      "esp32s3",
+      "--port",
+      "/dev/ttyACM0",
+      "--baud",
+      "460800",
+      "--after",
+      "no_reset",
+      "flash_id"
+    ],
+    "returncode": 0
+  }
+]

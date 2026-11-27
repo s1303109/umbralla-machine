@@ -1,0 +1,27 @@
+{
+  "source_files_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+    "CarrierDraft.kicad_sym": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "component_layout.json": "304bb7991b3f11296db84d21b50c5cbb927da55506ec6268e7206ae1a7ddf696",
+    "bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd"
+  },
+  "frozen_source_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "esp32s3_24v_carrier.kicad_pro": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+    "CarrierDraft.kicad_sym": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "component_layout.json": "304bb7991b3f11296db84d21b50c5cbb927da55506ec6268e7206ae1a7ddf696",
+    "bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd"
+  },
+  "all_equal": true,
+  "changed": [],
+  "scope": "Current R4 CAD and connector contract against prior frozen native release"
+}

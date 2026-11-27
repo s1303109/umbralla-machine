@@ -1,0 +1,182 @@
+{
+  "frozen_utc": "2026-11-12T15:59:19.812203+00:00",
+  "files": {
+    "README.md": {
+      "sha256": "1e9cd3cc56b5b21ac334128d2b9b6ce973edb2ecc69cdeb10ee6cf62233ced8c",
+      "bytes": 1236
+    },
+    "comparison.json": {
+      "sha256": "b5fd4ca5448a4f77ebf3bceeb2296d613bf14f4f84b070e30d978346d772bc6a",
+      "bytes": 1278
+    },
+    "current_project_after.kicad_pro": {
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+      "bytes": 16432
+    },
+    "current_project_before.kicad_pro": {
+      "sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+      "bytes": 16432
+    },
+    "frozen_export_project.kicad_pro": {
+      "sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+      "bytes": 16521
+    },
+    "kicad-cli": {
+      "sha256": "c3733bdef23e1c0562f382ec7b016a813fa9b63a9be721f28563ab8904d8ce3d",
+      "bytes": 298
+    },
+    "kicad_config/10.0/3d_viewer.json": {
+      "sha256": "7c95b3fdd72f837a3cc49248249c40bc24c07b75bafe02d0d091a0864746b6a9",
+      "bytes": 9269
+    },
+    "kicad_config/10.0/cvpcb.json": {
+      "sha256": "3a24bbacab369da74efdaff851be8869d8ca2e5e4ca28304f9eb57041bdad759",
+      "bytes": 8409
+    },
+    "kicad_config/10.0/eeschema.json": {
+      "sha256": "ad360fd6896e8d8f65059a2aaff40139e8c37f5f758954d3b94be9033fb114fb",
+      "bytes": 12148
+    },
+    "kicad_config/10.0/fpedit.json": {
+      "sha256": "4d824ab97688dcfc144494386c6991dc0a31f324228d6a85cea279a474f51bb0",
+      "bytes": 7196
+    },
+    "kicad_config/10.0/kicad.json": {
+      "sha256": "20c9db1c1f2caacc9f2fb9bf25909f0e50dcb86f5fbda21233168c0d751bc650",
+      "bytes": 5767
+    },
+    "kicad_config/10.0/kicad_common.json": {
+      "sha256": "a438fe4a6f6473ce33c92f729e818683339fc3681ef3bcc7ca65343542df5785",
+      "bytes": 2745
+    },
+    "kicad_config/10.0/pcbnew.json": {
+      "sha256": "412c1fe43f0db375147a9d25f5c7da6768ae054d94300cef57c9349bd3374e7a",
+      "bytes": 13751
+    },
+    "kicad_config/10.0/symbol_editor.json": {
+      "sha256": "9b42635c84a17cb400a5ff58be7e9376289054294c8ab6b9d92257af7f87a8aa",
+      "bytes": 4247
+    },
+    "result.json": {
+      "sha256": "76ba9ae91973bd0d6da62cff1a5c3d87c1b46570e8fe9f2b8e3a8135bbaa5155",
+      "bytes": 4520
+    },
+    "run_strict.py": {
+      "sha256": "2c8d78e40bfb1102bf087340115c25ba46e8da62eafc1bd24543b21f3f072969",
+      "bytes": 3852
+    },
+    "strict_all_ignored_enabled/drc.json": {
+      "sha256": "311e282aaad2e9fb246452fd2945ed77f24d73868a0c846dd32f35f82ebc44ed",
+      "bytes": 399
+    },
+    "strict_all_ignored_enabled/drc.log": {
+      "sha256": "d519a3f26759c5d427c4c4964851ecc3860302e2c0fd2361764a4c41fb0e51f7",
+      "bytes": 264
+    },
+    "strict_all_ignored_enabled/erc.json": {
+      "sha256": "e78da2e64d549210a6305180806a8848a65be33ac2d361e7c39e540bda4dd7b7",
+      "bytes": 483
+    },
+    "strict_all_ignored_enabled/erc.log": {
+      "sha256": "9a15b568c32880f8a53f369852a709207edff3959c22674a6d3504ad0ef04630",
+      "bytes": 206
+    },
+    "strict_all_ignored_enabled/result.json": {
+      "sha256": "2078cd50fe1aa7cef64a16ad43265c70c5fa1ea41fd36bedfd3af71fef099a06",
+      "bytes": 4934
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.kicad_sym": {
+      "sha256": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
+      "bytes": 58723
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": {
+      "sha256": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
+      "bytes": 1111
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": {
+      "sha256": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+      "bytes": 2606
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": {
+      "sha256": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+      "bytes": 1006
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": {
+      "sha256": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+      "bytes": 1103
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": {
+      "sha256": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+      "bytes": 1216
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": {
+      "sha256": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+      "bytes": 1469
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": {
+      "sha256": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+      "bytes": 892
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": {
+      "sha256": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+      "bytes": 1268
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": {
+      "sha256": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd",
+      "bytes": 980
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": {
+      "sha256": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445",
+      "bytes": 1035
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": {
+      "sha256": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d",
+      "bytes": 1143
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": {
+      "sha256": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+      "bytes": 1152
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": {
+      "sha256": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+      "bytes": 1520
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": {
+      "sha256": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+      "bytes": 1006
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": {
+      "sha256": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+      "bytes": 1120
+    },
+    "strict_all_ignored_enabled/source_snapshot/CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": {
+      "sha256": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0",
+      "bytes": 7541
+    },
+    "strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_pcb": {
+      "sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+      "bytes": 343242
+    },
+    "strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_prl": {
+      "sha256": "d4f1402b01aba1b3dfd6ffd8039456f5010ce7d2027bb57c403cb3671ef0f5a9",
+      "bytes": 2306
+    },
+    "strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_pro": {
+      "sha256": "eccd6dc029e0f98f9bb964995f598428f0435a69f969a7f333be4147dcafc75c",
+      "bytes": 16427
+    },
+    "strict_all_ignored_enabled/source_snapshot/esp32s3_24v_carrier.kicad_sch": {
+      "sha256": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+      "bytes": 139406
+    },
+    "strict_all_ignored_enabled/source_snapshot/fp-lib-table": {
+      "sha256": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+      "bytes": 161
+    },
+    "strict_all_ignored_enabled/source_snapshot/sym-lib-table": {
+      "sha256": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+      "bytes": 165
+    }
+  },
+  "scope": "Project serialization recheck only; no original source rewrite."
+}

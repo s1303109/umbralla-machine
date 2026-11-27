@@ -1,0 +1,26 @@
+[
+  {
+    "file": "VL53L0X_datasheet.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/vl53l0x.pdf",
+    "downloaded": false,
+    "error": "The read operation timed out"
+  },
+  {
+    "file": "AN4846_multi_tof.pdf",
+    "url": "https://www.st.com/resource/en/application_note/an4846-using-multiple-vl53l0x-in-a-single-design-stmicroelectronics.pdf",
+    "downloaded": false,
+    "error": "The read operation timed out"
+  },
+  {
+    "file": "UM10204_i2c.pdf",
+    "url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "downloaded": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "ESP32S3_datasheet.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+    "downloaded": true,
+    "sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+  }
+]

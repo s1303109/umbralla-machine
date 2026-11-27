@@ -1,0 +1,1 @@
+PASS R4 control policy: 657 assertions; all-four validity, strict100mm, three real cycles, immediate invalidation, 500ms staleness, transient fault latching, skipped cycles, counter/time wrap and critical-failure inhibit

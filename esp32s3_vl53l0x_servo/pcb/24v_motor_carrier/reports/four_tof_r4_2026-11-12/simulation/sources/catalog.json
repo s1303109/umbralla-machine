@@ -1,0 +1,42 @@
+{
+  "retrieved_or_reused_utc_date": "2026-11-12",
+  "web_tool_status": "Search tool HTTP500. Direct official sources/cached primary documents used. No vendor-matched SPICE models available.",
+  "sources": [
+    {
+      "file": "VL53L0X_datasheet.pdf",
+      "url": "https://www.st.com/resource/en/datasheet/vl53l0x.pdf",
+      "provenance": "ST DocID029104 Rev2 primary document; unchanged local cached PDF from Pololu mirror https://www.pololu.com/file/0J1187/vl53l0x.pdf; direct ST request timed out.",
+      "relevant_sections": "pp8,16,18,22-24",
+      "sha256": "442686690c305410c3aef18399038ba2e1233d691a1554714fbf6073d2bbc3fe"
+    },
+    {
+      "file": "AN4846_multi_tof.pdf",
+      "url": "https://www.st.com/resource/en/application_note/an4846-using-multiple-vl53l0x-in-a-single-design-stmicroelectronics.pdf",
+      "provenance": "ST DocID029133 Rev1 primary application note; existing cached distributor-hosted copy. Direct ST request timed out.",
+      "relevant_sections": "pp3-5",
+      "sha256": "5283f88de9cecd3cd43ad78d83a64899c7d882bcdfc128f78f88a7339ad5b765"
+    },
+    {
+      "file": "UM10204_i2c.pdf",
+      "url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+      "provenance": "NXP Rev7.0 2021-10-01 primary document copied from 2026-11-01 verified official download; current request HTTP404.",
+      "relevant_sections": "Tables10/11 and pull-up calculation section7.1",
+      "sha256": "dc91f00f65584e06ef36e26c93bf9d91a95fb3c8a1830a9223e53caf678b36af"
+    },
+    {
+      "file": "ESP32S3_datasheet.pdf",
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "provenance": "Official direct download this session; pdftotext reported some missing font mappings.",
+      "relevant_sections": "Electrical specifications; no use for an unknown dev-board LDO rating",
+      "sha256": "2d5a7cb7fd559d8d972bd88db32669c0196d23f22d7afaafb0f63d099b589a3f"
+    }
+  ],
+  "facts_and_model_boundaries": [
+    "ST 8-bit write address 0x52 is 7-bit 0x29; address model uses 7-bit notation throughout.",
+    "ST bare sensor AVDD 2.6..3.5 V, typical2.8 V; I/O absolute maximum3.6 V is not a normal operating target.",
+    "ST Table7 footnotes: XSHUT high only with AVDD on; 2V8-mode I/O high levels equalAVDD; silicon I/O failsafe and no diode toAVDD. A generic sensor clamp is intentionally NOT simulated.",
+    "ST bare sensor typical active current19 mA and peak40 mA do not determine the purchased breakout module VIN current or the unknown dev-board LDO capacity.",
+    "ST recommended XSHUT pullup10k and bare-sensor tBOOT1.2ms maximum are references; actual module rail delay not known.",
+    "NXP 30-70% rise time300ns at400kHz,1000ns at100kHz; 3mA/0.4V comparison is a model envelope, not measured driver behavior."
+  ]
+}

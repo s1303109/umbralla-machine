@@ -1,0 +1,12 @@
+{
+  "status": "PASS_ALL_NATIVE_CONDUCTORS_AND_51_NETS_CAD_ONLY",
+  "native_tracks": 430,
+  "native_vias": 57,
+  "unique_conductor_UUIDs": 487,
+  "plated_pads": 120,
+  "functional_nets": 34,
+  "intentional_NC": 17,
+  "tagged_Gerber_features_checked": 792,
+  "minimum_conductor_different_net_gap_mm": 0.22706264,
+  "physical_PCB_energized": false
+}

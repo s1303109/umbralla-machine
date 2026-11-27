@@ -50,8 +50,8 @@
         "J1.2": "3V3",
         "J1.3": null,
         "J1.4": "LCD_RST",
-        "J1.5": "HC_TRIG",
-        "J1.6": "HC_ECHO_DIV",
+        "J1.5": "TOF3_XSHUT",
+        "J1.6": "TOF4_XSHUT",
         "J1.7": "K1_IN_H",
         "J1.8": "LCD_D2",
         "J1.9": "LCD_D3",
@@ -215,22 +215,6 @@
       "kind": "ToF2 VIN selection jumper",
       "value": "ToF2 VIN selection jumper"
     },
-    "J5": {
-      "position_mm": [
-        155.254,
-        68.735
-      ],
-      "rotation": 0.0,
-      "footprint": "CarrierDraft:Header_1x4_P2.54",
-      "pins": {
-        "1": "+5V_ESP",
-        "2": "HC_TRIG",
-        "3": "HC_ECHO_5V",
-        "4": "GND"
-      },
-      "kind": "HC-SR04 four-wire cable header",
-      "value": "HC-SR04 four-wire cable header"
-    },
     "J6": {
       "position_mm": [
         94.294,
@@ -346,34 +330,6 @@
       "kind": "resistor",
       "value": "4.7k"
     },
-    "R4": {
-      "position_mm": [
-        170.494,
-        75.085
-      ],
-      "rotation": 180.0,
-      "footprint": "CarrierDraft:R_Axial_P7.62",
-      "pins": {
-        "1": "HC_ECHO_5V",
-        "2": "HC_ECHO_DIV"
-      },
-      "kind": "resistor",
-      "value": "10k"
-    },
-    "R5": {
-      "position_mm": [
-        160.334,
-        75.085
-      ],
-      "rotation": 180.0,
-      "footprint": "CarrierDraft:R_Axial_P7.62",
-      "pins": {
-        "1": "HC_ECHO_DIV",
-        "2": "GND"
-      },
-      "kind": "resistor",
-      "value": "15k"
-    },
     "D1": {
       "position_mm": [
         101.914,
@@ -428,15 +384,15 @@
       ],
       "rotation": 0.0,
       "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
-      "value": "TOF3 FUTURE / NOT WITH HC",
-      "kind": "Future ToF3 external female socket; HC mutually exclusive",
+      "value": "TOF3 EXT 3V3",
+      "kind": "ToF3 external 3V3 female socket",
       "pins": {
         "1": "3V3",
         "2": "GND",
         "3": "TOF1_SCL",
         "4": "TOF1_SDA",
         "5": null,
-        "6": "HC_TRIG"
+        "6": "TOF3_XSHUT"
       }
     },
     "J11": {
@@ -467,6 +423,24 @@
         "1": "3V3",
         "2": "DHT11_DAT",
         "3": "GND"
+      }
+    },
+    "J13": {
+      "position_mm": [
+        155.254,
+        68.735
+      ],
+      "rotation": 0.0,
+      "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
+      "value": "TOF4 EXT 3V3",
+      "kind": "ToF4 external 3V3 female socket",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "TOF2_SCL",
+        "4": "TOF2_SDA",
+        "5": null,
+        "6": "TOF4_XSHUT"
       }
     }
   },
@@ -552,6 +526,6 @@
       ]
     }
   ],
-  "source_pcb_sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
-  "revision": "R3"
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "revision": "R4"
 }

@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-11-12T15:41:14.042968+00:00",
+  "only_one_ESP32_connected": true,
+  "configuration": "new ESP32 USB only, no other components connected",
+  "firmware_requested": "Subsequently authorized isolated R4 four-ToF controller compilation and flashing to ONLY the new ESP32 after line-by-line review",
+  "new_board_same_model_as_original": true,
+  "headers_confirmed_by_user": "22 pins each side, 44 total",
+  "header_row_spacing_measured_this_turn": false,
+  "permission": "User explicitly requested backing up/erasing existing new-board Flash contents then writing standalone diagnostics, and subsequently authorized R4 controller compilation and flashing after line-by-line audit. Do not flash the original working ESP32.",
+  "updated_utc": "2026-11-12T16:32:44.566542+00:00",
+  "original_working_ESP32_must_be_preserved": true,
+  "legacy_firmware_sources_must_be_preserved": true,
+  "authorization_history": [
+    {
+      "stage": "standalone_selftest",
+      "selection": "Self-test new board first, then decide production firmware",
+      "result": "COMPLETED_TWO_BOOTS_EACH_11_PASS_0_FAIL"
+    },
+    {
+      "stage": "r4_controller",
+      "selection": "After line-by-line review compile and flash R4 controller to the new ESP32",
+      "build_status": "COMPLETED",
+      "flash_status": "COMPLETED_AND_VERIFIED",
+      "runtime_status": "PASS_BARE_ESP32_MISSING_PERIPHERALS_ONLY"
+    }
+  ],
+  "r4_control_policy": {
+    "all_four_sensors_must_be_valid": true,
+    "all_four_threshold_mm": 100,
+    "comparison": "distance_mm > 0 && distance_mm < 100",
+    "required_complete_fresh_cycles": 3,
+    "outputs": "both relays GPIO7 and GPIO2",
+    "any_invalid_or_outside_threshold": "both OFF; clear start qualification",
+    "sample_age_greater_than_500_ms": "both OFF; independent supervisor",
+    "DHT11_and_water": "diagnostics only"
+  },
+  "r4_connected_peripherals_tested": false
+}

@@ -1,0 +1,51 @@
+{
+  "frozen_utc": "2026-11-12T14:40:15.677003+00:00",
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "scope": "Only this report directory is covered; no CAD or firmware edits by this audit.",
+  "files": {
+    "README.md": {
+      "sha256": "abcba5df88fbc2811476315b3d8f53f72a86c5acbcb5bdba146b0ea0d334367b",
+      "bytes": 2488
+    },
+    "audit_mechanical.py": {
+      "sha256": "ebe7a82891f630c35757a8e097e864b10f990ddc448e549ea7d01e6fbf4a6ba0",
+      "bytes": 17458
+    },
+    "baseline_readonly.kicad_pcb": {
+      "sha256": "c90cee3a39f52ff74dbb1e4b639ddb88e017eac410baf414c19773d6ffb56079",
+      "bytes": 348953
+    },
+    "component_holes_r4.csv": {
+      "sha256": "2b1b2da5c92969bc6ab3a8d9105a44153887f8e8b62d6fe5443c79e8f8cf9737",
+      "bytes": 6269
+    },
+    "dimension_check_r4_1to1.pdf": {
+      "sha256": "ded1fd4aaf74105c96fbd2474095148ad221be2a1d9073c888f03ffa5ddaea13",
+      "bytes": 30777
+    },
+    "dimension_check_r4_1to1.png": {
+      "sha256": "661ff947b102e920eefba70ed5f7caa7d4b5a5c1d63ebc3cead7457058624d4a",
+      "bytes": 253009
+    },
+    "dimension_check_r4_1to1.svg": {
+      "sha256": "8a65841c53c720890daf6313abb77decf6148917960eb9445bdc7ba96db4de47",
+      "bytes": 38443
+    },
+    "mechanical_audit.json": {
+      "sha256": "38129333e89e5fd3e83ed964bca2b13979357b8cc9efb19fba9f1e46ac02f169",
+      "bytes": 73620
+    },
+    "pcb_front_r4.png": {
+      "sha256": "989c9fb12b620e30818995614e07087e637783095cf5c7e7b8e1ce53f26a8d8a",
+      "bytes": 187830
+    },
+    "pcb_front_r4.svg": {
+      "sha256": "0095c0f13dd507600104714184d110cd9d1d2d645e4fd4beecdee84f8ff886e9",
+      "bytes": 32496
+    },
+    "run.log": {
+      "sha256": "934fecce7594b5460e1618a8ad40f64c22b8f841824987c38cce61f52555b19b",
+      "bytes": 4389
+    }
+  }
+}

@@ -1,0 +1,52 @@
+R4 assembly-level DC model off; all load values below are assumptions unless marked schematic
+* XML SHA-256 b1e3e65ecc6907496b1c73f4c21ed2b5e8a212ae0e759e60d49305c15d85e92d
+* Controlled scenario = static GPIO states and contact closure, no relay coil/armature dynamics.
+.option reltol=1e-8 abstol=1e-11 vntol=1e-8
+V5 v5ref 0 5
+Vs5 v5ref v5out 0
+Rs5 v5out n5v_in 0.05
+Rjp1 n5v_in n5v_esp 0.02
+Rjp2 n3v3 tof1_vin 0.02
+Rjp3 n3v3 tof2_vin 0.02
+* JP2/JP3 pin 3 unbridged; external dual output only; USB disconnected.
+V3ref v3ref 0 3.3
+Vs3 v3ref v3out 0
+Rldo v3out n3v3 0.2
+F_ldo_draw n5v_esp 0 Vs3 1
+Resp n3v3 0 22
+Rdht n3v3 0 1650
+Rwater n3v3 0 330
+Rlcd n5v_esp 0 50
+Rtof3 tof1_vin 0 82.5
+Rtof4 tof2_vin 0 82.5
+Rtof12 n3v3 0 82.5
+Rtof13 n3v3 0 82.5
+Rg2drive 0 gpio2_k2_drive 20
+Rg7drive 0 k1_in_h 20
+Rk1logic k1_in_h 0 10k
+Rk1power n5v_in 0 2500.000000000
+Rk2power n5v_esp 0 2500.000000000
+Rk2input n5v_esp k2_in_l 1k
+R1 gpio2_k2_drive q2_base 1.5k
+R2 q2_base 0 47k
+R3 n5v_in k2_in_l 4.7k
+Q2 k2_in_l q2_base 0 NGEN
+.model NGEN NPN(Is=1e-14 Bf=100 Br=2 Vaf=80)
+D1 0 motor_sw24 DGEN
+.model DGEN D(Is=10n N=1.8 Rs=0.05)
+V24src v24ref 0 24
+Vs24 v24ref n24v 0
+Rcontact n24v motor_sw24 1e9
+VsMotor motor_sw24 motor_winding 0
+Rarm motor_winding emf 8
+Vemf emf 0 0
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+op
+wrdata ../results/off.dat v(n5v_in) v(n5v_esp) v(n3v3) v(tof1_vin) v(tof2_vin) v(n24v) v(motor_sw24) v(k1_in_h) v(gpio2_k2_drive) v(q2_base) v(k2_in_l) i(vs5) i(vs3) i(vs24) i(vsmotor)
+quit
+.endc
+.end

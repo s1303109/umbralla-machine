@@ -1,0 +1,155 @@
+load:0x403c8700,len:0xd24
+þESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+I (29) boot: ESP-IDF v5.5.1 2nd stage bootloader
+I (30) boot: compile time Nov 12 2026 15:45:47
+I (30) boot: Multicore bootloader
+I (30) boot: chip revision: v0.2
+I (33) boot: efuse block revision: v1.3
+I (36) boot.esp32s3: Boot SPI Speed : 40MHz
+I (40) boot.esp32s3: SPI Mode       : DIO
+I (44) boot.esp32s3: SPI Flash Size : 16MB
+I (48) boot: Enabling RNG early entropy source...
+I (52) boot: Partition Table:
+I (55) boot: ## Label            Usage          Type ST Offset   Length
+I (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (68) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (74) boot:  2 factory          factory app      00 00 00010000 00100000
+I (81) boot: End of partition table
+I (84) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=09d48h ( 40264) map
+I (101) esp_image: segment 1: paddr=00019d70 vaddr=3fc93f00 size=0304ch ( 12364) load
+I (105) esp_image: segment 2: paddr=0001cdc4 vaddr=40374000 size=03254h ( 12884) load
+I (110) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1bed4h (114388) map
+I (142) esp_image: segment 4: paddr=0003befc vaddr=40377254 size=0cc18h ( 52248) load
+I (157) esp_image: segment 5: paddr=00048b1c vaddr=50000000 size=00020h (    32) load
+I (164) boot: Loaded app from partition at offset 0x10000
+I (164) boot: Disabling RNG early entropy source...
+I (175) octal_psram: vendor id    : 0x0d (AP)
+I (176) octal_psram: dev id       : 0x02 (generation 3)
+I (176) octal_psram: density      : 0x03 (64 Mbit)
+I (178) octal_psram: good-die     : 0x01 (Pass)
+I (182) octal_psram: Latency      : 0x01 (Fixed)
+I (186) octal_psram: VCC          : 0x01 (3V)
+I (190) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (195) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (200) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (205) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (210) octal_psram: DriveStrength: 0x00 (1/1)
+I (215) MSPI Timing: PSRAM timing tuning index: 5
+I (219) esp_psram: Found 8MB PSRAM device
+I (222) esp_psram: Speed: 80MHz
+I (225) cpu_start: Multicore app
+I (661) esp_psram: SPI SRAM memory test OK
+I (670) cpu_start: Pro cpu start user code
+I (670) cpu_start: cpu freq: 160000000 Hz
+I (670) app_init: Application information:
+I (670) app_init: Project name:     esp32s3_new_board_selftest
+I (676) app_init: App version:      0.1.1
+I (680) app_init: Compile time:     Nov 12 2026 15:45:42
+I (685) app_init: ELF file SHA256:  65a1c71e8...
+I (689) app_init: ESP-IDF:          v5.5.1
+I (693) efuse_init: Min chip rev:     v0.0
+I (697) efuse_init: Max chip rev:     v0.99 
+I (701) efuse_init: Chip rev:         v0.2
+I (705) heap_init: Initializing. RAM available for dynamic allocation:
+I (711) heap_init: At 3FC97878 len 00051E98 (327 KiB): RAM
+I (716) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (721) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (726) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (732) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (739) spi_flash: detected chip: gd
+I (741) spi_flash: flash io: dio
+I (745) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (751) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (758) main_task: Started on CPU0
+I (768) main_task: Calling app_main()
+I (768) NEW_BOARD_SELFTEST: GPIO policy: relays2/7=LOW, XSHUT5/6/10=OD_LOW; external voltages/pins NOT measured
+I (2278) NEW_BOARD_SELFTEST: SELFTEST BEGIN standalone_board_only no_external_modules no_flash_writes
+I (2278) NEW_BOARD_SELFTEST: SELFTEST PASS GPIO_SAFE_CONFIGURATION_API_ONLY
+I (2278) NEW_BOARD_SELFTEST: APP project=esp32s3_new_board_selftest version=0.1.1 IDF=v5.5.1 built=Nov 12 2026 15:45:42
+I (2288) NEW_BOARD_SELFTEST: CHIP model=9 cores=2 revision=2 features=0x00000012 reset_reason=1
+I (2298) NEW_BOARD_SELFTEST: SELFTEST PASS ESP32_S3_TWO_CORES
+I (2298) NEW_BOARD_SELFTEST: FLASH id=0xc84018 logical=16777216 physical=16777216 id_status=ESP_OK logical_status=ESP_OK physical_status=ESP_OK
+I (2318) NEW_BOARD_SELFTEST: SELFTEST PASS FLASH_ID_AND_16M_SIZE
+I (2318) NEW_BOARD_SELFTEST: PARTITION nvs addr=0x00009000 size=0x00006000
+I (2328) NEW_BOARD_SELFTEST: PARTITION phy_init addr=0x0000f000 size=0x00001000
+I (2338) NEW_BOARD_SELFTEST: PARTITION factory addr=0x00010000 size=0x00100000
+I (2338) NEW_BOARD_SELFTEST: SELFTEST PASS PARTITION_BOUNDS_AND_NO_OVERLAP
+I (2378) NEW_BOARD_SELFTEST: RUNNING_APP image_sha256=1865197609a2cd367270c6e489e256422782d77f3a8f7618aa6bc3de6eb14d3f status=ESP_OK
+I (2378) NEW_BOARD_SELFTEST: SELFTEST PASS RUNNING_APP_SHA256_VERIFIED
+I (2388) NEW_BOARD_SELFTEST: FLASH_READ offset=0x00000000 bytes=4096 crc32=0x60222de8 status=ESP_OK
+I (2408) NEW_BOARD_SELFTEST: FLASH_READ offset=0x00008000 bytes=4096 crc32=0x81d18235 status=ESP_OK
+I (2418) NEW_BOARD_SELFTEST: FLASH_READ offset=0x00010000 bytes=4096 crc32=0x78b2a90d status=ESP_OK
+I (2428) NEW_BOARD_SELFTEST: FLASH_READ offset=0x00800000 bytes=4096 crc32=0xf154670a status=ESP_OK
+I (2438) NEW_BOARD_SELFTEST: FLASH_READ offset=0x00fff000 bytes=4096 crc32=0xf154670a status=ESP_OK
+I (2448) NEW_BOARD_SELFTEST: SELFTEST PASS FLASH_FIVE_SECTORS_READ_STABLE
+I (3568) NEW_BOARD_SELFTEST: INTERNAL_SRAM allocated_bytes=65536 requested_patterns=7 expected_bytes=65536
+I (3568) NEW_BOARD_SELFTEST: SELFTEST PASS INTERNAL_SRAM_64K_SEVEN_PATTERNS
+I (3568) NEW_BOARD_SELFTEST: PSRAM initialized=1 detected_bytes=8388608 configured_octal_mhz=80
+I (3578) NEW_BOARD_SELFTEST: SELFTEST PASS OCTAL_PSRAM_8M_INITIALIZED
+I (8138) NEW_BOARD_SELFTEST: PSRAM allocated_bytes=4194304 requested_patterns=7 expected_bytes=4194304
+I (8138) NEW_BOARD_SELFTEST: SELFTEST PASS PSRAM_4M_SEVEN_PATTERNS
+I (8418) NEW_BOARD_SELFTEST: SCHEDULER elapsed_us=246018 core0_ticks=26 core1_ticks=25 timer_ticks=12
+I (8418) NEW_BOARD_SELFTEST: SELFTEST PASS DUAL_CORE_FREERTOS_AND_PERIODIC_TIMER
+I (8418) NEW_BOARD_SELFTEST: SELFTEST PASS HEAP_INTEGRITY
+I (8428) NEW_BOARD_SELFTEST: SELFTEST SUMMARY passed=11 failed=0 overall=PASS
+I (8428) NEW_BOARD_SELFTEST: NOT_TESTED external_GPIO_loopback ADC sensors LCD relays loads WiFi_BLE analog_rails full_SRAM full_PSRAM flash_erase_program_endurance
+I (8448) NEW_BOARD_SELFTEST: HEARTBEAT n=1 uptime_ms=7712 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (9458) NEW_BOARD_SELFTEST: HEARTBEAT n=2 uptime_ms=8721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (10458) NEW_BOARD_SELFTEST: HEARTBEAT n=3 uptime_ms=9721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (11458) NEW_BOARD_SELFTEST: HEARTBEAT n=4 uptime_ms=10721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (12458) NEW_BOARD_SELFTEST: HEARTBEAT n=5 uptime_ms=11721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (13458) NEW_BOARD_SELFTEST: HEARTBEAT n=6 uptime_ms=12721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (14458) NEW_BOARD_SELFTEST: HEARTBEAT n=7 uptime_ms=13721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (15458) NEW_BOARD_SELFTEST: HEARTBEAT n=8 uptime_ms=14721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (16458) NEW_BOARD_SELFTEST: HEARTBEAT n=9 uptime_ms=15721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (17458) NEW_BOARD_SELFTEST: HEARTBEAT n=10 uptime_ms=16721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (18458) NEW_BOARD_SELFTEST: HEARTBEAT n=11 uptime_ms=17721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (19458) NEW_BOARD_SELFTEST: HEARTBEAT n=12 uptime_ms=18721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (20458) NEW_BOARD_SELFTEST: HEARTBEAT n=13 uptime_ms=19721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (21458) NEW_BOARD_SELFTEST: HEARTBEAT n=14 uptime_ms=20721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (22458) NEW_BOARD_SELFTEST: HEARTBEAT n=15 uptime_ms=21721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (23458) NEW_BOARD_SELFTEST: HEARTBEAT n=16 uptime_ms=22721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (24458) NEW_BOARD_SELFTEST: HEARTBEAT n=17 uptime_ms=23721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (25458) NEW_BOARD_SELFTEST: HEARTBEAT n=18 uptime_ms=24721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (26458) NEW_BOARD_SELFTEST: HEARTBEAT n=19 uptime_ms=25721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (27458) NEW_BOARD_SELFTEST: HEARTBEAT n=20 uptime_ms=26721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (28458) NEW_BOARD_SELFTEST: HEARTBEAT n=21 uptime_ms=27721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (29458) NEW_BOARD_SELFTEST: HEARTBEAT n=22 uptime_ms=28721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (30458) NEW_BOARD_SELFTEST: HEARTBEAT n=23 uptime_ms=29721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (31458) NEW_BOARD_SELFTEST: HEARTBEAT n=24 uptime_ms=30721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (32458) NEW_BOARD_SELFTEST: HEARTBEAT n=25 uptime_ms=31721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (33458) NEW_BOARD_SELFTEST: HEARTBEAT n=26 uptime_ms=32721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (34458) NEW_BOARD_SELFTEST: HEARTBEAT n=27 uptime_ms=33721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (35458) NEW_BOARD_SELFTEST: HEARTBEAT n=28 uptime_ms=34721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (36458) NEW_BOARD_SELFTEST: HEARTBEAT n=29 uptime_ms=35721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (37458) NEW_BOARD_SELFTEST: HEARTBEAT n=30 uptime_ms=36721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (38458) NEW_BOARD_SELFTEST: HEARTBEAT n=31 uptime_ms=37721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (39458) NEW_BOARD_SELFTEST: HEARTBEAT n=32 uptime_ms=38721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (40458) NEW_BOARD_SELFTEST: HEARTBEAT n=33 uptime_ms=39721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (41458) NEW_BOARD_SELFTEST: HEARTBEAT n=34 uptime_ms=40721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (42458) NEW_BOARD_SELFTEST: HEARTBEAT n=35 uptime_ms=41721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (43458) NEW_BOARD_SELFTEST: HEARTBEAT n=36 uptime_ms=42721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (44458) NEW_BOARD_SELFTEST: HEARTBEAT n=37 uptime_ms=43721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (45458) NEW_BOARD_SELFTEST: HEARTBEAT n=38 uptime_ms=44721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (46458) NEW_BOARD_SELFTEST: HEARTBEAT n=39 uptime_ms=45721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (47458) NEW_BOARD_SELFTEST: HEARTBEAT n=40 uptime_ms=46721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (48458) NEW_BOARD_SELFTEST: HEARTBEAT n=41 uptime_ms=47721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (49458) NEW_BOARD_SELFTEST: HEARTBEAT n=42 uptime_ms=48721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (50458) NEW_BOARD_SELFTEST: HEARTBEAT n=43 uptime_ms=49721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (51458) NEW_BOARD_SELFTEST: HEARTBEAT n=44 uptime_ms=50721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (52458) NEW_BOARD_SELFTEST: HEARTBEAT n=45 uptime_ms=51721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (53458) NEW_BOARD_SELFTEST: HEARTBEAT n=46 uptime_ms=52721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (54458) NEW_BOARD_SELFTEST: HEARTBEAT n=47 uptime_ms=53721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (55458) NEW_BOARD_SELFTEST: HEARTBEAT n=48 uptime_ms=54721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (56458) NEW_BOARD_SELFTEST: HEARTBEAT n=49 uptime_ms=55721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (57458) NEW_BOARD_SELFTEST: HEARTBEAT n=50 uptime_ms=56721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (58458) NEW_BOARD_SELFTEST: HEARTBEAT n=51 uptime_ms=57721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS
+I (59458) NEW_BOARD_SELFTEST: HEARTBEAT n=52 uptime_ms=58721 internal_free=373040 psram_free=8386308 minimum_heap=4499444 overall=PASS

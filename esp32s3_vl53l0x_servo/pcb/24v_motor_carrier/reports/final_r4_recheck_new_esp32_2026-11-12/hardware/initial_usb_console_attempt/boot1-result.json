@@ -1,0 +1,15 @@
+{
+  "index": 1,
+  "commanded_mcu_reset": true,
+  "physical_power_cycle": false,
+  "capture_seconds": 150,
+  "serial_log": "boot1-serial.log",
+  "summaries": [],
+  "tests": [],
+  "heartbeat_count": 0,
+  "heartbeats_monotonic": false,
+  "first_heartbeat": null,
+  "last_heartbeat": null,
+  "runtime_error_markers": [],
+  "passed": false
+}

@@ -1,6 +1,6 @@
 {
-  "status": "R3_BARE_PCB_NATIVE_CHECKS_PASSED_BREADBOARD_INPUTS_VERIFIED_FULL_CARRIER_UNVERIFIED",
-  "scope": "Independent low-voltage KiCad carrier; external ESP32 dev board, LCD, sensors and relays; no AC/L, AC/N, PE or mains contact copper on carrier",
+  "status": "R4_FOUR_TOF_PCB_NATIVE_VALIDATION_PASS_EXISTING_R3_FIRMWARE_INCOMPATIBLE",
+  "scope": "Four external ToF replace ultrasonic sensor; LCD, DHT11, water ADC, two external relays and external JGB37-555 motor retained. PCB and simulation only; no R4 firmware built/flashed or hardware validation claimed.",
   "schema_version": 1,
   "sources": {
     "main/main.c": {
@@ -63,7 +63,7 @@
         "gpio": null,
         "net": "3V3",
         "use": "on-board regulator output; do not feed external 5V",
-        "library_pin_type": "passive"
+        "library_pin_type": "power_out"
       },
       {
         "pad": "J1.2",
@@ -93,16 +93,16 @@
         "pad": "J1.5",
         "name": "GPIO5",
         "gpio": 5,
-        "net": "HC_TRIG",
-        "use": "HC-SR04 TRIG",
+        "net": "TOF3_XSHUT",
+        "use": "TOF3_XSHUT; LOW/open-drain release only; no internal pull-up",
         "library_pin_type": "bidirectional"
       },
       {
         "pad": "J1.6",
         "name": "GPIO6",
         "gpio": 6,
-        "net": "HC_ECHO_DIV",
-        "use": "HC ECHO divider midpoint",
+        "net": "TOF4_XSHUT",
+        "use": "TOF4_XSHUT; LOW/open-drain release only; no internal pull-up",
         "library_pin_type": "bidirectional"
       },
       {
@@ -150,7 +150,7 @@
         "name": "GPIO8",
         "gpio": 8,
         "net": "TOF1_SDA",
-        "use": "ToF1 SDA",
+        "use": "Shared ToF1/ToF3 I2C0 SDA",
         "library_pin_type": "bidirectional"
       },
       {
@@ -174,7 +174,7 @@
         "name": "GPIO9",
         "gpio": 9,
         "net": "TOF1_SCL",
-        "use": "ToF1 SCL",
+        "use": "Shared ToF1/ToF3 I2C0 SCL",
         "library_pin_type": "bidirectional"
       },
       {
@@ -190,7 +190,7 @@
         "name": "GPIO11",
         "gpio": 11,
         "net": "TOF2_SDA",
-        "use": "ToF2 SDA",
+        "use": "Shared ToF2/ToF4 I2C1 SDA",
         "library_pin_type": "bidirectional"
       },
       {
@@ -198,7 +198,7 @@
         "name": "GPIO12",
         "gpio": 12,
         "net": "TOF2_SCL",
-        "use": "ToF2 SCL",
+        "use": "Shared ToF2/ToF4 I2C1 SCL",
         "library_pin_type": "bidirectional"
       },
       {
@@ -506,7 +506,7 @@
       42,
       47
     ],
-    "firmware_carrier_compatibility": "R3 GPIO1 ADC / GPIO42 DHT mapping and application build verified. Full-system physical test pending. Future ToF3 software deferred; HC remains active."
+    "firmware_carrier_compatibility": "INCOMPATIBLE: current application is historical R3 with HC GPIO5/6. R4 requires new four-ToF addressing, XSHUT open-drain sequencing and validity-gated control firmware. No firmware build/flash is authorized or claimed in R4."
   },
   "components": {
     "A1": {
@@ -518,8 +518,8 @@
         "J1.2": "3V3",
         "J1.3": null,
         "J1.4": "LCD_RST",
-        "J1.5": "HC_TRIG",
-        "J1.6": "HC_ECHO_DIV",
+        "J1.5": "TOF3_XSHUT",
+        "J1.6": "TOF4_XSHUT",
         "J1.7": "K1_IN_H",
         "J1.8": "LCD_D2",
         "J1.9": "LCD_D3",
@@ -662,22 +662,6 @@
       "assembly_default": "SHUNT 1-2: 3V3; both ToF VIN=3.3V confirmed by user 2026-10-31; verify I2C levels",
       "verification": "Both ToF VIN=3.3V confirmed by user; install1-2. Actual I2C pull-up and XSHUT levels remain to be measured."
     },
-    "J5": {
-      "kind": "HC-SR04 four-wire cable header",
-      "pins": {
-        "1": "+5V_ESP",
-        "2": "HC_TRIG",
-        "3": "HC_ECHO_5V",
-        "4": "GND"
-      },
-      "pin_labels": {
-        "1": "VCC",
-        "2": "TRIG",
-        "3": "ECHO",
-        "4": "GND"
-      },
-      "verification": "project-defined header; cable to actual silk labels"
-    },
     "J6": {
       "kind": "K1 external relay CONTROL only",
       "pins": {
@@ -766,23 +750,6 @@
         "2": "K2_IN_L"
       }
     },
-    "R4": {
-      "kind": "resistor",
-      "value": "10k",
-      "pins": {
-        "1": "HC_ECHO_5V",
-        "2": "HC_ECHO_DIV"
-      }
-    },
-    "R5": {
-      "kind": "resistor",
-      "value": "15k",
-      "pins": {
-        "1": "HC_ECHO_DIV",
-        "2": "GND"
-      },
-      "verification": "0.25W axial, +/-5% or better; replaces previous 20k for ECHO input margin"
-    },
     "D1": {
       "kind": "flyback diode candidate",
       "value": "1N5408",
@@ -825,15 +792,15 @@
       "verification": "3.3V breadboard demo dry/wet and integrated R3 firmware inputs physically passed; GPIO1 PWM removed; actual PCB not fabricated/energized. 2.54mm pitch confirmed, unbranded socket body/tail fit remains conditional."
     },
     "J12": {
-      "kind": "Future ToF3 external female socket; HC mutually exclusive",
-      "value": "TOF3 FUTURE / NOT WITH HC",
+      "kind": "ToF3 external 3V3 female socket",
+      "value": "TOF3 EXT 3V3",
       "pins": {
         "1": "3V3",
         "2": "GND",
         "3": "TOF1_SCL",
         "4": "TOF1_SDA",
         "5": null,
-        "6": "HC_TRIG"
+        "6": "TOF3_XSHUT"
       },
       "pin_labels": {
         "1": "VIN_3V3",
@@ -841,10 +808,32 @@
         "3": "SCL_GPIO9",
         "4": "SDA_GPIO8",
         "5": "INT_NC",
-        "6": "XSHUT_GPIO5_HC_EXCLUSIVE"
+        "6": "XSHUT_GPIO5"
       },
       "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
-      "verification": "Future untested reservation only. 3V3/GND/SCL9/SDA8/INT_NC/XSHUT5; J5 HC and J12 ToF3 mutually exclusive; do not connect together. Firmware still uses HC-SR04."
+      "verification": "User confirmed same six-pin XSHUT module; 2.54mm female socket pitch confirmed. XSHUT connects directly to ESP32 GPIO; firmware must drive LOW or release as open-drain with internal pull-ups disabled. Use the module native safe-voltage pull-up; no carrier 3V3 pull-up. Same 6-pin XSHUT module confirmed by user; verify actual voltage before powering. New R4 physical board, cable fit, regulator capacity and four-sensor operation untested."
+    },
+    "J13": {
+      "kind": "ToF4 external 3V3 female socket",
+      "value": "TOF4 EXT 3V3",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "TOF2_SCL",
+        "4": "TOF2_SDA",
+        "5": null,
+        "6": "TOF4_XSHUT"
+      },
+      "pin_labels": {
+        "1": "VIN_3V3",
+        "2": "GND",
+        "3": "SCL_GPIO12",
+        "4": "SDA_GPIO11",
+        "5": "INT_NC",
+        "6": "XSHUT_GPIO6"
+      },
+      "footprint": "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY",
+      "verification": "User confirmed same six-pin XSHUT module; 2.54mm female socket pitch confirmed. XSHUT connects directly to ESP32 GPIO; firmware must drive LOW or release as open-drain with internal pull-ups disabled. Use the module native safe-voltage pull-up; no carrier 3V3 pull-up. Same 6-pin XSHUT module confirmed by user; verify actual voltage before powering. New R4 physical board, cable fit, regulator capacity and four-sensor operation untested."
     }
   },
   "nets": {
@@ -876,6 +865,10 @@
       [
         "J12",
         "1"
+      ],
+      [
+        "J13",
+        "1"
       ]
     ],
     "LCD_RST": [
@@ -888,32 +881,24 @@
         "3"
       ]
     ],
-    "HC_TRIG": [
+    "TOF3_XSHUT": [
       [
         "A1",
         "J1.5"
-      ],
-      [
-        "J5",
-        "2"
       ],
       [
         "J12",
         "6"
       ]
     ],
-    "HC_ECHO_DIV": [
+    "TOF4_XSHUT": [
       [
         "A1",
         "J1.6"
       ],
       [
-        "R4",
-        "2"
-      ],
-      [
-        "R5",
-        "1"
+        "J13",
+        "6"
       ]
     ],
     "K1_IN_H": [
@@ -1012,6 +997,10 @@
       [
         "J4",
         "4"
+      ],
+      [
+        "J13",
+        "4"
       ]
     ],
     "TOF2_SCL": [
@@ -1021,6 +1010,10 @@
       ],
       [
         "J4",
+        "3"
+      ],
+      [
+        "J13",
         "3"
       ]
     ],
@@ -1066,10 +1059,6 @@
         "3"
       ],
       [
-        "J5",
-        "1"
-      ],
-      [
         "J7",
         "1"
       ]
@@ -1108,10 +1097,6 @@
         "2"
       ],
       [
-        "J5",
-        "4"
-      ],
-      [
         "J6",
         "2"
       ],
@@ -1132,10 +1117,6 @@
         "2"
       ],
       [
-        "R5",
-        "2"
-      ],
-      [
         "D1",
         "A"
       ],
@@ -1149,6 +1130,10 @@
       ],
       [
         "J12",
+        "2"
+      ],
+      [
+        "J13",
         "2"
       ]
     ],
@@ -1290,16 +1275,6 @@
         "2"
       ]
     ],
-    "HC_ECHO_5V": [
-      [
-        "J5",
-        "3"
-      ],
-      [
-        "R4",
-        "1"
-      ]
-    ],
     "K2_IN_L": [
       [
         "J7",
@@ -1346,11 +1321,11 @@
   "behavior": {
     "K1": "GPIO7 HIGH activates external K1 H-trigger module",
     "K2": "GPIO2 HIGH drives Q2; collector pulls K2 IN LOW; low-trigger module activates",
-    "enable": "ToF1<101mm and ToF2<101mm and HC<65mm, all valid for three consecutive cycles",
-    "disable": "Inactive/invalid ToF1/ToF2/HC readings force both relays off; HC threshold and control retained in R3.",
-    "tof_buses": "ToF1 I2C0, ToF2 I2C1; both address0x29; XSHUT configured only for ToF1",
-    "expansion_monitoring": "DHT11 GPIO42 and water ADC1_CH0 GPIO1 run in a separate R3 diagnostic task; original ToF1/ToF2/HC relay conditions and LCD remain. Integrated firmware compiled, flashed and passed 35s input monitoring; LCD live display confirmed by user. No new automatic control logic.",
-    "future_tof3": "UNIMPLEMENTED reservation. After user requests HC replacement: share ToF1 bus0 GPIO8/9, separate XSHUT GPIO10/5, sequential boot readdress to0x30/0x31; ToF2 bus1 remains0x29."
+    "enable": "R4 intended target: four valid ToF readings satisfy the reviewed control conditions. Current R3 firmware is incompatible; thresholds/logic require R4 firmware implementation and hardware test.",
+    "disable": "R4 target: any missing, stale, invalid, or out-of-condition ToF forces both external relays OFF. No implemented R4 runtime claim.",
+    "tof_buses": "I2C0 SDA8/SCL9: ToF1(J3) XSHUT10 ->0x30, ToF3(J12) XSHUT5 ->0x31. I2C1 SDA11/SCL12: ToF2(J4) no XSHUT ->0x30 while ToF4 held LOW, then release ToF4(J13) XSHUT6 ->0x31.",
+    "expansion_monitoring": "LCD, DHT11 GPIO42 and water ADC GPIO1 mapping retained. Historical R3 breadboard input validation does not validate new R4 operation; current R3 firmware must not operate R4 XSHUT wiring.",
+    "xshut_electrical_contract": "XSHUT connects directly to ESP32 GPIO; firmware must drive LOW or release as open-drain with internal pull-ups disabled. Use the module native safe-voltage pull-up; no carrier 3V3 pull-up. Same 6-pin XSHUT module confirmed by user; verify actual voltage before powering."
   },
   "power_topology": {
     "direct_5v": [
@@ -1360,7 +1335,6 @@
     ],
     "esp32_5v_tap": [
       "J2 LCD",
-      "J5 HC-SR04",
       "J7 K2",
       "optional JP2/JP3 +5V selection"
     ],
@@ -1370,8 +1344,10 @@
     "new_3v3_branches": [
       "J10 DHT11 VCC",
       "J11 water +",
-      "J12 future ToF3 VIN (not physically tested)"
-    ]
+      "J12 ToF3 VIN",
+      "J13 ToF4 VIN"
+    ],
+    "tof_supply": "All four modules operate at 3V3. Existing J3/J4 require JP2/JP3 shunts1-2; J12/J13 pin1 is fixed3V3. J13 occupies former J5 area but carries NO5V."
   },
   "pending_before_fabrication": [
     "Actual socket-tail dimensions and board fit: print current 1:1 drawing and trial insert; 2.54mm pitch confirmed",
@@ -1383,18 +1359,14 @@
     "D50B light-load cross regulation,24V1A motor startup and actual current measurement",
     "K2 DC motor load rating, 1N5408 flyback transient/thermal, current path/contact/cable/fault protection",
     "Bare-PCB first physical energization and final assembly/mechanical/RF clearance not performed",
-    "J12 future ToF3 is untested; HC J5 OR ToF3 J12 only, shared GPIO5. User must request future HC replacement and compile.",
-    "Added third-ToF 3V3 regulator capacity, actual I2C pull-up/XSHUT voltage, sensor addressing, optical interaction and physical module still need test.",
-    "R3 diagnostic firmware compiles, but full application and the new physical carrier still need bring-up. Legacy R2 GPIO1 PWM firmware is incompatible with water S attached."
+    "R4 firmware is not implemented or flashed. Current R3 HC firmware is incompatible with GPIO5/6 XSHUT wiring; four-ToF addressing/control must be implemented and tested before operation.",
+    "Four-ToF 3V3 regulator capacity, actual I2C pull-up and XSHUT voltage, bus rise time, optical interaction, cable mapping and sensor geometry require physical validation.",
+    "New J13 six-pin female socket uses old J5 area but pin1 is fixed3V3; never reuse an HC cable by position. Actual module/socket body and enclosure fit require physical check."
   ],
   "fabrication_revision": {
-    "id": "R3",
-    "date": "2026-10-31",
+    "id": "R4",
+    "date": "2026-11-12",
     "power_header_pitch_mm": 2.54,
-    "echo_divider_ohms": {
-      "R4": 10000,
-      "R5": 15000
-    },
     "operating_5V_condition": [
       4.75,
       5.25
@@ -1406,20 +1378,33 @@
     "electrical_assumptions_require_measurement": true,
     "tof_VIN_user_confirmed_V": {
       "ToF1": 3.3,
-      "ToF2": 3.3
+      "ToF2": 3.3,
+      "ToF3": 3.3,
+      "ToF4": 3.3
     },
     "added_external_sockets": [
-      "J10",
-      "J11",
+      "J13"
+    ],
+    "existing_HC_preserved": false,
+    "future_ToF3_implemented": true,
+    "production_firmware_integration": "NOT_IMPLEMENTED_NOT_BUILT_NOT_FLASHED_EXISTING_R3_INCOMPATIBLE",
+    "native_cad_validation": "reports/four_tof_r4_2026-11-12/cad/native_cad_validation.json",
+    "manufactured_carrier_tested": false,
+    "promoted_external_sockets": [
       "J12"
     ],
-    "existing_HC_preserved": true,
-    "future_ToF3_implemented": false,
-    "breadboard_hardware_gate": "reports/expansion_r3_2026-10-31/hardware_gate.json",
-    "production_firmware_integration": "DHT_WATER_MONITORING_BUILD_AND_BREADBOARD_RUNTIME_PASSED_HC_RETAINED_FUTURE_TOF3_DEFERRED",
-    "firmware_source_comparison_sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
-    "native_cad_validation": "reports/expansion_r3_2026-10-31/native_cad_validation.json",
-    "integrated_runtime_evidence": "reports/expansion_r3_2026-10-31/integrated_runtime_result.json",
-    "manufactured_carrier_tested": false
-  }
+    "removed_components": [
+      "J5",
+      "R4",
+      "R5"
+    ],
+    "four_tof_pcb_implemented": true,
+    "prior_r3_evidence": {
+      "breadboard_hardware_gate": "reports/expansion_r3_2026-10-31/hardware_gate.json",
+      "firmware_source_comparison_sha256": "25130fa75c7d280bd6c5bda09325d0da283481d6883330ea651ff7197e17d4e4",
+      "integrated_runtime_evidence": "reports/expansion_r3_2026-10-31/integrated_runtime_result.json"
+    },
+    "native_cad_status": "PASS_ZERO_ERC_DRC_UNCONNECTED_PARITY"
+  },
+  "sources_role": "Historical R3 firmware source hashes preserved for provenance only; they do not implement the R4 connector or four-ToF behavior."
 }

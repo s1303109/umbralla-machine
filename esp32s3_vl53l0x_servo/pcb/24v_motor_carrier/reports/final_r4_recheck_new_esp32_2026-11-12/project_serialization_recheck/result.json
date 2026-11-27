@@ -1,0 +1,74 @@
+{
+  "status": "PASS_LATEST_PROJECT_SERIALIZATION_RECHECK",
+  "created_utc": "2026-11-12T15:59:19.178438+00:00",
+  "checks": {
+    "exactly_five_serialization_differences": true,
+    "all_other_json_values_equal": true,
+    "strict_recheck_passes_latest_project": true,
+    "latest_project_hash_matches_strict_input": true,
+    "current_sources_unchanged_during_this_recheck": true,
+    "current_project_not_rewritten": true
+  },
+  "current_project_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+  "current_project_after_sha256": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+  "frozen_export_project_sha256": "70140d838ef5b639bda552db84048bc31d71fff278a038c67400652c54262c9d",
+  "current_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "exact_json_differences": [
+    {
+      "path": "/board/design_settings/teardrop_parameters/0/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/1/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/board/design_settings/teardrop_parameters/2/td_enabled",
+      "frozen": false,
+      "current": "__MISSING__"
+    },
+    {
+      "path": "/net_settings/net_colors",
+      "frozen": {},
+      "current": null
+    },
+    {
+      "path": "/net_settings/netclass_assignments",
+      "frozen": {},
+      "current": null
+    }
+  ],
+  "native_counts": {
+    "erc_violations": 0,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "source_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "esp32s3_24v_carrier.kicad_pro": "4d7fea208172c7486ae391f6554e5c79f30821d28dead43cc05e47531349ec91",
+    "CarrierDraft.kicad_sym": "d8eaef00f5afc4dfd464402558ee293763673f7998767cd56bb0e37ecb97e77e",
+    "fp-lib-table": "0d122a12c3354e8faa4cbdb748f2b4e216879a80fb5af6407ea8708810c80ba1",
+    "sym-lib-table": "46030a083bda2e88059de1c2ccbd2108f4501c1b628ce751ae167e05bf84d460",
+    "CarrierDraft.pretty/D_DO201_P15.24.kicad_mod": "8a74ec387e942569669c2c8f814af664136036afd4fc8a29a1205ffa6fc22c5f",
+    "CarrierDraft.pretty/Header_1x16_P2.54.kicad_mod": "8c2e7c94e9b25707a6ed19c903354c3651fef24ca52a88a4e06fcb351812f695",
+    "CarrierDraft.pretty/Header_1x2_P2.54.kicad_mod": "ad7c761cfaf54b115a56deeb18101c51a5eceb6920592402c99fe9349e2ebd9b",
+    "CarrierDraft.pretty/Header_1x3_P2.54.kicad_mod": "af22b79e9107d4c4ef25379e5405614236f628b05e628f0f244759136a1b028f",
+    "CarrierDraft.pretty/Header_1x4_P2.54.kicad_mod": "e15c128ad598cc07e42fd7fa83d02bc297aac9518d61fdd00427f85c2d93ac2d",
+    "CarrierDraft.pretty/Header_1x6_P2.54.kicad_mod": "2dbd28f7a42b2778339d576740a0ea6a6be0988141b89ae4e6ff25500f6c8574",
+    "CarrierDraft.pretty/MountingHole_2.7_GENERIC.kicad_mod": "6e115398ec03cb44ced1972424ba8a8c3b8db17b522d8703e2939b4db934b8bc",
+    "CarrierDraft.pretty/NPN_EBC_Wire_Form_VERIFY.kicad_mod": "b96d78fa3c9a0cb7cb4b6923b01cd63f332c68284b2d50262619c202b4753cba",
+    "CarrierDraft.pretty/R_Axial_P7.62.kicad_mod": "d39dac9be4aa5b5a50b06ad8cf6fb438f8704200feeb7319cd3bd5bb84898dfd",
+    "CarrierDraft.pretty/Socket_1x2_P2.54_Power_VERIFY.kicad_mod": "20a61adb9ff65843c02cacce7ef1a5019977cc0fdfdaf0d82eda7c9629741445",
+    "CarrierDraft.pretty/Socket_1x3_P2.54_Power_VERIFY.kicad_mod": "5592a3f45b188716c70c2300d49410973fc4194be245368b32335943345d301d",
+    "CarrierDraft.pretty/Socket_1x3_P2.54_Signal_VERIFY.kicad_mod": "6082c4fd7cd32ba9949d39e14f85b0490b17c12e19f1de72c6b10c130c16ac0d",
+    "CarrierDraft.pretty/Socket_1x6_P2.54_Signal_VERIFY.kicad_mod": "76bd781ee0db31b8fbc9dc1f4c344d9e2721077202873970a59199b00dde7210",
+    "CarrierDraft.pretty/Terminal_1x2_P5.08_GENERIC.kicad_mod": "8f23f888959bc100e59297dc2aee76afd93da4b2c94ed0e0cc4f7b310ed481db",
+    "CarrierDraft.pretty/Terminal_1x3_P5.08_GENERIC.kicad_mod": "83284399a5cc8d122646ceaa316e7e7df04e7695ffdc2ef6ffe0ecba90a815d0",
+    "CarrierDraft.pretty/YD-ESP32-S3_2x22_P2.54mm_Row25.40mm.kicad_mod": "e6675284622af9b0288ef0b4e2490016e4f4275d36a587169b91da51ce20a2e0"
+  },
+  "scope": "Only latest project serialization was rechecked; all previously frozen evidence retained. Current PRO differs in bytes from frozen export; no current source was rewritten. Latest isolated project rules passed fresh native checks."
+}

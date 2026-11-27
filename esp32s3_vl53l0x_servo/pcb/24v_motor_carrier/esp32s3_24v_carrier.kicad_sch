@@ -137,7 +137,7 @@
         )
       )
       (symbol "YD-ESP32-S3_Type-A_V1.5_N16R8_1_1"
-        (pin passive line
+        (pin power_out line
           (at -35.56 24.13 0)
           (length 5.08)
           (name "3V3"
@@ -1926,125 +1926,6 @@
         )
       )
     )
-    (symbol "CarrierDraft:Connector_J5"
-      (pin_names
-        (offset 1.016)
-      )
-      (in_bom yes)
-      (on_board yes)
-      (property "Reference" "J"
-        (at 0 8.89 0)
-        (effects
-          (font
-            (size 1 1)
-          )
-        )
-      )
-      (property "Value" "Connector_J5"
-        (at 0 6.35 0)
-        (effects
-          (font
-            (size 1 1)
-          )
-        )
-      )
-      (property "Footprint" "CarrierDraft:Header_1x4_P2.54"
-        (at 0 0 0)
-        (effects
-          (font
-            (size 1 1)
-          )
-          (hide yes)
-        )
-      )
-      (symbol "Connector_J5_0_1"
-        (rectangle
-          (start 0 6.35)
-          (end 15.24 -6.35)
-          (stroke
-            (width .254)
-            (type default)
-          )
-          (fill
-            (type background)
-          )
-        )
-      )
-      (symbol "Connector_J5_1_1"
-        (pin passive line
-          (at -5.08 3.81 0)
-          (length 5.08)
-          (name "VCC"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-          (number "1"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at -5.08 1.27 0)
-          (length 5.08)
-          (name "TRIG"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-          (number "2"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at -5.08 -1.27 0)
-          (length 5.08)
-          (name "ECHO"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-          (number "3"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-        )
-        (pin passive line
-          (at -5.08 -3.81 0)
-          (length 5.08)
-          (name "GND"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-          (number "4"
-            (effects
-              (font
-                (size 0.9 0.9)
-              )
-            )
-          )
-        )
-      )
-    )
     (symbol "CarrierDraft:Connector_J6"
       (pin_names
         (offset 1.016)
@@ -3048,7 +2929,7 @@
           )
         )
       )
-      (property "Value" "TOF3 FUTURE / NOT WITH HC"
+      (property "Value" "TOF3 EXT 3V3"
         (at 0 8.89 0)
         (effects
           (font
@@ -3172,7 +3053,162 @@
         (pin passive line
           (at -5.08 -6.35 0)
           (length 5.08)
-          (name "XSHUT_GPIO5_HC_EXCLUSIVE"
+          (name "XSHUT_GPIO5"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "CarrierDraft:Connector_J13"
+      (pin_names
+        (offset 1.016)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 11.43 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Value" "TOF4 EXT 3V3"
+        (at 0 8.89 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+        )
+      )
+      (property "Footprint" "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1 1)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Connector_J13_0_1"
+        (rectangle
+          (start 0 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width .254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Connector_J13_1_1"
+        (pin passive line
+          (at -5.08 6.35 0)
+          (length 5.08)
+          (name "VIN_3V3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 3.8099999999999996 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 1.2699999999999996 0)
+          (length 5.08)
+          (name "SCL_GPIO12"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -1.2700000000000005 0)
+          (length 5.08)
+          (name "SDA_GPIO11"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -3.8100000000000005 0)
+          (length 5.08)
+          (name "INT_NC"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 0.9 0.9)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -5.08 -6.35 0)
+          (length 5.08)
+          (name "XSHUT_GPIO6"
             (effects
               (font
                 (size 0.9 0.9)
@@ -3202,7 +3238,7 @@
     (uuid 439d2685-7f5a-5762-a6e7-32a253bded7d)
   )
   (global_label "3V3"
-    (shape input)
+    (shape output)
     (at 41.910000000000004 83.82000000000001 0)
     (effects
       (font
@@ -3271,7 +3307,7 @@
     )
     (uuid 85106ae8-77fe-5d63-8735-cf6d3f408fc2)
   )
-  (global_label "HC_TRIG"
+  (global_label "TOF3_XSHUT"
     (shape input)
     (at 41.910000000000004 93.98 0)
     (effects
@@ -3293,7 +3329,7 @@
     )
     (uuid 5f12c93c-8381-5c97-b956-e63136b3fb8d)
   )
-  (global_label "HC_ECHO_DIV"
+  (global_label "TOF4_XSHUT"
     (shape input)
     (at 41.910000000000004 96.52000000000001 0)
     (effects
@@ -5227,148 +5263,6 @@
   )
   (wire
     (pts
-      (xy 260.35 161.29)
-      (xy 252.73000000000002 161.29)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid e77aac61-2c35-535a-a9e2-96b40e9970e0)
-  )
-  (global_label "+5V_ESP"
-    (shape input)
-    (at 252.73000000000002 161.29 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid 0edc6f31-82d9-547f-886e-f6cce00fca9d)
-  )
-  (wire
-    (pts
-      (xy 260.35 163.82999999999998)
-      (xy 252.73000000000002 163.82999999999998)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid 55ad36c5-a00f-5878-90d4-af8a87b2e69e)
-  )
-  (global_label "HC_TRIG"
-    (shape input)
-    (at 252.73000000000002 163.82999999999998 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid c1e15a76-96c1-5eba-a833-e404d4535843)
-  )
-  (wire
-    (pts
-      (xy 260.35 166.37)
-      (xy 252.73000000000002 166.37)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid d248ca29-8568-52fb-8711-df4d6c97a971)
-  )
-  (global_label "HC_ECHO_5V"
-    (shape input)
-    (at 252.73000000000002 166.37 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid fd2ae07c-e8f3-5e23-878b-db7529350f4e)
-  )
-  (wire
-    (pts
-      (xy 260.35 168.91)
-      (xy 252.73000000000002 168.91)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid 7548f3ef-0810-55e1-9dd4-179b7fc06166)
-  )
-  (global_label "GND"
-    (shape input)
-    (at 252.73000000000002 168.91 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid 9ee39fa0-ec93-51b5-b6f1-2ac552eb544f)
-  )
-  (symbol
-    (lib_id "CarrierDraft:Connector_J5")
-    (at 265.43 165.1 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid fc3b232a-900e-5f5c-9b7b-0eea0f2eb22b)
-    (property "Reference" "J5"
-      (at 265.43 153.67 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Value" "HC-SR04 four-wire cable header"
-      (at 265.43 156.20999999999998 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Footprint" "CarrierDraft:Header_1x4_P2.54"
-      (at 265.43 165.1 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid a7441391-5442-5157-ba70-86aa072d82e7)
-    )
-    (pin "2"
-      (uuid f62302c3-019e-5b02-8a22-791b63d3b15d)
-    )
-    (pin "3"
-      (uuid a07a1c44-4e45-544c-901f-b377604983da)
-    )
-    (pin "4"
-      (uuid 340aa05a-c851-5146-bc02-72300afc96f7)
-    )
-    (instances
-      (project "esp32s3_24v_carrier"
-        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
-          (reference "J5")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (wire
-    (pts
       (xy 139.7 33.02)
       (xy 132.07999999999998 33.02)
     )
@@ -6180,190 +6074,6 @@
   )
   (wire
     (pts
-      (xy 312.42 165.1)
-      (xy 304.8 165.1)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid cdec1986-4366-5498-aa47-8f44d514c3da)
-  )
-  (global_label "HC_ECHO_5V"
-    (shape input)
-    (at 304.8 165.1 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid a1137995-9e45-5a0f-acb1-c579830fbc00)
-  )
-  (wire
-    (pts
-      (xy 327.66 165.1)
-      (xy 335.28000000000003 165.1)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid 86de0384-8b1d-5ccb-8162-ef438df38028)
-  )
-  (global_label "HC_ECHO_DIV"
-    (shape input)
-    (at 335.28000000000003 165.1 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify left)
-    )
-    (uuid b1044cfa-7ff0-562c-a4eb-ad42d3bb3b87)
-  )
-  (symbol
-    (lib_id "CarrierDraft:R")
-    (at 320.04 165.1 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid bb6df560-f8f1-5f3a-8a19-8368788cd5e8)
-    (property "Reference" "R4"
-      (at 320.04 154.94 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Value" "10k"
-      (at 320.04 157.48 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Footprint" "CarrierDraft:R_Axial_P7.62"
-      (at 320.04 165.1 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid d008117b-18c6-541a-b854-31aceb2a72d2)
-    )
-    (pin "2"
-      (uuid 87d5ee83-bf2f-52e7-8d62-bb792624bd73)
-    )
-    (instances
-      (project "esp32s3_24v_carrier"
-        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
-          (reference "R4")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (wire
-    (pts
-      (xy 356.87 165.1)
-      (xy 349.25 165.1)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid f64e0a5c-c419-5e5d-81ad-f4f498e8778f)
-  )
-  (global_label "HC_ECHO_DIV"
-    (shape input)
-    (at 349.25 165.1 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify right)
-    )
-    (uuid 50bdf3a6-eeef-5d22-8c04-f5dc3d14dd98)
-  )
-  (wire
-    (pts
-      (xy 372.11 165.1)
-      (xy 379.73 165.1)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid 2e89b5a8-25ad-5206-a9c4-d902ee48c3e4)
-  )
-  (global_label "GND"
-    (shape input)
-    (at 379.73 165.1 0)
-    (effects
-      (font
-        (size 0.9 0.9)
-      )
-      (justify left)
-    )
-    (uuid c4bd1863-31e5-542d-8a06-f1275513dc2b)
-  )
-  (symbol
-    (lib_id "CarrierDraft:R")
-    (at 364.49 165.1 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid 8ccc8af5-91df-55a0-9c99-68122e0aae55)
-    (property "Reference" "R5"
-      (at 364.49 154.94 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Value" "15k"
-      (at 364.49 157.48 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-      )
-    )
-    (property "Footprint" "CarrierDraft:R_Axial_P7.62"
-      (at 364.49 165.1 0)
-      (effects
-        (font
-          (size 1 1)
-        )
-        (hide yes)
-      )
-    )
-    (pin "1"
-      (uuid 35d6c7f8-af24-584e-bdd5-71f834a129a4)
-    )
-    (pin "2"
-      (uuid a85f267b-fea4-5666-80d9-1360bbfe5ea6)
-    )
-    (instances
-      (project "esp32s3_24v_carrier"
-        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
-          (reference "R5")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (wire
-    (pts
       (xy 347.98 35.56)
       (xy 340.36 35.56)
     )
@@ -6580,7 +6290,7 @@
       )
     )
   )
-  (text "LOW-VOLTAGE PROTOTYPE R3 - DHT/WATER DEMO TESTED; FULL SYSTEM UNVERIFIED"
+  (text "LOW-VOLTAGE PROTOTYPE R4 - FOUR ToF CAD; HARDWARE / FIRMWARE BRING-UP PENDING"
     (at 15 12 0)
     (effects
       (font
@@ -6600,7 +6310,7 @@
     )
     (uuid 512878c4-afaf-57f4-b3b9-f828034631fc)
   )
-  (text "A1: GPIO1=WATER_ADC; GPIO42=DHT11_DAT. Use R3 ADC-compatible firmware; legacy servo PWM firmware is incompatible."
+  (text "A1: GPIO1=WATER_ADC; GPIO42=DHT11_DAT; GPIO5/6=ToF3/4 XSHUT. R3 HC firmware is INCOMPATIBLE."
     (at 15 153 0)
     (effects
       (font
@@ -6611,7 +6321,7 @@
     (uuid 533af713-a092-5ef3-9e67-a8b5b2e35756)
   )
   (text "JP1: remove external 5V link for USB. JP2/JP3: SHUNT 1-2 = 3V3 per user; verify I2C levels."
-    (at 15 260 0)
+    (at 15 252 0)
     (effects
       (font
         (size 1.2 1.2)
@@ -6621,7 +6331,7 @@
     (uuid a028aa30-ba70-5b0f-92a2-d07d775cf5ee)
   )
   (text "K1 and K2 modules remain external. J8 is 24V DC relay COM/NO only. NO 110V, N or PE on this PCB."
-    (at 15 267 0)
+    (at 15 258 0)
     (effects
       (font
         (size 1.2 1.2)
@@ -6631,7 +6341,7 @@
     (uuid a482fbc1-0dec-518c-a253-a699d44fea14)
   )
   (text "Q2: verify E/B/C before assembly. D1 band K to switched motor+. Existing D-50B 24V/1A startup capacity unverified."
-    (at 15 274 0)
+    (at 15 264 0)
     (effects
       (font
         (size 1.1 1.1)
@@ -7021,7 +6731,7 @@
     )
     (uuid c96aea4d-fa70-55ac-9029-235eace0aa56)
   )
-  (global_label "HC_TRIG"
+  (global_label "TOF3_XSHUT"
     (shape input)
     (at 252.73 201.93 0)
     (effects
@@ -7048,7 +6758,7 @@
         )
       )
     )
-    (property "Value" "TOF3 FUTURE / NOT WITH HC"
+    (property "Value" "TOF3 EXT 3V3"
       (at 265.43 184.15 0)
       (effects
         (font
@@ -7092,8 +6802,8 @@
       )
     )
   )
-  (text "R3: J10/J11=3V3 external DHT11/water sockets. Independent breadboard demo passed; bare PCB not energized."
-    (at 15 281 0)
+  (text "J10/J11=3V3 external DHT11/water. Previous R3 breadboard inputs tested; new R4 carrier unpowered."
+    (at 15 270 0)
     (effects
       (font
         (size 1.1 1.1)
@@ -7102,8 +6812,8 @@
     )
     (uuid fe2a48b1-1b24-5211-952c-08e02387f971)
   )
-  (text "J12 FUTURE ToF3: GPIO8/9 shared I2C, GPIO5 XSHUT. Connect J5 HC OR J12 ToF3, NEVER BOTH. HC remains current firmware."
-    (at 15 287 0)
+  (text "R4: J12 ToF3 bus0 GPIO8/9 XSHUT5; J13 ToF4 bus1 GPIO11/12 XSHUT6. J5/R4/R5 HC removed."
+    (at 15 276 0)
     (effects
       (font
         (size 1.1 1.1)
@@ -7111,5 +6821,199 @@
       (justify left)
     )
     (uuid 35b814ae-0cc2-5daf-81cd-dca873004f2a)
+  )
+  (wire
+    (pts
+      (xy 260.35 153.67)
+      (xy 252.73 153.67)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 6f478aa8-1ecf-5e36-ac87-cd9f981703a6)
+  )
+  (global_label "3V3"
+    (shape input)
+    (at 252.73 153.67 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid bd697a51-1725-58f1-b84a-669b28173157)
+  )
+  (wire
+    (pts
+      (xy 260.35 156.21)
+      (xy 252.73 156.21)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 47f61ebe-b9f0-52ea-a5dd-c82751864a70)
+  )
+  (global_label "GND"
+    (shape input)
+    (at 252.73 156.21 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 4e9da89d-5d21-5a4c-821b-8ac664c3df7e)
+  )
+  (wire
+    (pts
+      (xy 260.35 158.75)
+      (xy 252.73 158.75)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 3fa6bec9-31d7-53f3-b50b-f0ed531a925f)
+  )
+  (global_label "TOF2_SCL"
+    (shape input)
+    (at 252.73 158.75 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid b98eec6c-f7ea-542f-990b-ef0d87bfcb1a)
+  )
+  (wire
+    (pts
+      (xy 260.35 161.29)
+      (xy 252.73 161.29)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid a6363415-752a-5897-b5ea-d0d5d82459b5)
+  )
+  (global_label "TOF2_SDA"
+    (shape input)
+    (at 252.73 161.29 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid 0cde02ba-f1cd-5f8a-8cbe-002e68c3fd78)
+  )
+  (no_connect
+    (at 260.35 163.83)
+    (uuid 31d44a8f-f9bb-53d9-a217-a81ed6c59ceb)
+  )
+  (wire
+    (pts
+      (xy 260.35 166.37)
+      (xy 252.73 166.37)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid 0d203fb7-0395-56a5-b45f-12d3346c507c)
+  )
+  (global_label "TOF4_XSHUT"
+    (shape input)
+    (at 252.73 166.37 0)
+    (effects
+      (font
+        (size 0.9 0.9)
+      )
+      (justify right)
+    )
+    (uuid ea76c80a-66d7-5ddf-abfb-be80a5d24cb3)
+  )
+  (symbol
+    (lib_id "CarrierDraft:Connector_J13")
+    (at 265.43 160.02 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid 2a660def-7aff-598b-8ea8-d92e3163114f)
+    (property "Reference" "J13"
+      (at 265.43 146.05 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "TOF4 EXT 3V3"
+      (at 265.43 148.59 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "CarrierDraft:Socket_1x6_P2.54_Signal_VERIFY"
+      (at 265.43 160.02 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid af4cb3e3-559c-52ae-a418-89373154d4ad)
+    )
+    (pin "2"
+      (uuid 741e4627-e527-580c-a05e-b1f8e945d692)
+    )
+    (pin "3"
+      (uuid 30c0c55f-c1fd-55a7-b657-5d63ad158d37)
+    )
+    (pin "4"
+      (uuid 7de24b43-1d78-5507-b551-ba840746711b)
+    )
+    (pin "5"
+      (uuid 21aed75b-db40-52d0-accf-a101440f637a)
+    )
+    (pin "6"
+      (uuid 787f0384-8f78-575c-bcb1-cb30e345f24b)
+    )
+    (instances
+      (project "esp32s3_24v_carrier"
+        (path "/a1b729ce-156b-51e5-96ff-b08c413693e4"
+          (reference "J13")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "XSHUT10/5/6: LOW or open-drain release only; internal pull-ups OFF.\nModule safe-voltage pull-up required; no carrier 3V3 pull-up."
+    (at 15 160 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left)
+    )
+    (uuid 7ae2599d-fe2a-5d56-a5e1-da6a23d96a41)
+  )
+  (text "Boot bus0: ToF1=0x30, ToF3=0x31.\nBus1: hold ToF4 LOW; readdress unswitched ToF2 to0x30;\nthen release and readdress ToF4 to0x31."
+    (at 15 172 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left)
+    )
+    (uuid b16d64bd-be99-5fdf-94be-a8548b60857b)
   )
 )

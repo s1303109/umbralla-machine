@@ -1,0 +1,132 @@
+{
+  "device_mac": "98:88:e0:14:74:78",
+  "commands": [
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "get_security_info"
+      ],
+      "returncode": 0,
+      "log": "prewrite_security.log",
+      "elapsed_s": 1.120581375999791
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "erase_flash"
+      ],
+      "returncode": 0,
+      "log": "erase_flash.log",
+      "elapsed_s": 6.539135394000368
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "verify_flash",
+        "0x0",
+        "/workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/final_r4_recheck_new_esp32_2026-11-12/hardware/expected-erased-16MiB.bin"
+      ],
+      "returncode": 0,
+      "log": "verify_full_erase.log",
+      "elapsed_s": 28.358702536000237
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "write_flash",
+        "--flash_mode",
+        "dio",
+        "--flash_size",
+        "16MB",
+        "--flash_freq",
+        "40m",
+        "0x0",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/bootloader/bootloader.bin",
+        "0x8000",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/partition_table/partition-table.bin",
+        "0x10000",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/esp32s3_new_board_selftest.bin"
+      ],
+      "returncode": 0,
+      "log": "write_selftest.log",
+      "elapsed_s": 3.528860972000075
+    },
+    {
+      "command": [
+        "/opt/esp/python_env/idf5.5_py3.12_env/bin/python",
+        "-m",
+        "esptool",
+        "--chip",
+        "esp32s3",
+        "--port",
+        "/dev/ttyACM0",
+        "--baud",
+        "2000000",
+        "--after",
+        "no_reset",
+        "verify_flash",
+        "0x0",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/bootloader/bootloader.bin",
+        "0x8000",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/partition_table/partition-table.bin",
+        "0x10000",
+        "/workspace/esp32s3_vl53l0x_servo/examples/new_esp32_selftest/build/esp32s3_new_board_selftest.bin"
+      ],
+      "returncode": 0,
+      "log": "verify_written_selftest.log",
+      "elapsed_s": 1.5228680739992342
+    }
+  ],
+  "erase_performed": true,
+  "firmware": "standalone diagnostic only; not R4 production application",
+  "physical_PCB_or_peripheral_test": false,
+  "backup_sha256": "c7a87afd92217c9627f18a1fdba54130fc2d92b04e39ee4ce3ce50bac25f7640",
+  "firmware_files_sha256": {
+    "bootloader/bootloader.bin": "3a3b9ad9bdc63dc7278da808a2d5ebbd446b45957b2c963ce7fd7a5d83036ce5",
+    "esp32s3_new_board_selftest.bin": "1ea2782cff945bedf69167c1bbab47d9769558eb4e7b7d3262cb8020c1933fc0",
+    "partition_table/partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+  },
+  "full_flash_erased_verified": true,
+  "all_written_images_verified_against_device": true,
+  "status": "FLASH_VERIFIED_AWAITING_RUNTIME_TEST"
+}

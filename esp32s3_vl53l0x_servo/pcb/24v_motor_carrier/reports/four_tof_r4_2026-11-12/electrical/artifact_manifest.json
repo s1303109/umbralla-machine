@@ -1,0 +1,43 @@
+{
+  "frozen_utc": "2026-11-12T14:40:15.584124+00:00",
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "scope": "Only this report directory is covered; no CAD or firmware edits by this audit.",
+  "files": {
+    "README.md": {
+      "sha256": "b77437a593f27e03cccfbb62c551822446ba6d604a78841a55ce521a06f12bb3",
+      "bytes": 2217
+    },
+    "address_and_voltage_review.md": {
+      "sha256": "3a9ee1302d014a240c4359290a0bad68d9a977c1c537985b1b9b5d8d411e790a",
+      "bytes": 4464
+    },
+    "all_120_pins.csv": {
+      "sha256": "489b8fde807faae6c3a08130d3c5b37117430a379c0f31251c6aeb309e72481c",
+      "bytes": 4780
+    },
+    "audit_copper.py": {
+      "sha256": "2d24431a0dee5f493d2509e76e6bc95e4fe056b638bd6c27cda7a8c670447dd3",
+      "bytes": 5482
+    },
+    "audit_pins.py": {
+      "sha256": "d5c19fac9bb6b1eb02a36a4114e4c3d3eed165076cde92511c2f547041c61461",
+      "bytes": 9428
+    },
+    "copper_audit.json": {
+      "sha256": "77c3908bcbf1c8514d21532cf373bacef86a42c42ba335be100ab801dcf66b69",
+      "bytes": 17870
+    },
+    "expected_r4.py": {
+      "sha256": "967a3bf68517f92839ee697ba0813d410843845cd415263bc6b2463847fa4ad6",
+      "bytes": 2577
+    },
+    "pin_audit.json": {
+      "sha256": "b5753de137f14b5042f300d01ad12e10bbad09872b69b23ecf6ef83154333441",
+      "bytes": 12295
+    },
+    "primary_sources.json": {
+      "sha256": "712899872a8dc301c44d76fc453de8bff10134258ee74a20edeff1a4720d978e",
+      "bytes": 379
+    }
+  }
+}

@@ -1,0 +1,13 @@
+R4 CAD passes KiCad 10.0.8 ERC and DRC with zero violations, zero unconnected items and zero schematic parity differences. The native report records the exact checked source hashes. Existing project rule severities and exclusions are unchanged from the saved R3 baseline; the report lists the inherited ignored rules explicitly.
+
+J12 is now the active ToF3 connector, with GPIO5 renamed TOF3_XSHUT. J13 adds ToF4 on bus1 and GPIO6 renamed TOF4_XSHUT. Both six-pin sockets use 3V3, GND, SCL, SDA, NC, XSHUT. J5, R4 and R5, the HC nets and their dedicated branches are removed. J13 occupies the old J5 area, but its pin1 is fixed 3V3. The old HC cable cannot be reused by pin position.
+
+J13 sits at (155.254, 68.735) mm, orientation 0 degrees. Its candidate courtyard is (153.529, 67.010) to (169.679, 70.460) mm. The nearest candidate courtyard gaps are 4.170 mm to J1, 6.854 mm to J8, 6.890 mm to J2 and 7.910 mm to A1. Its top/right board-envelope margins are 10.975/8.435 mm. The socket has 2.54 mm pitch, 1.10 mm drill and 2.00 mm pads. Native courtyard, copper, mask and hole checks pass. Actual unbranded socket body, cable and enclosure dimensions remain unmeasured.
+
+Adding J13's fifth hole exposed a collision with the original +5V_IN feed. The feed was locally rerouted around the socket, and its unused old via was removed. Its 0.508 mm trace width and electrical topology remain unchanged. No relay, motor or other power rating is established by this geometry check.
+
+Every retained component position, rotation, pad position, pad size and drill size matches the immutable baseline. The complete board outline is unchanged. A1 J1.1 is now explicitly a power-output pin for the development board's 3V3 regulator, and its schematic label is an output. A1 J1.2 remains passive. No carrier pull-up was added to any XSHUT line.
+
+The new generator was replayed from the immutable baseline in a temporary directory. Its resulting PCB pad/track/hole/outline geometry and schematic bytes match the delivered files, and native DRC again passes. See generator_replay_validation.json. Initial check reports retain the resolved routing collision for traceability; drc.json and erc.json are the final results.
+
+Current R3 firmware is unchanged and incompatible with GPIO5/6 XSHUT wiring. The target boot sequence uses bus0 ToF1=0x30 and ToF3=0x31; bus1 must hold ToF4 low while moving unswitched ToF2 from 0x29 to 0x30, then release and readdress ToF4 to 0x31. XSHUT requires LOW or open-drain release with internal pull-ups off and the module's safe-voltage pull-up. These are future firmware and physical validation requirements, not evidence of a built or flashed four-sensor application.

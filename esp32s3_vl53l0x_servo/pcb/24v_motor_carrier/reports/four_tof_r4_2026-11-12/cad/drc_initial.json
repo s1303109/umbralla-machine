@@ -1,0 +1,115 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-12T14:25:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "esp32s3_24v_carrier.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [+5V_IN] on B.Cu, length 7.8740 mm",
+                    "pos": {
+                        "x": 164.398,
+                        "y": 70.259
+                    },
+                    "uuid": "45a23ac6-a2f3-46a3-9436-48b5aca2a758"
+                },
+                {
+                    "description": "PTH pad 5 [unconnected-(J13-INT_NC-Pad5)] of J13",
+                    "pos": {
+                        "x": 165.414,
+                        "y": 68.735
+                    },
+                    "uuid": "0371d03a-8a9e-4192-b029-41dd7adc852f"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Items shorting two nets (nets unconnected-(J13-INT_NC-Pad5) and +5V_IN)",
+            "items": [
+                {
+                    "description": "PTH pad 5 [unconnected-(J13-INT_NC-Pad5)] of J13",
+                    "pos": {
+                        "x": 165.414,
+                        "y": 68.735
+                    },
+                    "uuid": "0371d03a-8a9e-4192-b029-41dd7adc852f"
+                },
+                {
+                    "description": "Track [+5V_IN] on B.Cu, length 7.8740 mm",
+                    "pos": {
+                        "x": 164.398,
+                        "y": 70.259
+                    },
+                    "uuid": "45a23ac6-a2f3-46a3-9436-48b5aca2a758"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2120 mm)",
+            "items": [
+                {
+                    "description": "Track [+5V_IN] on B.Cu, length 7.8740 mm",
+                    "pos": {
+                        "x": 164.398,
+                        "y": 70.259
+                    },
+                    "uuid": "45a23ac6-a2f3-46a3-9436-48b5aca2a758"
+                },
+                {
+                    "description": "PTH pad 5 [unconnected-(J13-INT_NC-Pad5)] of J13",
+                    "pos": {
+                        "x": 165.414,
+                        "y": 68.735
+                    },
+                    "uuid": "0371d03a-8a9e-4192-b029-41dd7adc852f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

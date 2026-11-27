@@ -1,0 +1,792 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-11-12T15:23:25.077731+00:00",
+  "scope": "Native logical pin identities and cross-file agreement; no firmware changes, hardware measurements, or claim of full R4 firmware compatibility.",
+  "independence": "Expected 120 plated-pad map is hand-specified in expected_r4.py, not copied from generated contract/CSV/netlist.",
+  "source_sha256": {
+    "esp32s3_24v_carrier.kicad_pcb": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+    "esp32s3_24v_carrier.kicad_sch": "173a2df8a44a1551a6210bb96538574dc07e2c3e9f92bf15d78c28ac6feeb4f8",
+    "design_contract.json": "3a8c918f4fb8b7a239bade30935e352998fd245923b4726d8bf3e4490bd10ece",
+    "connector_pinout.csv": "36afd9b94c84c1d2b8fa0a86b696667457b58b566c022a1d5e2874c4b07b9d95",
+    "wiring_matrix.csv": "626a6f436af37411a2ca1dbb1e3e5c38f19d6355d22173df6f01de8fa61dc2cd",
+    "bom.csv": "ce5d7226b428ef51c4b40a7e14afca002c1cf926f9d3308a1fb336de9d263439",
+    "reports/final_r4_recheck_new_esp32_2026-11-12/native/netlist.xml": "d8b574baa435e28f36aa7fec30da5488e1449ea3c448c954a825d465845a3a0c"
+  },
+  "kicad_version": "10.0.8-10.0.8~ubuntu24.04.1",
+  "counts": {
+    "footprints": 24,
+    "pads": 123,
+    "plated_pads": 120,
+    "NC_pads": 17,
+    "functional_nets": 34,
+    "application_GPIO": 24
+  },
+  "checks": [
+    {
+      "name": "Fixed table has 120 plated pads, 17 NC pads, 34 functional nets",
+      "pass": true
+    },
+    {
+      "name": "All 120 native plated pad identities and nets equal independent expected map",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Exactly 24 footprints, 123 pads, 120 PTH, 3 NPTH",
+      "pass": true
+    },
+    {
+      "name": "J5, R4 and R5 absent",
+      "pass": true
+    },
+    {
+      "name": "Fresh native schematic XML matches all 120 independent expected pads",
+      "pass": true
+    },
+    {
+      "name": "Every native XML pin appears exactly once",
+      "pass": true
+    },
+    {
+      "name": "All 17 unused pins explicit native schematic NC and single-pad PCB nets",
+      "pass": true
+    },
+    {
+      "name": "Contract component pin map equals independent expected map",
+      "pass": true
+    },
+    {
+      "name": "Contract complete net memberships equal independent expected map",
+      "pass": true
+    },
+    {
+      "name": "Contract 44 ESP32 pad entries equal independent expected map",
+      "pass": true
+    },
+    {
+      "name": "GPIO-to-physical-pad mapping independently matches all 36 GPIOs",
+      "pass": true
+    },
+    {
+      "name": "24 unique application GPIO; 13 LCD+2 relay+1 DHT+1 water+7 ToF",
+      "pass": true
+    },
+    {
+      "name": "Reserved35/36/37 and strapping0/3/45/46 all NC",
+      "pass": true
+    },
+    {
+      "name": "Connector CSV all pins including NC match independent expected map",
+      "pass": true
+    },
+    {
+      "name": "Wiring CSV all functional nodes match independent expected map",
+      "pass": true
+    },
+    {
+      "name": "BOM references exactly native footprint set",
+      "pass": true
+    },
+    {
+      "name": "No HC_TRIG, HC_ECHO_DIV or HC_ECHO_5V in PCB pad or track/via nets",
+      "pass": true
+    },
+    {
+      "name": "All XSHUT nets exactly GPIO plus sensor socket: no divider or carrier pull-up",
+      "pass": true
+    },
+    {
+      "name": "J12/J13 pin1 3V3 and pin5 NC; no 5V pad on either socket",
+      "pass": true
+    },
+    {
+      "name": "ToF2 remains 4-pin always-on with no XSHUT",
+      "pass": true
+    },
+    {
+      "name": "Motor positive/negative, diode K/A and relay interfaces preserved",
+      "pass": true
+    },
+    {
+      "name": "Current firmware/build configuration preserved byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "Audited source files unchanged during audit",
+      "pass": true
+    }
+  ],
+  "GPIO_groups": {
+    "LCD": [
+      4,
+      38,
+      39,
+      40,
+      41,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      47
+    ],
+    "relays": [
+      7,
+      2
+    ],
+    "DHT11": [
+      42
+    ],
+    "water": [
+      1
+    ],
+    "ToF_bus0": [
+      8,
+      9,
+      10,
+      5
+    ],
+    "ToF_bus1": [
+      11,
+      12,
+      6
+    ]
+  },
+  "GPIO_to_pad": {
+    "0": "J2.14",
+    "1": "J2.4",
+    "2": "J2.5",
+    "3": "J1.13",
+    "4": "J1.4",
+    "5": "J1.5",
+    "6": "J1.6",
+    "7": "J1.7",
+    "8": "J1.12",
+    "9": "J1.15",
+    "10": "J1.16",
+    "11": "J1.17",
+    "12": "J1.18",
+    "13": "J1.19",
+    "14": "J1.20",
+    "15": "J1.8",
+    "16": "J1.9",
+    "17": "J1.10",
+    "18": "J1.11",
+    "19": "J2.20",
+    "20": "J2.19",
+    "21": "J2.18",
+    "35": "J2.13",
+    "36": "J2.12",
+    "37": "J2.11",
+    "38": "J2.10",
+    "39": "J2.9",
+    "40": "J2.8",
+    "41": "J2.7",
+    "42": "J2.6",
+    "43": "J2.2",
+    "44": "J2.3",
+    "45": "J2.15",
+    "46": "J1.14",
+    "47": "J2.17",
+    "48": "J2.16"
+  },
+  "net_memberships": {
+    "+24V": [
+      [
+        "J1",
+        "3"
+      ],
+      [
+        "J8",
+        "1"
+      ]
+    ],
+    "+5V_ESP": [
+      [
+        "A1",
+        "J1.21"
+      ],
+      [
+        "J2",
+        "2"
+      ],
+      [
+        "J7",
+        "1"
+      ],
+      [
+        "JP1",
+        "2"
+      ],
+      [
+        "JP2",
+        "3"
+      ],
+      [
+        "JP3",
+        "3"
+      ]
+    ],
+    "+5V_IN": [
+      [
+        "J1",
+        "1"
+      ],
+      [
+        "J6",
+        "1"
+      ],
+      [
+        "JP1",
+        "1"
+      ],
+      [
+        "R3",
+        "1"
+      ]
+    ],
+    "3V3": [
+      [
+        "A1",
+        "J1.1"
+      ],
+      [
+        "A1",
+        "J1.2"
+      ],
+      [
+        "J10",
+        "1"
+      ],
+      [
+        "J11",
+        "2"
+      ],
+      [
+        "J12",
+        "1"
+      ],
+      [
+        "J13",
+        "1"
+      ],
+      [
+        "JP2",
+        "1"
+      ],
+      [
+        "JP3",
+        "1"
+      ]
+    ],
+    "DHT11_DAT": [
+      [
+        "A1",
+        "J2.6"
+      ],
+      [
+        "J10",
+        "2"
+      ]
+    ],
+    "GND": [
+      [
+        "A1",
+        "J1.22"
+      ],
+      [
+        "A1",
+        "J2.1"
+      ],
+      [
+        "A1",
+        "J2.21"
+      ],
+      [
+        "A1",
+        "J2.22"
+      ],
+      [
+        "D1",
+        "A"
+      ],
+      [
+        "J1",
+        "2"
+      ],
+      [
+        "J10",
+        "3"
+      ],
+      [
+        "J11",
+        "3"
+      ],
+      [
+        "J12",
+        "2"
+      ],
+      [
+        "J13",
+        "2"
+      ],
+      [
+        "J2",
+        "1"
+      ],
+      [
+        "J3",
+        "2"
+      ],
+      [
+        "J4",
+        "2"
+      ],
+      [
+        "J6",
+        "2"
+      ],
+      [
+        "J7",
+        "2"
+      ],
+      [
+        "J9",
+        "2"
+      ],
+      [
+        "Q2",
+        "E"
+      ],
+      [
+        "R2",
+        "2"
+      ]
+    ],
+    "GPIO2_K2_DRIVE": [
+      [
+        "A1",
+        "J2.5"
+      ],
+      [
+        "R1",
+        "1"
+      ]
+    ],
+    "K1_IN_H": [
+      [
+        "A1",
+        "J1.7"
+      ],
+      [
+        "J6",
+        "3"
+      ]
+    ],
+    "K2_IN_L": [
+      [
+        "J7",
+        "3"
+      ],
+      [
+        "Q2",
+        "C"
+      ],
+      [
+        "R3",
+        "2"
+      ]
+    ],
+    "LCD_CS": [
+      [
+        "A1",
+        "J2.10"
+      ],
+      [
+        "J2",
+        "4"
+      ]
+    ],
+    "LCD_D0": [
+      [
+        "A1",
+        "J1.19"
+      ],
+      [
+        "J2",
+        "8"
+      ]
+    ],
+    "LCD_D1": [
+      [
+        "A1",
+        "J1.20"
+      ],
+      [
+        "J2",
+        "9"
+      ]
+    ],
+    "LCD_D2": [
+      [
+        "A1",
+        "J1.8"
+      ],
+      [
+        "J2",
+        "10"
+      ]
+    ],
+    "LCD_D3": [
+      [
+        "A1",
+        "J1.9"
+      ],
+      [
+        "J2",
+        "11"
+      ]
+    ],
+    "LCD_D4": [
+      [
+        "A1",
+        "J1.10"
+      ],
+      [
+        "J2",
+        "12"
+      ]
+    ],
+    "LCD_D5": [
+      [
+        "A1",
+        "J1.11"
+      ],
+      [
+        "J2",
+        "13"
+      ]
+    ],
+    "LCD_D6": [
+      [
+        "A1",
+        "J2.18"
+      ],
+      [
+        "J2",
+        "14"
+      ]
+    ],
+    "LCD_D7": [
+      [
+        "A1",
+        "J2.17"
+      ],
+      [
+        "J2",
+        "15"
+      ]
+    ],
+    "LCD_RD": [
+      [
+        "A1",
+        "J2.7"
+      ],
+      [
+        "J2",
+        "7"
+      ]
+    ],
+    "LCD_RS": [
+      [
+        "A1",
+        "J2.9"
+      ],
+      [
+        "J2",
+        "5"
+      ]
+    ],
+    "LCD_RST": [
+      [
+        "A1",
+        "J1.4"
+      ],
+      [
+        "J2",
+        "3"
+      ]
+    ],
+    "LCD_WR": [
+      [
+        "A1",
+        "J2.8"
+      ],
+      [
+        "J2",
+        "6"
+      ]
+    ],
+    "MOTOR_SW24": [
+      [
+        "D1",
+        "K"
+      ],
+      [
+        "J8",
+        "2"
+      ],
+      [
+        "J9",
+        "1"
+      ]
+    ],
+    "Q2_BASE": [
+      [
+        "Q2",
+        "B"
+      ],
+      [
+        "R1",
+        "2"
+      ],
+      [
+        "R2",
+        "1"
+      ]
+    ],
+    "TOF1_SCL": [
+      [
+        "A1",
+        "J1.15"
+      ],
+      [
+        "J12",
+        "3"
+      ],
+      [
+        "J3",
+        "3"
+      ]
+    ],
+    "TOF1_SDA": [
+      [
+        "A1",
+        "J1.12"
+      ],
+      [
+        "J12",
+        "4"
+      ],
+      [
+        "J3",
+        "4"
+      ]
+    ],
+    "TOF1_VIN": [
+      [
+        "J3",
+        "1"
+      ],
+      [
+        "JP2",
+        "2"
+      ]
+    ],
+    "TOF1_XSHUT": [
+      [
+        "A1",
+        "J1.16"
+      ],
+      [
+        "J3",
+        "6"
+      ]
+    ],
+    "TOF2_SCL": [
+      [
+        "A1",
+        "J1.18"
+      ],
+      [
+        "J13",
+        "3"
+      ],
+      [
+        "J4",
+        "3"
+      ]
+    ],
+    "TOF2_SDA": [
+      [
+        "A1",
+        "J1.17"
+      ],
+      [
+        "J13",
+        "4"
+      ],
+      [
+        "J4",
+        "4"
+      ]
+    ],
+    "TOF2_VIN": [
+      [
+        "J4",
+        "1"
+      ],
+      [
+        "JP3",
+        "2"
+      ]
+    ],
+    "TOF3_XSHUT": [
+      [
+        "A1",
+        "J1.5"
+      ],
+      [
+        "J12",
+        "6"
+      ]
+    ],
+    "TOF4_XSHUT": [
+      [
+        "A1",
+        "J1.6"
+      ],
+      [
+        "J13",
+        "6"
+      ]
+    ],
+    "WATER_ADC": [
+      [
+        "A1",
+        "J2.4"
+      ],
+      [
+        "J11",
+        "1"
+      ]
+    ]
+  },
+  "firmware_source_preservation": {
+    "main/CMakeLists.txt": {
+      "sha256": "cbc74e4f49c2f954b7c0f4f702bfaf2052fbf3d88319e24be4bd293a30e2ad11",
+      "matches_baseline": true
+    },
+    "main/dht11_decode.c": {
+      "sha256": "ae7b81cf4c3eb690f474ef47a3dbf4fe96e57da846ecdd2e9f88c7656fa0de31",
+      "matches_baseline": true
+    },
+    "main/dht11_decode.h": {
+      "sha256": "03b4a2539a884a7d049a22fb9d30f51436e7da93075585b9ce3b901d8fcd3f90",
+      "matches_baseline": true
+    },
+    "main/expansion_sensors.c": {
+      "sha256": "5b132e48950ab891c0da69595adb2f87613fa4d29bba1839b594894c904e440e",
+      "matches_baseline": true
+    },
+    "main/expansion_sensors.h": {
+      "sha256": "dfe204ec6b0b2e6963436511c271ae83da3c122f5c7bfc55e2ee01936ad9c943",
+      "matches_baseline": true
+    },
+    "main/lcd_display.c": {
+      "sha256": "11b77f5eed56cefd426d5624fbc4ba704eb35653d13947d163139757ac8d5472",
+      "matches_baseline": true
+    },
+    "main/lcd_display.h": {
+      "sha256": "5a00c54aabfbe65faf6cfad390eedc9bd33a38e0d9156431cab6a84dd23eee5f",
+      "matches_baseline": true
+    },
+    "main/lcd_probe.c": {
+      "sha256": "fdb6f221776eccb8d35d467dab4b67b308e3c4ac0811949e47fd5f649ba98efb",
+      "matches_baseline": true
+    },
+    "main/main.c": {
+      "sha256": "7cf29def4d783d7a2ecf355bcf918317d9a7268babd49e6017ac0214d2882294",
+      "matches_baseline": true
+    },
+    "main/assets/blower_off.rgb565": {
+      "sha256": "53fa4f350074053a608d8ac1079bad8b6cca2a65ab780508bc3b6e066c5f1437",
+      "matches_baseline": true
+    },
+    "main/assets/blower_on.rgb565": {
+      "sha256": "1a7d5efd73156634365e3b2bc64b6f7928fa2e7a99104c9af6cc049ece3a4135",
+      "matches_baseline": true
+    },
+    "main/assets/dashboard.rgb565": {
+      "sha256": "459d9821fffad8defb08fd2853d43c91ca26d85c91996eba6e6b3b6f73ff1c2c",
+      "matches_baseline": true
+    },
+    "main/assets/fan_delta.s8": {
+      "sha256": "3ef63af17a0962b72c90fd2ce92966074d8a578cadd6103e276b0899009f15df",
+      "matches_baseline": true
+    },
+    "main/assets/fan_frames.rgb565": {
+      "sha256": "2f7569bd4241b5ee2d34d4b0fecb04609d4b7da202c2a897a62f8f864e3c0164",
+      "matches_baseline": true
+    },
+    "main/assets/fan_original.rgb565": {
+      "sha256": "db04e363de4f7f734cad676a41c451d5b61d0675a6172d4f82377f016f1ca238",
+      "matches_baseline": true
+    },
+    "main/assets/Lato-OFL.txt": {
+      "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "matches_baseline": true
+    },
+    "main/assets/lvgl_background.rgb565": {
+      "sha256": "668b50a6e5a912357d48a7faee96606d35c2afec36d686d3415a02756831eaa4",
+      "matches_baseline": true
+    },
+    "main/assets/lvgl_fan_frames.rgb565": {
+      "sha256": "b043bedf97568f7b94446fcf42cac39fe4e20f3f10ee3dace4f6f8c2d0f7392e",
+      "matches_baseline": true
+    },
+    "main/assets/lvgl_states.rgb565": {
+      "sha256": "548db02f83a324b2a22918898c8221350aa3b17b9f0c630a7146c2f41563e7eb",
+      "matches_baseline": true
+    },
+    "main/assets/menu_digits.alpha8": {
+      "sha256": "f1da2d48e7035a3bb51251fdd9af1e2ba733641092eda34b248bc7ac8cc6a303",
+      "matches_baseline": true
+    },
+    "main/assets/menu_fonts.c": {
+      "sha256": "4e297179a4090792ceb2f2276a0c219a6f3b58a677feac2bcf377cf1992c0284",
+      "matches_baseline": true
+    },
+    "main/assets/relay_off.rgb565": {
+      "sha256": "241f7d47db62a3872ac944ed319a455a0a13a99f2f7311f95639d7d5c942569b",
+      "matches_baseline": true
+    },
+    "main/assets/relay_on.rgb565": {
+      "sha256": "9cfad06c87789b0bd6ffe949447f97153a01c618985c6d50d82bf8d6a89c3404",
+      "matches_baseline": true
+    },
+    "main/assets/sensor_lights_off.rgb565": {
+      "sha256": "66a8afee35381ff259931f71050792d2c96014e42a02e0d54d7573323fbc1131",
+      "matches_baseline": true
+    },
+    "main/assets/sensor_lights_on.rgb565": {
+      "sha256": "66abd0922cfa4b1670bf91c45ac86be117227dc494aabd30cbdbc9f8913413fe",
+      "matches_baseline": true
+    },
+    "sdkconfig": {
+      "sha256": "e2829e6063b17319c66a3a74dfb957ec19f1aab72f2d53e26967f27c3cc834dc",
+      "matches_baseline": true
+    },
+    "sdkconfig.defaults": {
+      "sha256": "f3019f3027395c179813fb1c05d0f7eb7a40ffd914a8c05b9c39a3c70a1c92bf",
+      "matches_baseline": true
+    },
+    "CMakeLists.txt": {
+      "sha256": "f15d36686dafeff6aed201ad468653b450bd255ea568f07cd78e3a2667066c74",
+      "matches_baseline": true
+    }
+  },
+  "firmware_R4_compatibility": "NOT IMPLEMENTED: preserved main firmware still uses HC GPIO5/6 and two ToFs; four-ToF addressing/open-drain reset policy belongs to future firmware work."
+}

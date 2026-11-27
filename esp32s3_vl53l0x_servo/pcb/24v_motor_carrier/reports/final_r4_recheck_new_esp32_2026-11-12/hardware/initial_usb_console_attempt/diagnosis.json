@@ -1,0 +1,11 @@
+{
+  "result": "CONSOLE_ROUTING_MISMATCH_NOT_A_HARDWARE_FAILURE",
+  "USB_bridge": {
+    "vendor": "1a86",
+    "product": "55d3",
+    "name": "USB Single Serial"
+  },
+  "captured": "UART ROM boot only; app was configured native USB console only",
+  "fix": "UART0 primary 115200 plus nativeUSB secondary; rebuild and reflash without another full erase",
+  "actual_selftest_result": "NOT_OBSERVED"
+}

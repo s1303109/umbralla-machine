@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-11-12T15:32:00.103214+00:00",
+  "status": "BUILD_PASS_HARDWARE_TEST_PENDING",
+  "project": "ESP32-S3 standalone new-board diagnostics",
+  "chip_target": "esp32s3",
+  "flash_bytes": 16777216,
+  "psram_expected_bytes": 8388608,
+  "flash_mode": "DIO",
+  "flash_MHz": 40,
+  "PSRAM_mode": "OCTAL",
+  "PSRAM_MHz": 80,
+  "PSRAM_ignore_notfound": true,
+  "console": "USB_SERIAL_JTAG",
+  "firmware_build_returncode": 0,
+  "warnings_or_errors_in_final_build": false,
+  "original_application_sources_unchanged": {
+    "main/CMakeLists.txt": true,
+    "main/dht11_decode.c": true,
+    "main/dht11_decode.h": true,
+    "main/expansion_sensors.c": true,
+    "main/expansion_sensors.h": true,
+    "main/lcd_display.c": true,
+    "main/lcd_display.h": true,
+    "main/lcd_probe.c": true,
+    "main/main.c": true,
+    "main/assets/blower_off.rgb565": true,
+    "main/assets/blower_on.rgb565": true,
+    "main/assets/dashboard.rgb565": true,
+    "main/assets/fan_delta.s8": true,
+    "main/assets/fan_frames.rgb565": true,
+    "main/assets/fan_original.rgb565": true,
+    "main/assets/Lato-OFL.txt": true,
+    "main/assets/lvgl_background.rgb565": true,
+    "main/assets/lvgl_fan_frames.rgb565": true,
+    "main/assets/lvgl_states.rgb565": true,
+    "main/assets/menu_digits.alpha8": true,
+    "main/assets/menu_fonts.c": true,
+    "main/assets/relay_off.rgb565": true,
+    "main/assets/relay_on.rgb565": true,
+    "main/assets/sensor_lights_off.rgb565": true,
+    "main/assets/sensor_lights_on.rgb565": true,
+    "sdkconfig": true,
+    "sdkconfig.defaults": true,
+    "CMakeLists.txt": true
+  },
+  "hardware_access_or_flash_by_this_agent": false,
+  "files": {
+    "CMakeLists.txt": {
+      "sha256": "2583b50810d7508608a3a589456df2320faea59f8e6159960f65a7f93992560f",
+      "bytes": 169
+    },
+    "main/CMakeLists.txt": {
+      "sha256": "aa7935d3b0e57a94139bca2d4569ad3f4262b623a3f5c0b6cc307b91b907e11e",
+      "bytes": 191
+    },
+    "main/selftest.c": {
+      "sha256": "f9e1778f415d05a861ca2f5ac1d29f7a7b5d1176e2d01b7d2343ed51ad81789d",
+      "bytes": 12318
+    },
+    "sdkconfig.defaults": {
+      "sha256": "b4a8fd6a10669670a7fdde53f6d272a4b58f836c39b9d18ab7bab0544076742f",
+      "bytes": 498
+    },
+    "sdkconfig": {
+      "sha256": "45acfeb03d0ae766f47d6b51fe7e8dae88a9da8db6e5a1997f6aa2bd143b673b",
+      "bytes": 46363
+    },
+    "README.md": {
+      "sha256": "87d74a53d8b32f6620eca77cf2eee830ae85ca41735c0c72caf800f40bd1307a",
+      "bytes": 4045
+    },
+    "build.log": {
+      "sha256": "ea4abca575f38df2083cc35a2b0ab63ff660cb7ea7d60dc8cc84b74c5e73f351",
+      "bytes": 75681
+    },
+    "build_final.log": {
+      "sha256": "2b449ad363485d894e05310adb3ff52fea7175bba1466bfb98759b7d1b3d3566",
+      "bytes": 1801
+    },
+    "image_info.log": {
+      "sha256": "fbd821693232f97b1d159d7655d762201900737bb76e2c1aaa7c30400d64040d",
+      "bytes": 671
+    },
+    "build/flasher_args.json": {
+      "sha256": "919dedd188eda5950ff9f8300e808d847a35aedc8e3bd7db30b1969d9c193903",
+      "bytes": 945
+    },
+    "build/flash_args": {
+      "sha256": "ca880738bda260e6b6ec337f98685258c06cfc8caa9709410403c48a2896f796",
+      "bytes": 164
+    },
+    "build/bootloader/bootloader.bin": {
+      "sha256": "3a3b9ad9bdc63dc7278da808a2d5ebbd446b45957b2c963ce7fd7a5d83036ce5",
+      "bytes": 20896
+    },
+    "build/partition_table/partition-table.bin": {
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+      "bytes": 3072
+    },
+    "build/esp32s3_new_board_selftest.bin": {
+      "sha256": "1ea2782cff945bedf69167c1bbab47d9769558eb4e7b7d3262cb8020c1933fc0",
+      "bytes": 231888
+    },
+    "build/esp32s3_new_board_selftest.elf": {
+      "sha256": "c4da894501f52f4eab4d1ed2aeaecaaf5c5e23f4af8ed2d33230e87b9d7d5436",
+      "bytes": 3658668
+    }
+  }
+}

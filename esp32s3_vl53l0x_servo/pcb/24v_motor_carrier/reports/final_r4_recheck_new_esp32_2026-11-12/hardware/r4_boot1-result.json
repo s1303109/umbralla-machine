@@ -1,0 +1,32 @@
+{
+  "index": 1,
+  "capture_seconds": 120,
+  "serial_log": "r4_boot1-serial.log",
+  "commanded_MCU_reset": true,
+  "physical_power_cycle": false,
+  "checks": {
+    "exactly_one_R4_boot": true,
+    "ready_without_peripherals": true,
+    "correct_version": true,
+    "no_obsolete_ultrasonic_message": true,
+    "correct_policy": true,
+    "heartbeats_continuous": true,
+    "all_heartbeats_OFF_no_GPIO_fault": true,
+    "no_ON_control_log": true,
+    "no_complete_sensor_cycles": true,
+    "all_four_missing_and_invalid": true,
+    "no_reset_or_crash_markers": true,
+    "heap_stable_after_15s_warmup": true
+  },
+  "passed": true,
+  "heartbeat_count": 115,
+  "heap_min_max": [
+    8644348,
+    8650896
+  ],
+  "steady_heap_min_max": [
+    8644348,
+    8644348
+  ],
+  "runtime_error_markers": []
+}

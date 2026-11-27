@@ -1,0 +1,851 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-11-12T15:22:58.021847+00:00",
+  "source_pcb_sha256": "2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2",
+  "method": "Independent Shapely reconstruction of native pad/track/via geometry and saved filled-zone polygons, grouped by layer and net. 128 circle segments/quadrant. Native DRC is a separate check.",
+  "scope": "Geometric other-net separation, including all J13 pads and every XSHUT pad. Does not measure real connector/cable voltage or verify firmware.",
+  "nominal_design_clearance_mm": 0.2,
+  "comparison_floor_mm": 0.199,
+  "tolerance_reason": "1um allowance for decimal quantization and polygon approximation; actual minima reported.",
+  "counts": {
+    "pad": 240,
+    "track": 430,
+    "via": 114,
+    "zone": 8
+  },
+  "different_net_pairs_tested": 2550,
+  "minimum_clearance_mm": 0.22706264,
+  "closest_different_net_pairs": [
+    {
+      "layer": "F.Cu",
+      "net_a": "GND",
+      "net_b": "TOF1_SCL",
+      "clearance_mm": 0.22706264,
+      "nearest_points_mm": [
+        [
+          98.32186306694007,
+          122.71358209702508
+        ],
+        [
+          98.51627138999973,
+          122.83089725580678
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "+5V_IN",
+      "net_b": "TOF4_XSHUT",
+      "clearance_mm": 0.22706264,
+      "nearest_points_mm": [
+        [
+          169.0061369330599,
+          68.10358209702508
+        ],
+        [
+          168.81172861000027,
+          68.22089725580678
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "GND",
+      "net_b": "LCD_WR",
+      "clearance_mm": 0.231061766,
+      "nearest_points_mm": [
+        [
+          120.46595574900024,
+          79.70230753022611
+        ],
+        [
+          120.66379398649991,
+          79.58293596046764
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "net_a": "GND",
+      "net_b": "LCD_WR",
+      "clearance_mm": 0.231061766,
+      "nearest_points_mm": [
+        [
+          120.46595574900024,
+          79.70230753022611
+        ],
+        [
+          120.66379398649991,
+          79.58293596046764
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "GND",
+      "net_b": "Q2_BASE",
+      "clearance_mm": 0.231062623,
+      "nearest_points_mm": [
+        [
+          162.10204425099974,
+          119.0723075302261
+        ],
+        [
+          161.9042050135001,
+          118.95293596046763
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "net_a": "GND",
+      "net_b": "Q2_BASE",
+      "clearance_mm": 0.231062623,
+      "nearest_points_mm": [
+        [
+          162.10204425099974,
+          119.0723075302261
+        ],
+        [
+          161.9042050135001,
+          118.95293596046763
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "TOF4_XSHUT",
+      "net_b": "unconnected-(A1-EN-PadJ1.3)",
+      "clearance_mm": 0.231062623,
+      "nearest_points_mm": [
+        [
+          167.37193596046762,
+          79.19520501350009
+        ],
+        [
+          167.4913075302261,
+          79.39304425099976
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "net_a": "TOF4_XSHUT",
+      "net_b": "unconnected-(A1-EN-PadJ1.3)",
+      "clearance_mm": 0.231062623,
+      "nearest_points_mm": [
+        [
+          167.37193596046762,
+          79.19520501350009
+        ],
+        [
+          167.4913075302261,
+          79.39304425099976
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "+5V_ESP",
+      "net_b": "LCD_WR",
+      "clearance_mm": 0.231063479,
+      "nearest_points_mm": [
+        [
+          121.46204425099975,
+          79.70230753022611
+        ],
+        [
+          121.26420401350009,
+          79.58293596046764
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "net_a": "+5V_ESP",
+      "net_b": "LCD_WR",
+      "clearance_mm": 0.231063479,
+      "nearest_points_mm": [
+        [
+          121.46204425099975,
+          79.70230753022611
+        ],
+        [
+          121.26420401350009,
+          79.58293596046764
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "WATER_ADC",
+      "clearance_mm": 0.240831881,
+      "nearest_points_mm": [
+        [
+          147.77068280604817,
+          118.60649391952678
+        ],
+        [
+          147.68115728363188,
+          118.3829202722201
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "GND",
+      "net_b": "DHT11_DAT",
+      "clearance_mm": 0.240831881,
+      "nearest_points_mm": [
+        [
+          150.31068280604816,
+          109.71649391952678
+        ],
+        [
+          150.2211572836319,
+          109.4929202722201
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "TOF1_SCL",
+      "net_b": "TOF1_SDA",
+      "clearance_mm": 0.240831881,
+      "nearest_points_mm": [
+        [
+          101.4531572836319,
+          124.49707972777989
+        ],
+        [
+          101.54268280604816,
+          124.27350608047321
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "TOF1_SDA",
+      "net_b": "unconnected-(J12-INT_NC-Pad5)",
+      "clearance_mm": 0.240831881,
+      "nearest_points_mm": [
+        [
+          103.99315728363189,
+          124.49707972777989
+        ],
+        [
+          104.08268280604815,
+          124.27350608047321
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "+5V_IN",
+      "clearance_mm": 0.24142049,
+      "nearest_points_mm": [
+        [
+          117.7518025612107,
+          113.78280256121069
+        ],
+        [
+          117.9225126265847,
+          113.9535126265847
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "net_a": "TOF1_SCL",
+      "net_b": "LCD_RD",
+      "clearance_mm": 0.24142049,
+      "nearest_points_mm": [
+        [
+          123.92219743878931,
+          102.93519743878932
+        ],
+        [
+          123.7514873734153,
+          102.76448737341529
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "LCD_WR",
+      "clearance_mm": 0.241421197,
+      "nearest_points_mm": [
+        [
+          133.4165126265847,
+          81.6824863734153
+        ],
+        [
+          133.2458025612107,
+          81.85319743878931
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "TOF1_SCL",
+      "clearance_mm": 0.242999,
+      "nearest_points_mm": [
+        [
+          137.474,
+          81.30799900000001
+        ],
+        [
+          137.474,
+          81.06500000000001
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "TOF1_SDA",
+      "clearance_mm": 0.242999,
+      "nearest_points_mm": [
+        [
+          145.094,
+          81.30799900000001
+        ],
+        [
+          145.094,
+          81.06500000000001
+        ]
+      ]
+    },
+    {
+      "layer": "F.Cu",
+      "net_a": "3V3",
+      "net_b": "TOF3_XSHUT",
+      "clearance_mm": 0.242999,
+      "nearest_points_mm": [
+        [
+          162.874,
+          81.30799900000001
+        ],
+        [
+          162.874,
+          81.06500000000001
+        ]
+      ]
+    }
+  ],
+  "violations_below_0p199mm": [],
+  "J13_and_XSHUT_pad_clearances": [
+    {
+      "pad": "J12.6",
+      "net": "TOF3_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "TOF1_SDA",
+          "clearance_mm": 0.397
+        },
+        {
+          "other_net": "unconnected-(J12-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF1_SCL",
+          "clearance_mm": 0.905
+        }
+      ]
+    },
+    {
+      "pad": "J12.6",
+      "net": "TOF3_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "unconnected-(J12-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF1_SDA",
+          "clearance_mm": 3.08
+        },
+        {
+          "other_net": "TOF1_SCL",
+          "clearance_mm": 5.62
+        }
+      ]
+    },
+    {
+      "pad": "J13.1",
+      "net": "3V3",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "LCD_RST",
+          "clearance_mm": 2.429
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 3.08
+        }
+      ]
+    },
+    {
+      "pad": "J13.1",
+      "net": "3V3",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.254499
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 3.08
+        },
+        {
+          "other_net": "LCD_D3",
+          "clearance_mm": 4.604039366
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 5.62
+        }
+      ]
+    },
+    {
+      "pad": "J13.2",
+      "net": "GND",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "LCD_RST",
+          "clearance_mm": 2.429
+        }
+      ]
+    },
+    {
+      "pad": "J13.2",
+      "net": "GND",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 3.08
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 5.62
+        }
+      ]
+    },
+    {
+      "pad": "J13.3",
+      "net": "TOF2_SCL",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "LCD_RST",
+          "clearance_mm": 2.429
+        }
+      ]
+    },
+    {
+      "pad": "J13.3",
+      "net": "TOF2_SCL",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "3V3",
+          "clearance_mm": 3.08
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 3.08
+        }
+      ]
+    },
+    {
+      "pad": "J13.4",
+      "net": "TOF2_SDA",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 1.54
+        }
+      ]
+    },
+    {
+      "pad": "J13.4",
+      "net": "TOF2_SDA",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 2.286735536
+        }
+      ]
+    },
+    {
+      "pad": "J13.5",
+      "net": "unconnected-(J13-INT_NC-Pad5)",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.27
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF4_XSHUT",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 1.54
+        }
+      ]
+    },
+    {
+      "pad": "J13.5",
+      "net": "unconnected-(J13-INT_NC-Pad5)",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.353899052
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "TOF4_XSHUT",
+          "clearance_mm": 0.54
+        }
+      ]
+    },
+    {
+      "pad": "J13.6",
+      "net": "TOF4_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.22706264
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 1.54
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 3.08
+        }
+      ]
+    },
+    {
+      "pad": "J13.6",
+      "net": "TOF4_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "unconnected-(J13-INT_NC-Pad5)",
+          "clearance_mm": 0.54
+        },
+        {
+          "other_net": "+5V_IN",
+          "clearance_mm": 0.991779202
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 3.08
+        }
+      ]
+    },
+    {
+      "pad": "J3.6",
+      "net": "TOF1_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.37
+        },
+        {
+          "other_net": "unconnected-(J3-GPIO1_NC-Pad5)",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "TOF1_SDA",
+          "clearance_mm": 3.28
+        },
+        {
+          "other_net": "TOF2_VIN",
+          "clearance_mm": 3.28
+        }
+      ]
+    },
+    {
+      "pad": "J3.6",
+      "net": "TOF1_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.254499606
+        },
+        {
+          "other_net": "unconnected-(J3-GPIO1_NC-Pad5)",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "TOF1_SDA",
+          "clearance_mm": 3.28
+        },
+        {
+          "other_net": "TOF2_VIN",
+          "clearance_mm": 3.28
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.5",
+      "net": "TOF3_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.242999
+        },
+        {
+          "other_net": "TOF4_XSHUT",
+          "clearance_mm": 0.243
+        },
+        {
+          "other_net": "LCD_RST",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "K1_IN_H",
+          "clearance_mm": 3.28
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.5",
+      "net": "TOF3_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.243
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.254499606
+        },
+        {
+          "other_net": "TOF4_XSHUT",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "LCD_RST",
+          "clearance_mm": 0.74
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.6",
+      "net": "TOF4_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.242999
+        },
+        {
+          "other_net": "TOF3_XSHUT",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "K1_IN_H",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 2.525981785
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.6",
+      "net": "TOF4_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.243
+        },
+        {
+          "other_net": "GND",
+          "clearance_mm": 0.2545
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.454062133
+        },
+        {
+          "other_net": "TOF3_XSHUT",
+          "clearance_mm": 0.74
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.16",
+      "net": "TOF1_XSHUT",
+      "layer": "F.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.242999
+        },
+        {
+          "other_net": "TOF2_SCL",
+          "clearance_mm": 0.243
+        },
+        {
+          "other_net": "TOF1_SCL",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.74
+        }
+      ]
+    },
+    {
+      "pad": "A1.J1.16",
+      "net": "TOF1_XSHUT",
+      "layer": "B.Cu",
+      "nearest_other_nets": [
+        {
+          "other_net": "LCD_D7",
+          "clearance_mm": 0.243
+        },
+        {
+          "other_net": "3V3",
+          "clearance_mm": 0.546050517
+        },
+        {
+          "other_net": "TOF1_SCL",
+          "clearance_mm": 0.74
+        },
+        {
+          "other_net": "TOF2_SDA",
+          "clearance_mm": 0.74
+        }
+      ]
+    }
+  ],
+  "source_unchanged": true,
+  "no_HC_copper_net": true
+}

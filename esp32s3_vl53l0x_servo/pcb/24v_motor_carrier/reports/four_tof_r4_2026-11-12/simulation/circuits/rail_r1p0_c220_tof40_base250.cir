@@ -1,0 +1,18 @@
+rail_r1p0_c220_tof40_base250
+Videal ideal 0 3.3
+Rsource ideal rail 1.0
+Crail rail 0 220u
+Ibase rail 0 250m
+Iexisting rail 0 80m
+Inew rail 0 PWL(0 0 2m 0 2.01m 80m)
+Iburst rail 0 PWL(0 0 5m 0 5.01m 80m 7m 80m 7.01m 0)
+
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+tran 2u 10m
+wrdata /workspace/esp32s3_vl53l0x_servo/pcb/24v_motor_carrier/reports/four_tof_r4_2026-11-12/simulation/raw/rail_r1p0_c220_tof40_base250.dat v(rail) i(Videal)
+quit
+.endc
+.end

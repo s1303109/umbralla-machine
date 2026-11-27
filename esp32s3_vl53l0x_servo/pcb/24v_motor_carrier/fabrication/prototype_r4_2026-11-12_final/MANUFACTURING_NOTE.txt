@@ -1,0 +1,8 @@
+ESP32-S3 carrier: bare PCB prototype manufacturing data
+This package is NOT a statement of functional or power-on testing.
+Load-current/contact ratings, real component fit, and bring-up require separate verification.
+Board: {'size_mm': [91.44, 76.2], 'layers': 2, 'thickness_mm': 1.6}
+Gerber units: mm; drilling: absolute origin, metric decimal, PTH/NPTH separate.
+Original input PCB SHA256: 2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2
+Zone-refilled export PCB SHA256: 2f0963df86f80f6db493ab3c2e5b6da7f98210de30319bbc4a7342c1cdd62ef2
+Native ERC warnings: {}; DRC warnings: {}.
