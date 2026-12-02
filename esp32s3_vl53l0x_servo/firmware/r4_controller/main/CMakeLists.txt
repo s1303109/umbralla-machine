@@ -1,7 +1,9 @@
 set(dashboard_source "lcd_display.c")
+set(dashboard_assets "assets")
 if(R4_THREE_TOF_MOTOR_TEST)
   # The replacement ESP32 uses the original dashboard and panel settings.
   set(dashboard_source "../../../main/lcd_display.c")
+  set(dashboard_assets "../../../main/assets")
 endif()
 
 idf_component_register(
@@ -12,7 +14,7 @@ idf_component_register(
     "${dashboard_source}"
     "expansion_sensors.c"
     "dht11_decode.c"
-    "assets/menu_fonts.c"
+    "${dashboard_assets}/menu_fonts.c"
   INCLUDE_DIRS "."
   REQUIRES
     vl53l0x_idf
@@ -24,9 +26,9 @@ idf_component_register(
     esp_timer
     lvgl
   EMBED_FILES
-    "assets/lvgl_background.rgb565"
-    "assets/lvgl_fan_frames.rgb565"
-    "assets/lvgl_states.rgb565"
+    "${dashboard_assets}/lvgl_background.rgb565"
+    "${dashboard_assets}/lvgl_fan_frames.rgb565"
+    "${dashboard_assets}/lvgl_states.rgb565"
 )
 
 if(R4_THREE_TOF_MOTOR_TEST)

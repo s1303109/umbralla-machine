@@ -57,8 +57,8 @@ static lv_disp_drv_t display_driver;
 static esp_timer_handle_t tick_timer;
 
 
-LV_FONT_DECLARE(menu_digits_22);
-LV_FONT_DECLARE(menu_units_12);
+LV_FONT_DECLARE(menu_distance_font);
+LV_FONT_DECLARE(menu_unit_font);
 extern const uint8_t background_start[] asm("_binary_lvgl_background_rgb565_start");
 extern const uint8_t fan_frames_start[] asm("_binary_lvgl_fan_frames_rgb565_start");
 extern const uint8_t states_start[] asm("_binary_lvgl_states_rgb565_start");
@@ -72,7 +72,7 @@ static const lv_img_dsc_t background_image = {
     .data = background_start,
 };
 static lv_img_dsc_t fan_images[FAN_FRAME_COUNT];
-static lv_img_dsc_t state_images[5][2];
+static lv_img_dsc_t state_images[6][2]; /* Blower, relay, then the four ToF lamps. */
 
 typedef struct {
     lv_obj_t *value;
@@ -294,8 +294,6 @@ static void display_log(const char *message)
 }
 
 
-/* Preserve the existing blower/relay artwork. The right-side distance area is
- * replaced with four labeled ToF cards; old baked-in HC artwork is covered. */
 static lv_obj_t *card_group(lv_obj_t *parent, int x, int y, int width, int height)
 {
     lv_obj_t *object = lv_obj_create(parent);
@@ -335,10 +333,10 @@ static void initialize_images(void)
             .data = fan_frames_start + i * FAN_FRAME_BYTES,
         };
     }
-    static const uint16_t widths[] = {80, 50, 22, 22, 22};
-    static const uint16_t heights[] = {29, 21, 27, 27, 27};
+    static const uint16_t widths[] = {80, 50, 22, 22, 22, 22};
+    static const uint16_t heights[] = {29, 21, 27, 27, 27, 27};
     size_t offset = 0;
-    for (unsigned i = 0; i < 5; ++i) {
+    for (unsigned i = 0; i < sizeof(widths) / sizeof(widths[0]); ++i) {
         for (unsigned on = 0; on < 2; ++on) {
             const size_t size = (size_t)widths[i] * heights[i] * 2U;
             state_images[i][on] = (lv_img_dsc_t){
@@ -351,18 +349,15 @@ static void initialize_images(void)
     }
 }
 
+enum { SENSOR_VALUE_X = 17, SENSOR_UNIT_GAP = 5 };
+
 static void create_sensor(lv_obj_t *screen, unsigned index)
 {
-    static const char *names[] = {"ToF 1", "ToF 2", "ToF 3", "ToF 4"};
     lv_obj_t *card = card_group(screen, 276, 49 + (int)index * 51, 188, 48);
-    lv_obj_set_style_bg_color(card, lv_color_hex(0x453539), 0);
-    lv_obj_set_style_bg_opa(card, LV_OPA_COVER, 0);
-    lv_obj_set_style_radius(card, 6, 0);
-    label_at(card, 9, 7, names[index], LV_FONT_DEFAULT, COLOR_TEXT);
-    sensors[index].value = label_at(card, 65, 19, "---", &menu_digits_22, COLOR_MUTED);
-    sensors[index].unit = label_at(card, 123, 29, "mm", &menu_units_12, COLOR_MUTED);
+    sensors[index].value = label_at(card, SENSOR_VALUE_X, 25, "---", &menu_distance_font, COLOR_MUTED);
+    sensors[index].unit = label_at(card, SENSOR_VALUE_X, 33, "mm", &menu_unit_font, COLOR_MUTED);
     lv_obj_add_flag(sensors[index].unit, LV_OBJ_FLAG_HIDDEN);
-    sensors[index].light = image_at(card, 154, 9, &state_images[2][0]);
+    sensors[index].light = image_at(card, 145, 1, &state_images[index + 2][0]);
 }
 
 static void create_dashboard(void)
@@ -380,9 +375,6 @@ static void create_dashboard(void)
     blower_state = image_at(blower, 160, 66, &state_images[0][0]);
     lv_obj_t *relay = card_group(screen, 18, 192, 249, 60);
     relay_state = image_at(relay, 174, 18, &state_images[1][0]);
-    lv_obj_t *distance_background = card_group(screen, 274, 46, 192, 208);
-    lv_obj_set_style_bg_color(distance_background, lv_color_hex(0x302629), 0);
-    lv_obj_set_style_bg_opa(distance_background, LV_OPA_COVER, 0);
     for (unsigned i = 0; i < 4; ++i) {
         create_sensor(screen, i);
     }
@@ -419,7 +411,7 @@ static void update_sensor(unsigned index, bool active, bool valid, uint32_t dist
                           bool previous_active, bool previous_valid, uint32_t previous_distance)
 {
     if ((active && valid) != (previous_active && previous_valid)) {
-        lv_img_set_src(sensors[index].light, &state_images[2][active && valid]);
+        lv_img_set_src(sensors[index].light, &state_images[index + 2][active && valid]);
     }
     if (valid != previous_valid || (valid && distance != previous_distance)) {
         char text[12];
@@ -436,7 +428,8 @@ static void update_sensor(unsigned index, bool active, bool valid, uint32_t dist
         if (valid) {
             lv_obj_clear_flag(sensors[index].unit, LV_OBJ_FLAG_HIDDEN);
             lv_obj_update_layout(sensors[index].value);
-            lv_obj_set_x(sensors[index].unit, 65 + lv_obj_get_width(sensors[index].value) + 2);
+            lv_obj_set_x(sensors[index].unit,
+                         SENSOR_VALUE_X + lv_obj_get_width(sensors[index].value) + SENSOR_UNIT_GAP);
         } else {
             lv_obj_add_flag(sensors[index].unit, LV_OBJ_FLAG_HIDDEN);
         }
